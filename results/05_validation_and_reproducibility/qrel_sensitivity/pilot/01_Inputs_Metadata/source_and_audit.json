@@ -1,0 +1,21 @@
+{
+  "source_ranking_zip": "/mnt/data/Stage3_Paired_Rankings_And_Data.zip",
+  "source_ranking_sha256": "63e95ecc1f5b876bbb36692bdfd805af7b7ee7b6a61560ea6ca2c17e807227f6",
+  "source_reports_zip": "/mnt/data/Stage3_Paired_Analysis_Only.zip",
+  "source_reports_sha256": "0e0905eaea28d7fa0226c21e1801b157a39608b14278981da07e8b6a906716f2",
+  "n_ranking_rows_input": 1249200,
+  "n_top10_rows": 124920,
+  "n_seed_pairs": 1041,
+  "n_qrel_positive_links": 1115,
+  "n_scored_rows": 18738,
+  "n_manual_review_candidates": 80,
+  "sparse_metric_max_abs_difference": {
+    "delta_ndcg10": 2.220446049250313e-16,
+    "delta_rr10": 9.540979117872439e-17,
+    "delta_hit10": 0.0
+  },
+  "fixed_seed": 20261119,
+  "bootstrap_replicates": 2000,
+  "qrel_scenario_warning": "All pooled top1/top3 candidates are HYPOTHETICAL only; never human-verified negatives or positives.",
+  "data_contamination_warning": "Confirmation outcomes were seen previously; this is retrospective sensitivity, not an independent preregistered confirmation."
+}

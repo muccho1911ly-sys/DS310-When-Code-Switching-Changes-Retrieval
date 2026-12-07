@@ -1,0 +1,74 @@
+{
+  "case_id": "RQ2_009",
+  "model": "jina",
+  "checkpoint": "jinaai/jina-colbert-v2",
+  "status": "PASS",
+  "tokenizer_method": "HF_fast_checkpoint_tokenizer",
+  "score_atol": 0.15,
+  "score_checks": [
+    {
+      "variant": "original",
+      "role": "positive",
+      "doc_id": "5464614",
+      "expected": 21.271211624,
+      "actual": 21.271211624145508,
+      "error": 1.4550849414263212e-10,
+      "pass": true
+    },
+    {
+      "variant": "original",
+      "role": "unjudged_competitor",
+      "doc_id": "6663",
+      "expected": 20.311386108,
+      "actual": 20.311386108398438,
+      "error": 3.984368390774762e-10,
+      "pass": true
+    },
+    {
+      "variant": "cs",
+      "role": "positive",
+      "doc_id": "5464614",
+      "expected": 20.25948143,
+      "actual": 20.25948143005371,
+      "error": 5.370992539610597e-11,
+      "pass": true
+    },
+    {
+      "variant": "cs",
+      "role": "unjudged_competitor",
+      "doc_id": "6663",
+      "expected": 19.952802658,
+      "actual": 19.952802658081055,
+      "error": 8.105516258183343e-11,
+      "pass": true
+    }
+  ],
+  "query_alignment_diagnostics": [
+    {
+      "variant": "original",
+      "span_status": "GOLD_ORIGINAL_OFFSETS",
+      "offset_status": "TENTATIVE_COUNT_MATCH_ONLY_NOT_VECTORS_VERIFIED",
+      "span_char_start": 5,
+      "span_char_end": 8,
+      "n_vectors": 32,
+      "tentative_overlap_count": 1
+    },
+    {
+      "variant": "cs",
+      "span_status": "UNIQUE_EXACT_SPAN_TEXT",
+      "offset_status": "TENTATIVE_COUNT_MATCH_ONLY_NOT_VECTORS_VERIFIED",
+      "span_char_start": 5,
+      "span_char_end": 8,
+      "n_vectors": 32,
+      "tentative_overlap_count": 1
+    }
+  ],
+  "raw_scoring_vector_counts": {
+    "original": 32,
+    "cs": 32
+  },
+  "max_abs_score_error": 3.984368390774762e-10,
+  "maxsim_exact_reproduction": true,
+  "query_vector_mapping": "UNVERIFIED; no content-word attribution allowed",
+  "fixed_doc_pair_labels": "positive inherited unverified; competitor UNJUDGED not verified negative"
+}

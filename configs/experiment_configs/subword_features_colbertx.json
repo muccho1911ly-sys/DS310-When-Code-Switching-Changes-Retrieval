@@ -1,0 +1,8 @@
+{
+  "model": "colbertx",
+  "n_expected": 1041,
+  "n_records": 1041,
+  "n_ok": 1040,
+  "tokenization_source": "AutoTokenizer.from_pretrained hltcoe/plaidx-large-clef-mtd-mix-entries-mt5xxl-engeng",
+  "caveat": "Tokenization of full query with fast offset mapping; does NOT prove mapping to late-interaction query scoring vectors or query expansion."
+}

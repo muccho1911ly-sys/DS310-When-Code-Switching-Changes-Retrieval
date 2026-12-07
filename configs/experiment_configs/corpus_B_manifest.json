@@ -1,0 +1,30 @@
+{
+  "name": "C1_MS_MARCO_COMMON_EXPANDED",
+  "n_docs": 30000,
+  "n_docs_original_A": 6637,
+  "n_new_docs": 23363,
+  "mined_new_docs": 16000,
+  "background_new_docs": 7363,
+  "corpus_fingerprint": "d2e026a848c40fe84462eba41c0e59059dd8b08406e916798623c39cdbba3387",
+  "documents_csv_sha256": "4b32df3420bd97342d83961ea9109bad99ec906eeb19799a59adda2240f5d89e",
+  "A_fingerprint": "6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0",
+  "seed": 20261117,
+  "pool_size": 160000,
+  "hard_budget": 16000,
+  "lexical_topn": 24,
+  "msmarco_source": "ir_datasets:msmarco-passage",
+  "msmarco_source_file_sha256": "not_computed_large_source",
+  "full_corpus_expected_min_docs": 8000000,
+  "mining_rules": "Only exploration/development query text; both original/CS equally; TF-IDF external to 3 evaluated checkpoints; 1 common global doc set",
+  "no_confirmation_leak": "No confirmation queries, relevance qrels, or evaluated-model rankings used to select extra documents",
+  "qrels_status": "1115 inherited positives retained; added docs UNJUDGED, never automatically negative",
+  "selection_stat": {
+    "source_docs_seen": 8841823,
+    "excluded_A_passages_seen": 6637,
+    "n_pool": 160000,
+    "n_mining_seeds": 728,
+    "n_mining_variants": 1456,
+    "hard_selected": 16000,
+    "candidate_pool": 160000
+  }
+}

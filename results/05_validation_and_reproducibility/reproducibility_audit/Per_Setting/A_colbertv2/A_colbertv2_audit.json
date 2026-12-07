@@ -1,0 +1,23 @@
+{
+  "model": "colbertv2",
+  "checkpoint": "colbert-ir/colbertv2.0",
+  "corpus": "A",
+  "fingerprint": "6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0",
+  "n_docs": 6637,
+  "n_repro_seeds": 15,
+  "n_approved_paraphrases": 96,
+  "n_fresh_queries": 126,
+  "control_review_source": "single_AI_semantic_proposals_NOT_human_verified",
+  "native_scoring": "exact_maxsim_dot",
+  "topk": 100,
+  "index_dtype": "float32",
+  "comment": "New paraphrases freshly scored, original/CS from frozen Stage3 except reproducibility subset, fresh-process rerun not independent implementation.",
+  "repro_top10_exact_order_rate": 1.0,
+  "repro_max_abs_score_diff": 3.815085937830531e-06,
+  "repro_strict_pass_all": true,
+  "software": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3"
+  }
+}

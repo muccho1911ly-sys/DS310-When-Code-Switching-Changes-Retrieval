@@ -1,0 +1,9 @@
+run_id,query_id,qrel_key,n_rel,n_retrieved,first_rel_rank,status,ndcg@10,rr@10
+run_pilot_en,s524332-en,524332,1,5,2.0,found,0.6309297535714575,0.5
+run_pilot_en,s524332-en-de-01-cs,524332,1,5,3.0,found,0.5,0.3333333333333333
+run_pilot_en,s524447-en,524447,3,5,1.0,found,0.7653606369886217,1.0
+run_pilot_en,s524447-en-de-01-cs,524447,3,5,1.0,found,0.7039180890341347,1.0
+run_pilot_de,s524332-de,524332,1,5,1.0,found,1.0,1.0
+run_pilot_de,s524332-en-de-01-cs,524332,1,5,1.0,found,1.0,1.0
+run_pilot_de,s524447-de,524447,3,5,1.0,found,0.7653606369886217,1.0
+run_pilot_de,s524447-en-de-01-cs,524447,3,5,,not_in_topk,0.0,0.0

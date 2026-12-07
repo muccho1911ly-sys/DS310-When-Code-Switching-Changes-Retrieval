@@ -1,0 +1,7 @@
+corpus,model,n,subword_delta_coef,HC3_ci_low,HC3_ci_high,p_value_exploratory,method
+A,colbertv2,313,-0.05226434779641838,-0.07484894837745228,-0.029679747215384477,5.742157837986148e-06,Exploratory adjusted OLS HC3; tokenizer offsets NOT equivalent to scoring vectors
+A,colbertx,313,-0.0012313085050782479,-0.02604594784726117,0.023583330837104677,0.9225247689966151,Exploratory adjusted OLS HC3; tokenizer offsets NOT equivalent to scoring vectors
+A,jina,313,0.002567921249768965,-0.018251295746166483,0.02338713824570441,0.8089743509021197,Exploratory adjusted OLS HC3; tokenizer offsets NOT equivalent to scoring vectors
+B,colbertv2,313,-0.060248276756492636,-0.08689805960393635,-0.033598493909048927,9.380909183981734e-06,Exploratory adjusted OLS HC3; tokenizer offsets NOT equivalent to scoring vectors
+B,colbertx,313,-0.006476287491628947,-0.04356033302566002,0.030607758042402133,0.732136875121856,Exploratory adjusted OLS HC3; tokenizer offsets NOT equivalent to scoring vectors
+B,jina,313,0.0014685126843589427,-0.0223044675827503,0.025241492951468186,0.9036343497603,Exploratory adjusted OLS HC3; tokenizer offsets NOT equivalent to scoring vectors

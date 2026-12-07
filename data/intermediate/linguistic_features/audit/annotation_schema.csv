@@ -1,0 +1,24 @@
+﻿field,type,required_at,source,meaning,example
+seed_id,str,required,H02,Stable information need; group key,s524332
+query_id,str,required,H02,Original query ID,s524332-en
+qid_source,str/int,required,H02,Source mMARCO query ID,524332
+lang,"enum(en,de)",required,H02,Query language,en
+phrase_id,str,required,H03,Unique candidate ID within H03 output,s524332-en-p0001
+span_text,str,required,H03,"Proposed EN/DE phrase, not yet code-switched",headaches
+char_start,int,required,H03,Zero-based inclusive start in H02 text,9
+char_end,int,required,H03,Zero-based exclusive end in H02 text,18
+pos_pattern,str,required,H03,Universal POS tags of words in span,NOUN
+head_pos,str,required,H03,"Syntactic head POS, if parser identified one",NOUN
+span_type,enum,required,H03,named_entity / noun_phrase / verb_phrase / content_word / function_word,noun_phrase
+entity_label,str/blank,optional,H03,NER tag only if entity pipeline produced this span,ORG
+n_words,int,required,H03,spaCy word-token count (not subword count),2
+rel_pos,"float[0,1]",required,H03,char_start / len(query text),0.20
+pos_quality,enum,required,H03,auto_spacy; requires human review for challenging examples,auto_spacy
+alignment_method,str,optional,H03,simalign_itermax_auto if optional alignment enabled,simalign_itermax_auto
+alignment_status,enum,optional,H03,candidate_unverified; not a gold translation pair,candidate_unverified
+n_sub_before,int,optional,TR01/T04,"Tokenizer/model-specific, not a linguistic span field",4
+n_sub_after,int,optional,TR01/T04,Tokenizer/model-specific on code-switched query,5
+pair_id,str,H04 only,H04/TR03,Identifier for validated original/switched pair,s524332-en-de-01
+meaning_preserved,yes/no/unsure,H04 only,H04,"Human judgement, never auto-filled by alignment",yes
+naturalness,hard_to_accept/awkward/acceptable,H04 only,H04,Human judgement for actual switched query,acceptable
+relevance_preserved,yes/no/unsure,H04 only,H04,Human judgement of information need,yes

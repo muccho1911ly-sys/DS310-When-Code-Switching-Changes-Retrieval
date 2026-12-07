@@ -1,0 +1,7 @@
+model,dataset,n_documents,n_queries,document_encode_sec,query_encode_sec,scoring_sec,evaluation_kind,corpus_complete,peak_vram_gib
+ColBERT-X / PLAID-X,SciFact-EN,5183,25,66.74018077899996,0.23279287500031387,3.98098615000049,full corpus exhaustive,True,2.7338685989379883
+ColBERT-X / PLAID-X,GermanQuAD-DE,474,25,6.657050320000053,0.20666446700010965,0.367614985000273,full test-context corpus exhaustive,True,2.7338685989379883
+Jina-ColBERT-v2,SciFact-EN,5183,25,448.50837711099985,0.3018705049998971,3.4451551319968985,full corpus exhaustive,True,
+Jina-ColBERT-v2,GermanQuAD-DE,474,25,41.49855336299993,0.2754028840004139,0.30706284800066896,full test-context corpus exhaustive,True,
+ColBERTv2.0,SciFact-EN,5183,25,60.81684560200006,0.10303786100030266,2.8578955000079986,full corpus exhaustive,True,
+ColBERTv2.0,GermanQuAD-DE,474,25,5.59579758100017,0.09084487799918861,0.2658956779996515,full test-context corpus exhaustive,True,

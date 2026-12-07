@@ -1,0 +1,53 @@
+﻿criterion,annotator,label,count
+Alignment,Hien,No,52
+Alignment,Hien,Yes,448
+Alignment,Hien,Uncertain,0
+Alignment,Tuan,No,181
+Alignment,Tuan,Yes,311
+Alignment,Tuan,Uncertain,8
+Alignment,Trinh,No,169
+Alignment,Trinh,Yes,331
+Alignment,Trinh,Uncertain,0
+Alignment,T4,No,194
+Alignment,T4,Yes,302
+Alignment,T4,Uncertain,4
+Meaning,Hien,No,52
+Meaning,Hien,Yes,448
+Meaning,Hien,Uncertain,0
+Meaning,Tuan,No,73
+Meaning,Tuan,Yes,422
+Meaning,Tuan,Uncertain,5
+Meaning,Trinh,No,49
+Meaning,Trinh,Yes,451
+Meaning,Trinh,Uncertain,0
+Meaning,T4,No,191
+Meaning,T4,Yes,304
+Meaning,T4,Uncertain,5
+Naturalness,Hien,1,58
+Naturalness,Hien,2,442
+Naturalness,Hien,3,0
+Naturalness,Hien,Uncertain,0
+Naturalness,Tuan,1,151
+Naturalness,Tuan,2,173
+Naturalness,Tuan,3,176
+Naturalness,Tuan,Uncertain,0
+Naturalness,Trinh,1,143
+Naturalness,Trinh,2,205
+Naturalness,Trinh,3,152
+Naturalness,Trinh,Uncertain,0
+Naturalness,T4,1,197
+Naturalness,T4,2,229
+Naturalness,T4,3,74
+Naturalness,T4,Uncertain,0
+Same info need,Hien,No,52
+Same info need,Hien,Yes,448
+Same info need,Hien,Uncertain,0
+Same info need,Tuan,No,30
+Same info need,Tuan,Yes,439
+Same info need,Tuan,Uncertain,31
+Same info need,Trinh,No,49
+Same info need,Trinh,Yes,451
+Same info need,Trinh,Uncertain,0
+Same info need,T4,No,94
+Same info need,T4,Yes,399
+Same info need,T4,Uncertain,7

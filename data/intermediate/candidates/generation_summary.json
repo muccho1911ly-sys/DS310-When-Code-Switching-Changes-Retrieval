@@ -1,0 +1,26 @@
+{
+  "status": "PASS_TECHNICAL",
+  "scope": "automatic_alignment_and_candidate_generation_ONLY",
+  "gold_dataset": false,
+  "human_review_done": false,
+  "selected_seed_pairs": 5283,
+  "processed_seed_pairs": 5283,
+  "n_ok_seeds": 5283,
+  "n_no_candidate_seeds": 0,
+  "n_error_seeds": 0,
+  "n_candidates_generated": 15386,
+  "candidate_types": {
+    "noun_phrase": 5085,
+    "content_word": 4902,
+    "function_word": 4042,
+    "verb_phrase": 912,
+    "named_entity": 445
+  },
+  "alignment_methods": {
+    "inter": 14998,
+    "itermax": 388
+  },
+  "validation_status": "candidate_unverified",
+  "generated_utc": "2026-11-16T08:45:00.687704+00:00",
+  "python": "3.13.18"
+}

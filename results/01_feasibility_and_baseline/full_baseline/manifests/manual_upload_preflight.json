@@ -1,0 +1,19 @@
+{
+  "status": "INPUT_PREPARATION_PASS__GPU_MODELS_NOT_RUN",
+  "n_queries": 1041,
+  "n_docs_en": 6637,
+  "n_qrels_positive": 1115,
+  "split_counts": {
+    "exploration": 518,
+    "confirmation": 313,
+    "development": 210
+  },
+  "corpus_fingerprint": "6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0",
+  "input_sha256": {
+    "cs_gold_main_local_1041.csv": "af7442f94967938e86577a56c452ec2aabfd39f1f9e52dbcd462222970f7ee47",
+    "documents.csv": "5518f9b13630ad59f1afd6c15e8aa0086f959a8a5321217cd6841491ffe5753c",
+    "qrels.csv": "29c9e8ec83f20d5d3c4c869fd0991b452dd9b65a6b1a9725d8f9c3fc2eb644bd"
+  },
+  "dataset_scope": "1,041 user-reviewed local EN→DE pairs; original EN queries for baseline",
+  "qrels_note": "Only ID integrity checked. Document relevance not independently adjudicated."
+}

@@ -1,0 +1,16 @@
+{
+  "environment_isolation": "PLAID-X Python 3.11 subprocess; ST models in Colab kernel",
+  "utc": "2026-10-26T17:13:19.072521+00:00",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "python": "3.13.16",
+  "random_seed": 2026,
+  "notebook_revision": "plaidx_doc_list_fix_and_scoring_alignment_v2",
+  "query_sample_size": 25,
+  "doc_subsample": false,
+  "protocol": "Exact brute-force scoring on full selected corpus; no ANN index",
+  "plaidx_ready": true,
+  "plaidx_environment": "/content/t1_plaidx_py311",
+  "output_dir": "/content/drive/MyDrive/T1_model_feasibility/outputs"
+}

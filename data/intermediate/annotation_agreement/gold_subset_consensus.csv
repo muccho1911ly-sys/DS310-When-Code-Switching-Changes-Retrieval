@@ -1,0 +1,113 @@
+﻿candidate_id,phase,span_type,original_query,parallel_query,source_span,target_span,cs_query,Alignment,Meaning,Naturalness,Same info need,consensus_decision
+cs_3a31c362468adfe8,Pilot,function_word,what to do for a sore wrist,Was tun bei einem wunden Handgelenk,for,bei,what to do bei a sore wrist,Yes,Yes,2,Yes,Accept
+cs_36449a2f3755e778,Pilot,content_word,cause of the bipolar disorder,Ursache der bipolaren Störung,bipolar,bipolaren,cause of the bipolaren disorder,Yes,Yes,2,Yes,Accept
+cs_da6076b5a908e6ac,Pilot,content_word,what is the oldest constitutional republic,was ist die älteste verfassungsrepublik,oldest,älteste,what is the älteste constitutional republic,Yes,Yes,2,Yes,Accept
+cs_c301a8bb1634c206,Pilot,noun_phrase,what is the plural of kohlrabies,Was ist der Plural von Kohlrabi?,what,Was,Was is the plural of kohlrabies,Yes,Yes,2,Yes,Accept
+cs_ea0b71973c1a3be6,Pilot,function_word,what does svi stand for on p&l,wofür steht svi auf p&l,on,auf,what does svi stand for auf p&l,Yes,Yes,2,Yes,Accept
+cs_708f449d62cee0e2,Pilot,content_word,who created the song danny boy,wer hat das lied danny boy kreiert,created,hat,who hat the song danny boy,No,No,1,No,Reject
+cs_13b30a5613d04179,Pilot,function_word,what do you mean by crude,was meinst du mit grob,by,mit,what do you mean mit crude,Yes,Yes,2,Yes,Accept
+cs_68c0d10b002a9062,Pilot,noun_phrase,what removes plaque from arteries,was entfernt Plaque aus den Arterien,what,was,was removes plaque from arteries,Yes,Yes,2,Yes,Accept
+cs_953a8fd61d2394ad,Pilot,function_word,weather in santo domingo in feb,wetter in santo domingo im februar,in,im,weather in santo domingo im feb,Yes,Yes,2,Yes,Accept
+cs_4d8f24f9d4219078,Pilot,content_word,how much waste does the average american make,wie viel müll macht der durchschnittliche amerikaner,much,viel,how viel waste does the average american make,Yes,Yes,2,Yes,Accept
+cs_57221a0d1ff52c5c,Pilot,named_entity,when wa american blues originated,als der amerikanische blues entstand,american,amerikanische,when wa amerikanische blues originated,Yes,Yes,2,Yes,Accept
+cs_416fa588374f136c,Pilot,verb_phrase,what are some tissues found in the skin,Welche Gewebe findet man in der Haut?,found in the skin,findet man in der Haut,what are some tissues findet man in der Haut,Yes,Yes,2,Yes,Accept
+cs_3c8e23e318a79061,Pilot,function_word,what are deposit solutions banking,Was sind Einlagenlösungen Banking,are,sind,what sind deposit solutions banking,Yes,Yes,2,Yes,Accept
+cs_a1cac8d1d6ca0b75,Pilot,function_word,where is cabo de hornos?,Wo ist Cabo de Hornos?,where,Wo,Wo is cabo de hornos?,Yes,Yes,2,Yes,Accept
+cs_de62c9db2cfe8084,Pilot,content_word,how long do dissolvable stitches take,wie lange dauern auflösbare stiche,long,lange,how lange do dissolvable stitches take,Yes,Yes,2,Yes,Accept
+cs_73ffc77c2b6ff81b,Pilot,named_entity,when was outlet founded thurman,wann wurde das Outlet gegründet thurman,founded thurman,gegründet thurman,when was outlet gegründet thurman,Yes,Yes,2,Yes,Accept
+cs_ed18f9a45adbb51c,Pilot,content_word,what does excel isna mean,was bedeutet excel isna,mean,bedeutet,what does excel isna bedeutet,Yes,Yes,2,Yes,Accept
+cs_4c806b20818b333f,Pilot,content_word,which quarks have a positive charge,welche Quarks haben eine positive Ladung,have,haben,which quarks haben a positive charge,Yes,Yes,2,Yes,Accept
+cs_21e15193c3570bd9,Main,content_word,dimensions of lazy susan base cabinet,Abmessungen von Lazy Susan Unterschrank,base,Susan,dimensions of lazy susan Susan cabinet,No,No,1,No,Reject
+cs_e12eed50d96791b9,Main,function_word,weather in malaga spain in april,"Wetter in Malaga, Spanien im April",in,im,weather in malaga spain im april,Yes,Yes,2,Yes,Accept
+cs_9bf971213ea1bbae,Main,content_word,tsca definition malpractice claim,tsca-Definitionsfehlerbehauptung,tsca,tsca-Definitionsfehlerbehauptung,tsca-Definitionsfehlerbehauptung definition malpractice claim,No,No,1,No,Reject
+cs_d119f3bce2459c46,Main,content_word,health effects of styrofoam cups,gesundheitliche Auswirkungen von Styroporbechern,health,gesundheitliche,gesundheitliche effects of styrofoam cups,Yes,Yes,2,Yes,Accept
+cs_c6c34c36548b6e5b,Main,content_word,how much fat is in broccoli,wie viel fett ist in brokkoli,much,viel,how viel fat is in broccoli,Yes,Yes,2,Yes,Accept
+cs_4d28759eb55a45c3,Main,function_word,what cars does ford build,Welche Autos baut Ford?,what,Welche,Welche cars does ford build,Yes,Yes,2,Yes,Accept
+cs_dba48b129f5f0efc,Main,function_word,what county is los lunas,Welche Grafschaft ist Los Lunas?,what,Welche,Welche county is los lunas,Yes,Yes,2,Yes,Accept
+cs_4026d35250e2b56b,Main,content_word,view pay stub,Gehaltsabrechnung ansehen,pay,ansehen,view ansehen stub,No,No,1,No,Reject
+cs_bd6dd537d71f611c,Main,function_word,temperature in april in bali,Temperatur im April auf Bali,in,auf,temperature in april auf bali,Yes,Yes,2,Yes,Accept
+cs_41cc99f4da1f1653,Main,content_word,how long does oxy last,wie lange hält oxy,long,lange,how lange does oxy last,Yes,Yes,2,Yes,Accept
+cs_126e8b14c0beabed,Main,content_word,what kind of coding does abantecart use?,Welche Codierung verwendet abantecart?,use,verwendet,what kind of coding does abantecart verwendet?,Yes,Yes,2,Yes,Accept
+cs_e7e09a2d6f252170,Main,content_word,what does the rellis campus name mean,was bedeutet der rellis campus name,mean,bedeutet,what does the rellis campus name bedeutet,Yes,Yes,2,Yes,Accept
+cs_b53ec6b1cb549b0b,Main,noun_phrase,what is va home loan coe,was ist ein wohnungsbaudarlehen coe,what,was,was is va home loan coe,Yes,Yes,2,Yes,Accept
+cs_56aec5150c0355f1,Main,content_word,what gland secrete epinephrine,welche drüse sondert epinephrin ab,secrete,sondert,what gland sondert epinephrine,Yes,Yes,2,Yes,Accept
+cs_0b2001259b306bd1,Main,function_word,who plays archie's mom on riverdale,wer spielt Archies Mutter auf Riverdale,on,auf,who plays archie's mom auf riverdale,Yes,Yes,2,Yes,Accept
+cs_d05a926b5569ccc6,Main,function_word,how secure is keepass,wie sicher ist Keepass,is,ist,how secure ist keepass,Yes,Yes,2,Yes,Accept
+cs_7adb418a8c7ba1a3,Main,function_word,when was alice walker born,wann wurde alice walker geboren,was,wurde,when wurde alice walker born,Yes,Yes,2,Yes,Accept
+cs_7dca00cd1e89439b,Main,named_entity,largest state in usa new twenty,größter staat in den usa neue zwanzig,twenty,zwanzig,largest state in usa new zwanzig,Yes,Yes,2,Yes,Accept
+cs_7a918811e96b5c0c,Main,content_word,what does slough mean,was bedeutet schlamm,mean,schlamm,what does slough schlamm,No,No,1,No,Reject
+cs_3be259e520524df8,Main,content_word,what is a studio room in assisted living,Was ist ein Studiozimmer im Betreuten Wohnen,assisted,Betreuten,what is a studio room in Betreuten living,Yes,Yes,2,Yes,Accept
+cs_24c07960baefd1c4,Main,content_word,causes of getting winded easily,"Ursachen, um leicht in die Luft zu kommen",winded,leicht,causes of getting leicht easily,No,No,1,No,Reject
+cs_1dea3d92ef9dcc64,Main,content_word,do expedia prices include tax,Sind die Expedia-Preise inklusive Steuern?,include,inklusive,do expedia prices inklusive tax,Yes,Yes,2,Yes,Accept
+cs_d52905433bb2c6a3,Main,function_word,what is broth,was ist brühe,is,ist,what ist broth,Yes,Yes,2,Yes,Accept
+cs_4d7bdc4102d6e863,Main,function_word,what is capital restructuring,was ist kapitalrestrukturierung,is,ist,what ist capital restructuring,Yes,Yes,2,Yes,Accept
+cs_38bf3b1d8eee88f2,Main,function_word,what is the president for?,wofür ist der präsident?,is,ist,what ist the president for?,Yes,Yes,2,Yes,Accept
+cs_799eeddac3526fb3,Main,content_word,what does creek mean,was bedeutet bach,mean,bach,what does creek bach,No,No,1,No,Reject
+cs_1bedad4b60a82af3,Main,function_word,largest container ship in the world,größtes Containerschiff der Welt,the,der,largest container ship in der world,Yes,Yes,2,Yes,Accept
+cs_c0092e8fa2097204,Main,verb_phrase,why should i have my adenoids removed,Warum sollte ich meine Polypen entfernen lassen?,my adenoids removed,meine Polypen entfernen,why should i have meine Polypen entfernen,Yes,Yes,2,Yes,Accept
+cs_f18b76c4c36a9fe8,Main,content_word,what did imus ranch sell for,wofür hat die imus ranch verkauft?,sell,verkauft,what did imus ranch verkauft for,Yes,Yes,2,Yes,Accept
+cs_29e511f3d75e035e,Main,function_word,what is the dependent type,was ist der abhängige typ,is,ist,what ist the dependent type,Yes,Yes,2,Yes,Accept
+cs_787a1bd914c259ca,Main,function_word,how many miles across is montana,wie viele kilometer ist montana groß,how,wie,wie many miles across is montana,Yes,Yes,2,Yes,Accept
+cs_a5f203fd311272cb,Main,function_word,who was carlomagno,wer war carlomagno,was,war,who war carlomagno,Yes,Yes,2,Yes,Accept
+cs_ee2f891996126522,Main,content_word,what does contralateral mean?,was bedeutet kontralateral,mean,bedeutet,what does contralateral bedeutet?,Yes,Yes,2,Yes,Accept
+cs_e8da2eb4c0fc1588,Main,function_word,who started the tesla car company,wer hat die tesla autofirma gegründet,the,die,who started die tesla car company,Yes,Yes,2,Yes,Accept
+cs_bdd8f626e5387c26,Main,content_word,when did blender come out,wann kam der blender raus,come,kam,when did blender kam out,Yes,Yes,2,Yes,Accept
+cs_b01a31ea4ff90ca7,Main,content_word,what could cause soreness of heel,was kann schmerzen an der ferse verursachen?,cause,verursachen,what could verursachen soreness of heel,Yes,Yes,2,Yes,Accept
+cs_9c15b3d954997721,Main,noun_phrase,what is infinite tv,was ist unendliches fernsehen,what,was,was is infinite tv,Yes,Yes,2,Yes,Accept
+cs_ad77b48c2fc498a5,Main,function_word,what is the job description for insurance company,Wie lautet die Stellenbeschreibung für eine Versicherungsgesellschaft?,is,lautet,what lautet the job description for insurance company,Yes,Yes,2,Yes,Accept
+cs_93cba1162db68b58,Main,function_word,in tax terms what is actc,in steuerlicher Hinsicht was ist actc,is,ist,in tax terms what ist actc,Yes,Yes,2,Yes,Accept
+cs_9627cf186a70dd9b,Main,function_word,what is the curfew for minors in hawaii,Was ist die Ausgangssperre für Minderjährige in Hawaii?,is,ist,what ist the curfew for minors in hawaii,Yes,Yes,2,Yes,Accept
+cs_c833f3988ad05929,Main,function_word,what is the correct height for step handrails,Was ist die richtige Höhe für Stufenhandläufe?,is,ist,what ist the correct height for step handrails,Yes,Yes,2,Yes,Accept
+cs_b892d3c3fba81632,Main,content_word,what is a variable factor,Was ist ein variabler Faktor,variable,variabler,what is a variabler factor,Yes,Yes,2,Yes,Accept
+cs_ffd2697896512370,Main,noun_phrase,what are the different kinds of arthritis,Welche Arten von Arthritis gibt es?,what,Welche,Welche are the different kinds of arthritis,Yes,Yes,2,Yes,Accept
+cs_9e88150bc7591797,Main,function_word,what is slack space,was ist schlafraum,is,ist,what ist slack space,Yes,Yes,2,Yes,Accept
+cs_8be9309ce0f21f5c,Main,function_word,how expensive is sydney,wie teuer ist sydney,is,ist,how expensive ist sydney,Yes,Yes,2,Yes,Accept
+cs_2aa7f65266b85c37,Main,function_word,weather in copenhagen denmark in may,wetter in kopenhagen dänemark im mai,in,im,weather in copenhagen denmark im may,Yes,Yes,2,Yes,Accept
+cs_91c5f510b5f3263d,Main,verb_phrase,what is milk thistle useful in treating?,Was ist bei der Behandlung von Mariendistel nützlich?,treating,Behandlung,what is milk thistle useful in Behandlung?,Yes,Yes,2,Yes,Accept
+cs_c189e3ec743508af,Main,noun_phrase,what do oil do to your body,Was macht Öl mit deinem Körper?,your body,deinem Körper,what do oil do to deinem Körper,Yes,Yes,2,Yes,Accept
+cs_c71bdea1ade938dc,Main,function_word,what xbox services are down,Welche Xbox-Dienste sind ausgefallen?,are,sind,what xbox services sind down,Yes,Yes,2,Yes,Accept
+cs_34ebef8c7f5ef235,Main,noun_phrase,crew fort worth application,Besatzungsfestung lohnt sich,crew,Besatzungsfestung,Besatzungsfestung fort worth application,No,No,1,No,Reject
+cs_3574a762c4840c38,Main,function_word,types of open channel flow,Arten der offenen Kanalströmung,of,der,types der open channel flow,Yes,Yes,2,Yes,Accept
+cs_5a0bc8c55f85794f,Main,function_word,who are laura and petrarch,wer sind laura und petrarch,are,sind,who sind laura and petrarch,Yes,Yes,2,Yes,Accept
+cs_497f4f7c8df073a5,Main,verb_phrase,who came up with punctuated equilibrium,wer hat sich das unterbrochene Gleichgewicht ausgedacht,punctuated,unterbrochene,who came up with unterbrochene equilibrium,Yes,Yes,2,Yes,Accept
+cs_c31100f8cf87afb0,Main,function_word,what part of the body a serous membrane,welcher Teil des Körpers eine seröse Membran,what,welcher,welcher part of the body a serous membrane,Yes,Yes,2,Yes,Accept
+cs_491de7d615358896,Main,content_word,where does qatar fly,wo fliegt katar,fly,fliegt,where does qatar fliegt,Yes,Yes,2,Yes,Accept
+cs_238ffc56af8690c3,Main,noun_phrase,the clavicle is what to the sternum,das Schlüsselbein ist was für das Brustbein,what,was,the clavicle is was to the sternum,Yes,Yes,2,Yes,Accept
+cs_54753ba3acfe8e64,Main,function_word,what causes a dishwasher to leak on floor,"Was führt dazu, dass eine Spülmaschine auf dem Boden ausläuft?",on,auf,what causes a dishwasher to leak auf floor,Yes,Yes,2,Yes,Accept
+cs_5ff0b4c58f208ff5,Main,named_entity,how many pounds is in a metric ton,Wie viel Pfund sind in einer metrischen Tonne?,a metric ton,einer metrischen Tonne,how many pounds is in einer metrischen Tonne,Yes,Yes,2,Yes,Accept
+cs_3b5b4481dc62b48c,Main,noun_phrase,causes of mild anemia,Ursachen einer leichten Anämie,mild anemia,leichten Anämie,causes of leichten Anämie,Yes,Yes,2,Yes,Accept
+cs_76b2b1999d8dd3f2,Main,function_word,who is the character cain on lucifer,wer ist der charakter kain auf lucifer,is,ist,who ist the character cain on lucifer,Yes,Yes,2,Yes,Accept
+cs_c9b1e868cbf18e24,Main,content_word,what game of thrones actor died recently,Welcher Game of Thrones-Schauspieler ist kürzlich gestorben?,died,gestorben,what game of thrones actor gestorben recently,Yes,Yes,2,Yes,Accept
+cs_5870687d01e10044,Main,function_word,what county is pennsboro wv in?,in welchem ​​bezirk liegt pennsboro wv?,is,liegt,what county liegt pennsboro wv in?,Yes,Yes,2,Yes,Accept
+cs_09273dc3ac6cc80b,Main,content_word,how was the radar used,wie wurde das Radar verwendet,used,verwendet,how was the radar verwendet,Yes,Yes,2,Yes,Accept
+cs_a8296c87945d61e6,Main,function_word,what is the properties of breadfruit flour,Welche Eigenschaften hat Brotfruchtmehl?,of,hat,what is the properties hat breadfruit flour,No,No,1,No,Reject
+cs_a29a7137f8f7aad7,Main,content_word,how old is singer johnny lee,wie alt ist sänger johnny lee,old,alt,how alt is singer johnny lee,Yes,Yes,2,Yes,Accept
+cs_24caf9257a145189,Main,noun_phrase,did eric holder ever recuse himself,Hat Eric Holder sich jemals zurückgezogen?,himself,sich,did eric holder ever recuse sich,Yes,Yes,2,Yes,Accept
+cs_620dba1cd1e4c02c,Main,named_entity,calories italian beef sandwich,Kalorien italienisches Rindfleisch-Sandwich,italian,italienisches,calories italienisches beef sandwich,Yes,Yes,2,Yes,Accept
+cs_f474017e550149d0,Main,function_word,what eating disorder is bn,welche essstörung ist bn,is,ist,what eating disorder ist bn,Yes,Yes,2,Yes,Accept
+cs_1ecb7bfec8e4b28f,Main,function_word,causes of death in the world's history,Todesursachen in der Weltgeschichte,the,der,causes of death in der world's history,Yes,Yes,2,Yes,Accept
+cs_c798bd554b690447,Main,named_entity,what are cuban links,was sind kubanische links,cuban,kubanische,what are kubanische links,Yes,Yes,2,Yes,Accept
+cs_d85f71b63e41145f,Main,named_entity,when were the first call,wann waren die ersten anrufe,first,ersten,when were the ersten call,Yes,Yes,2,Yes,Accept
+cs_f1e13ec4be41b827,Main,content_word,what is institutional discrimination?,Was ist institutionelle Diskriminierung?,institutional,institutionelle,what is institutionelle discrimination?,Yes,Yes,2,Yes,Accept
+cs_5629b5a8ddd7aba8,Main,noun_phrase,number of endangered plant species hawaii,anzahl gefährdeter pflanzenarten hawaii,endangered plant species,gefährdeter pflanzenarten,number of gefährdeter pflanzenarten hawaii,Yes,Yes,2,Yes,Accept
+cs_82cecb3905c4769c,Main,function_word,what is siam,was ist siam,is,ist,what ist siam,Yes,Yes,2,Yes,Accept
+cs_73a735cc98ea4aec,Main,content_word,reaction augmentin symptoms,reaktionsverstärkungssymptome,augmentin,reaktionsverstärkungssymptome,reaction reaktionsverstärkungssymptome symptoms,No,No,1,No,Reject
+cs_fdc089f5bf57b856,Main,noun_phrase,when can eviction proceeding start on a rental,Wann kann das Räumungsverfahren bei einer Anmietung beginnen?,a rental,einer Anmietung,when can eviction proceeding start on einer Anmietung,Yes,Yes,2,Yes,Accept
+cs_32ae44a97df8300f,Main,noun_phrase,sandra bullock is she republican or democrat,Sandra Bullock ist sie Republikanerin oder Demokratin?,she,sie,sandra bullock is sie republican or democrat,Yes,Yes,2,Yes,Accept
+cs_3ecf1f306bd393c9,Main,noun_phrase,what are the four different types of parking?,Welche vier Parktypen gibt es?,what,Welche,Welche are the four different types of parking?,Yes,Yes,2,Yes,Accept
+cs_d302bc9cd93d1b04,Main,function_word,what does btu stand for in diesel,wofür steht btu beim diesel,in,beim,what does btu stand for beim diesel,Yes,Yes,2,Yes,Accept
+cs_045eaa4b3c59efa9,Main,function_word,jo boaler what is number sense,"Jo Boaler, was ist Zahlensinn?",is,ist,jo boaler what ist number sense,Yes,Yes,2,Yes,Accept
+cs_100b6fbdbd75451f,Main,noun_phrase,what does cilostazol treat,Was behandelt Cilostazol?,what,Was,Was does cilostazol treat,Yes,Yes,2,Yes,Accept
+cs_fe16b334f78d7d1d,Main,content_word,what is the new trend for kitchen cabinets,Was ist der neue Trend für Küchenschränke,new,neue,what is the neue trend for kitchen cabinets,Yes,Yes,2,Yes,Accept
+cs_802d2254e078edae,Main,content_word,what convinces employees want,was überzeugt Mitarbeiter wollen,convinces,überzeugt,what überzeugt employees want,Yes,Yes,2,Yes,Accept
+cs_402894585e5dc67f,Main,named_entity,why is kinder gelt provide to german families,warum wird kindergelt deutschen familien zur verfügung gestellt?,german,deutschen,why is kinder gelt provide to deutschen families,Yes,Yes,2,Yes,Accept
+cs_3f5acd7cc25a9fd3,Main,noun_phrase,where did the tsunami hit,wo ist der tsunami angekommen,the tsunami,der tsunami,where did der tsunami hit,Yes,Yes,2,Yes,Accept
+cs_057c57150c9b1f63,Main,function_word,what is diflorasone diacetate cream used for,Wofür wird Diflorasondiacetat-Creme verwendet?,is,wird,what wird diflorasone diacetate cream used for,Yes,Yes,2,Yes,Accept
+cs_3017dcc72443476f,Main,function_word,name of donkey on hee haw,Name des Esels auf hee haw,on,auf,name of donkey auf hee haw,Yes,Yes,2,Yes,Accept
+cs_3ffaaf7154ea72e5,Main,function_word,how much is state gas tax in florida,Wie hoch ist die staatliche Gassteuer in Florida?,how,Wie,Wie much is state gas tax in florida,Yes,Yes,2,Yes,Accept
+cs_4732c06e3d76415c,Main,function_word,cost of hiv/aids yearly treatment,Kosten der HIV/Aids-Behandlung pro Jahr,of,der,cost der hiv/aids yearly treatment,Yes,Yes,2,Yes,Accept
+cs_9d3aec36fc90d0ae,Main,function_word,what is upper class limit,was ist die obere klassengrenze,is,ist,what ist upper class limit,Yes,Yes,2,Yes,Accept
+cs_b9cbe98e05c57dec,Main,content_word,what use mongodb,was nützt mongodb,use,nützt,what nützt mongodb,Yes,Yes,2,Yes,Accept
+cs_801f3e79de753110,Main,function_word,what are biokinetics,Was ist Biokinetik?,are,ist,what ist biokinetics,Yes,Yes,2,Yes,Accept
+cs_8dd6a36b0b907c1e,Main,function_word,what is rally in agile,was ist rallye in agil,is,ist,what ist rally in agile,Yes,Yes,2,Yes,Accept
+cs_56133721de0c9a73,Main,noun_phrase,what is the capital city in japan,was ist die hauptstadt in japan,what,was,was is the capital city in japan,Yes,Yes,2,Yes,Accept

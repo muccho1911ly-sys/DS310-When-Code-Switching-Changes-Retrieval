@@ -1,0 +1,53 @@
+{
+  "dataset_version": "cs_user_reviewed_v1.0.0",
+  "snapshot_date": "2026-11-17",
+  "status": "FROZEN_USER_REVIEWED_QUERY_SET_NOT_INDEPENDENTLY_DOCUMENT_QRELS_VERIFIED",
+  "selected_rows": 1049,
+  "unique_candidate_id": 1049,
+  "unique_seed_id": 1049,
+  "original_source_matches": 1049,
+  "original_query_matches_h02": 1049,
+  "replacement_and_span_offset_mismatches": 0,
+  "positive_qrels_linked": 1123,
+  "all_positive_docs_present_EN_and_DE": 1049,
+  "all_query_texts_present_H02": 1049,
+  "local_analysis_eligible_rows": 1041,
+  "full_query_replacement_rows_quarantined_from_main": 8,
+  "naturalness_level_2_accepted_under_user_confirmation": 983,
+  "naturalness_level_3": 66,
+  "three_human_consensus_evidence": 102,
+  "remaining_without_3_human_consensus_evidence": 947,
+  "human_confirmation": "User states they personally reviewed and found all 1049 Accept appropriate; not replaced by independently logged three-rater adjudication",
+  "document_semantic_reverification": "NOT_DONE",
+  "hard_negative_verification": "NOT_DONE",
+  "rounds_01_02_review_denominators": "UNKNOWN",
+  "round03_row_level_review_log": "NOT_SUPPLIED",
+  "observed_distinct_candidate_ids_lower_bound": 1430,
+  "observed_denominator_not_true_full_review_count": true,
+  "annotation_acceptance_rate_true_over_full_history": "NOT_IDENTIFIABLE_FROM_AVAILABLE_FILES",
+  "split_method": "sha256(\"EN-DE-CS-v1|\"+seed_id), sorted; proportions 50/20/30, no alternate variants of same seed in different splits",
+  "split_distribution": {
+    "exploration": 524,
+    "confirmation": 315,
+    "development": 210
+  },
+  "source_file_sha256": {
+    "accepted_cumulative_1049_provisional.csv": "cb060a9ec4212f068bd0c20a1ebbdc09586af20152431cd7054bea004de5fbf8",
+    "verification_registry_1049.csv": "1a631ff1525590f8c0752cf8c02068f0bd7688418d181b5d73ff03f1c1ed7211",
+    "CodeSwitch_Candidates_Results.zip": "f49a9372be6814327656891e101238a3fe999128ee38f92e128615387b69c2f0",
+    "Output GĐ1-20261117T043724Z-1-001.zip": "eb1d1727cf0ac48ac16c5a43fd49fedb9a27ba0fcee379069551f4850bd6d5fd",
+    "output.zip": "d6ab54928fde6ab203074d55490c8ddd38d3f2f4b2ec798ceeab84abae03b271"
+  },
+  "source_lineage": [
+    "GĐ1/H02 queries documents qrels",
+    "GĐ2 H03 full features",
+    "GĐ2 candidate generation",
+    "GĐ2 independent annotation agreement",
+    "Round01-08 cumulative lineage (some early logs absent)",
+    "User statement confirming review of 1049"
+  ],
+  "dataset/cs_gold.csv_sha256": "fb42ad5d7324dde43ce9c3e68e4328f5709292c31dbf49b28dc6f41a207b3419",
+  "dataset/cs_gold_main_local_1041.csv_sha256": "af7442f94967938e86577a56c452ec2aabfd39f1f9e52dbcd462222970f7ee47",
+  "dataset/out_of_scope_full_replacements_8.csv_sha256": "f1b6b27c331f71a2458f6eb5fa5234b6ad46deba0e0f453814e1912d93b8006f",
+  "dataset/qrels_links_1123.csv_sha256": "537034a26396cc6560389e177c9dd60b5ff1beae3fa03c98a6a894dbcd5acaec"
+}

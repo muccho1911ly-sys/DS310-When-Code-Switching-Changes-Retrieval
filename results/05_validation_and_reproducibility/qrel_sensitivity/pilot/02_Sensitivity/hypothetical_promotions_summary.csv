@@ -1,0 +1,5 @@
+﻿corpus,pool_topk,total_distinct_seed_doc_promotions,mean_per_seed,median_per_seed,max_per_seed
+A,1,317,0.3045148895292987,0.0,5
+A,3,6115,5.874159462055716,6.0,14
+B,1,702,0.6743515850144092,0.0,5
+B,3,5791,5.562920268972142,5.0,13

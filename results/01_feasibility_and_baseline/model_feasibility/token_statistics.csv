@@ -1,0 +1,10 @@
+model,query,raw_subwords,scoring_vectors
+ColBERT-X / PLAID-X,en,8,32
+ColBERT-X / PLAID-X,cs,8,32
+ColBERT-X / PLAID-X,de,10,32
+Jina-ColBERT-v2,en,8,32
+Jina-ColBERT-v2,cs,8,32
+Jina-ColBERT-v2,de,10,32
+ColBERTv2.0,en,8,32
+ColBERTv2.0,cs,10,32
+ColBERTv2.0,de,15,32

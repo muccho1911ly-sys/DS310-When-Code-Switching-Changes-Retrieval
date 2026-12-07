@@ -1,0 +1,151 @@
+﻿model,dataset,language,qid,seed_id,variant,pair_id,ndcg10,rr10,n_corpus,label_type
+ColBERT-X / PLAID-X,SciFact-EN,en,1024,1024,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,1130,1130,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,115,115,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,1225,1225,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,1232,1232,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,1336,1336,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,1344,1344,original,,0.43067655807339306,0.25,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,142,142,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,143,143,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,148,148,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,274,274,original,,0.6309297535714575,0.5,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,508,508,original,,0.0,0.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,516,516,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,535,535,original,,0.38685280723454163,0.2,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,560,560,original,,0.0,0.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,589,589,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,628,628,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,690,690,original,,0.0,0.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,718,718,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,721,721,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,775,775,original,,0.3562071871080222,0.16666666666666666,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,820,820,original,,0.0,0.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,873,873,original,,0.2716774977597197,0.3333333333333333,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,922,922,original,,1.0,1.0,5183,human IR qrels
+ColBERT-X / PLAID-X,SciFact-EN,en,975,975,original,,0.0,0.0,5183,human IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_36438,gq_36438,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_36440,gq_36440,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_36731,gq_36731,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_36750,gq_36750,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_36798,gq_36798,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_36835,gq_36835,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_37018,gq_37018,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_37485,gq_37485,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_37519,gq_37519,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_38003,gq_38003,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_38182,gq_38182,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_38275,gq_38275,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_38326,gq_38326,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_38347,gq_38347,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_38565,gq_38565,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_38607,gq_38607,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_40367,gq_40367,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_40383,gq_40383,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_40470,gq_40470,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_40553,gq_40553,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_41055,gq_41055,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_41118,gq_41118,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_41142,gq_41142,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_41611,gq_41611,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERT-X / PLAID-X,GermanQuAD-DE,de,gq_45661,gq_45661,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,1024,1024,original,,0.0,0.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,1130,1130,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,115,115,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,1225,1225,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,1232,1232,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,1336,1336,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,1344,1344,original,,0.0,0.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,142,142,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,143,143,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,148,148,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,274,274,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,508,508,original,,0.0,0.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,516,516,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,535,535,original,,0.31546487678572877,0.125,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,560,560,original,,0.0,0.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,589,589,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,628,628,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,690,690,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,718,718,original,,0.5,0.3333333333333333,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,721,721,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,775,775,original,,0.0,0.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,820,820,original,,0.6309297535714575,0.5,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,873,873,original,,0.5873259502392343,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,922,922,original,,1.0,1.0,5183,human IR qrels
+Jina-ColBERT-v2,SciFact-EN,en,975,975,original,,0.0,0.0,5183,human IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_36438,gq_36438,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_36440,gq_36440,original,,0.6309297535714575,0.5,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_36731,gq_36731,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_36750,gq_36750,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_36798,gq_36798,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_36835,gq_36835,original,,0.5,0.3333333333333333,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_37018,gq_37018,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_37485,gq_37485,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_37519,gq_37519,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_38003,gq_38003,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_38182,gq_38182,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_38275,gq_38275,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_38326,gq_38326,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_38347,gq_38347,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_38565,gq_38565,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_38607,gq_38607,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_40367,gq_40367,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_40383,gq_40383,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_40470,gq_40470,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_40553,gq_40553,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_41055,gq_41055,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_41118,gq_41118,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_41142,gq_41142,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_41611,gq_41611,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+Jina-ColBERT-v2,GermanQuAD-DE,de,gq_45661,gq_45661,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,SciFact-EN,en,1024,1024,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,1130,1130,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,115,115,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,1225,1225,original,,0.0,0.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,1232,1232,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,1336,1336,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,1344,1344,original,,0.43067655807339306,0.25,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,142,142,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,143,143,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,148,148,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,274,274,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,508,508,original,,0.0,0.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,516,516,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,535,535,original,,0.0,0.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,560,560,original,,0.0,0.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,589,589,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,628,628,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,690,690,original,,0.0,0.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,718,718,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,721,721,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,775,775,original,,0.0,0.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,820,820,original,,0.0,0.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,873,873,original,,0.36005461457723403,0.5,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,922,922,original,,1.0,1.0,5183,human IR qrels
+ColBERTv2.0,SciFact-EN,en,975,975,original,,0.0,0.0,5183,human IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_36438,gq_36438,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_36440,gq_36440,original,,0.3333333333333333,0.14285714285714285,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_36731,gq_36731,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_36750,gq_36750,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_36798,gq_36798,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_36835,gq_36835,original,,0.6309297535714575,0.5,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_37018,gq_37018,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_37485,gq_37485,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_37519,gq_37519,original,,0.6309297535714575,0.5,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_38003,gq_38003,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_38182,gq_38182,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_38275,gq_38275,original,,0.5,0.3333333333333333,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_38326,gq_38326,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_38347,gq_38347,original,,0.2890648263178879,0.1,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_38565,gq_38565,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_38607,gq_38607,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_40367,gq_40367,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_40383,gq_40383,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_40470,gq_40470,original,,0.6309297535714575,0.5,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_40553,gq_40553,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_41055,gq_41055,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_41118,gq_41118,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_41142,gq_41142,original,,0.6309297535714575,0.5,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_41611,gq_41611,original,,0.6309297535714575,0.5,474,QA-derived positive context; incomplete IR qrels
+ColBERTv2.0,GermanQuAD-DE,de,gq_45661,gq_45661,original,,1.0,1.0,474,QA-derived positive context; incomplete IR qrels

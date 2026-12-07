@@ -1,0 +1,9 @@
+case_id,model,seed_id,effect_category,original_query,cs_query,span_type,ΔnDCG_B,Δmargin_B_proxy,d_plus_provenance,d_competitor_provenance
+RQ2_003,jina,s882002,decrease,what normal blood pressure by age,what normal blood pressure by alter,noun_phrase,-1.0,-0.2839374550000002,inherited unverified,unjudged
+RQ2_007,jina,s766238,increase,what is lisa nationality,what is lisa nationalität,noun_phrase,0.569323442,0.7337131489999962,inherited unverified,unjudged
+RQ2_009,jina,s1011925,unchanged,what was the purpose of gladiators,what war the purpose of gladiators,function_word,0.0,-0.6531467439999972,inherited unverified,unjudged
+RQ2_014,colbertx,s682105,decrease,what is a dresser drawer,what is a dresser schublade,content_word,-1.0,-0.5847434999999983,inherited unverified,unjudged
+RQ2_017,colbertx,s321363,increase,how much is a switch,how viel is a switch,content_word,0.5,0.3569316860000029,inherited unverified,unjudged
+RQ2_021,colbertx,s626701,unchanged,what do you mean by crude,what do you mean mit crude,function_word,0.0,0.5166091920000007,inherited unverified,unjudged
+RQ2_027,colbertv2,s1003319,decrease,define the natural radioactivity,define die natürliche Radioaktivität,noun_phrase,-1.0,-5.393128394999996,inherited unverified,unjudged
+RQ2_033,colbertv2,s1017204,unchanged,what to do with beacon in minecraft,what to do mit beacon in minecraft,function_word,0.0,0.4609661109999994,inherited unverified,unjudged

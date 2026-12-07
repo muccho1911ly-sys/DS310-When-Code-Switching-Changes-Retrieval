@@ -1,0 +1,4 @@
+﻿model,split,n_queries,mean_ndcg@10,MRR@10,Hit@10,n_top10_misses,n_no_qrel_positives,n_docs,n_run_rows,checkpoint,corpus_fingerprint,n_repro_queries_checked
+jina,all,1041,0.98667091,0.98282901,0.99903939,1,0,6637,10410,jinaai/jina-colbert-v2,6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0,53
+colbertx,all,1041,0.97586682,0.96903466,0.99807877,2,0,6637,10410,hltcoe/plaidx-large-clef-mtd-mix-entries-mt5xxl-engeng,6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0,53
+colbertv2,all,1041,0.97878154,0.97386327,0.99423631,6,0,6637,10410,colbert-ir/colbertv2.0,6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0,53

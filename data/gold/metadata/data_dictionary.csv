@@ -1,0 +1,59 @@
+﻿column,description,origin
+pair_id,"Unique pair identifier, same as candidate_id",Derived from candidate/H02/H03 or deterministic split
+candidate_id,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+seed_id,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+query_id_en,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+query_id_de,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+original_query,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+parallel_query_de,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+cs_query,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+source_language,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+insert_language,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+source_span_en,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+target_span_de,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+en_char_start,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+en_char_end,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+de_char_start,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+de_char_end,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+source_phrase_id,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+span_type,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+head_pos,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+pos_pattern,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+source_entity_label,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+source_n_words,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+source_rel_pos,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+switch_position,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+span_length_bin,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+query_length_bin,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+query_n_chars,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+query_n_words,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+query_n_content_tokens,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+query_n_function_tokens,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+alignment_method,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+alignment_quality_flags,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+source_coverage,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+target_gap_tokens,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+alignment,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+meaning_preserved,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+naturalness,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+same_information_need,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+decision,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+original_annotation_status,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+annotation_batch,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+llm_rationale,See source candidate/H02/H03 and review annotations,Round08 + reserves cumulative candidate-quality labels
+user_review_asserted,User reports having personally reviewed the entire accepted pool,Derived from candidate/H02/H03 or deterministic split
+three_human_consensus,"Exact 3-annotator consensus from GĐ2 when available, else not evidenced",Derived from candidate/H02/H03 or deterministic split
+three_human_consensus_source,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+revised_naturalness_policy,User decision to retain Naturalness 2 (awkward but understandable) as eligible for accepted sample,Derived from candidate/H02/H03 or deterministic split
+strict_H04_naturalness_3_only,Whether sample meets stricter H04 preliminary naturalness recommendation,Derived from candidate/H02/H03 or deterministic split
+is_local_code_switch,Whether original English has content outside the replaced span,Derived from candidate/H02/H03 or deterministic split
+analysis_scope,main_local_switch or out_of_scope_full_replacement,Derived from candidate/H02/H03 or deterministic split
+has_inherited_qrels,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+n_inherited_positive_qrels,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split
+inherited_positive_doc_ids,Positive doc identifiers from H02 inherited qrels; not rejudged,Derived from candidate/H02/H03 or deterministic split
+positive_doc_present_EN_DE,All inherited positive qrels doc IDs present in H02 EN and DE corpora,Derived from candidate/H02/H03 or deterministic split
+qrels_document_semantics_manually_verified,"Always No, no supplied evidence of actual passage-level judgments",Derived from candidate/H02/H03 or deterministic split
+hard_negative_adjudicated,"Always No, no negative relevance adjudication",Derived from candidate/H02/H03 or deterministic split
+confirmatory_RQ1_RQ2_ready,Always No pending document-level evaluation checks,Derived from candidate/H02/H03 or deterministic split
+data_split,Deterministic exploration/development/confirmation assignment by seed_id,Derived from candidate/H02/H03 or deterministic split
+dataset_version,See source candidate/H02/H03 and review annotations,Derived from candidate/H02/H03 or deterministic split

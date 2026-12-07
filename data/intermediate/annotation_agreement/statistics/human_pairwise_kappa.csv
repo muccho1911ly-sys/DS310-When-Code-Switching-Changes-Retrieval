@@ -1,0 +1,13 @@
+﻿criterion,annotator_1,annotator_2,exact_agreement,cohen_kappa
+Alignment,Hien,Tuan,0.714,0.29389689907169647
+Alignment,Hien,Trinh,0.758,0.3489303086393182
+Alignment,Tuan,Trinh,0.89,0.7638876964025071
+Meaning,Hien,Tuan,0.832,0.26506614404703566
+Meaning,Hien,Trinh,0.87,0.28420403488679413
+Meaning,Tuan,Trinh,0.924,0.6613251100693391
+Naturalness,Hien,Tuan,0.432,0.13822401320580657
+Naturalness,Hien,Trinh,0.508,0.18594800656536248
+Naturalness,Tuan,Trinh,0.764,0.6449846561164931
+Same info need,Hien,Tuan,0.844,0.24663885025498367
+Same info need,Hien,Trinh,0.87,0.28420403488679413
+Same info need,Tuan,Trinh,0.912,0.5647098395362182

@@ -1,0 +1,11 @@
+{
+  "dataset_version": "cs_user_reviewed_v1.0.0",
+  "dataset_gold_status": "1049 user-reviewed, not all independently 3-rater adjudicated",
+  "primary_local_n": 1041,
+  "stage3_paired_rows": 6246,
+  "stage3_ranked_rows": 1249200,
+  "stage3_run_status": "technical_pass; qrels unverified; independent GPU rerun absent",
+  "RQ1_status": "STATS_DONE; tokenizer-dependent subword measurement missing",
+  "RQ2_status": "36 representative cases and proxy score/rank traces done; MaxSim vector-level GPU extraction not run",
+  "negative_qrels": "none; unjudged never relabeled negative"
+}

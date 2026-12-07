@@ -1,0 +1,2 @@
+results/02_paired_retrieval/raw_rankings/paired_retrieval.csv filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text

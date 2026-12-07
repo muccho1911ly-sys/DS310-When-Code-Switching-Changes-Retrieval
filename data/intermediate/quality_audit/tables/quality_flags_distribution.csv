@@ -1,0 +1,9 @@
+﻿flag,n_candidates,percentage
+single_word_switch,11181,72.67
+function_word_context_sensitive,4042,26.27
+multi_word_target,3588,23.32
+cross_boundary_links,1487,9.66
+partial_source_alignment,464,3.02
+noncontiguous_word_links,454,2.95
+named_entity_translation_sensitive,445,2.89
+itermax_fallback,388,2.52

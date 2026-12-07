@@ -1,0 +1,101 @@
+﻿control_id,seed_id,pair_id,span_type,original_en_query,existing_cs_query,proposed_en_same_language_paraphrase,changed_en_span,meaning_preserved_reviewer1,meaning_preserved_reviewer2,adjudicated_meaning_preserved,expected_control,status
+CTRL_EN_001,s1003114,cs_73ddf4272fd4b64a,content_word,where was paul newman born,where was paul newman geboren,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_002,s1003875,cs_edb3a647e091ca89,content_word,where was the mediterranean gecko introduced,where was the mediterrane gecko introduced,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_003,s1005520,cs_b0b54a12b9229460,content_word,which area codes are toll calls,which area codes are toll Anrufe,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_004,s1006459,cs_b53ddf63d032dfb5,content_word,when did ms become a state,when did ms become a staat,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_005,s1009668,cs_ab25c930db6c5092,content_word,which folate is known as mthfr,which Folat is known as mthfr,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_006,s1017498,cs_1b52a514a924de74,content_word,which planet is colder saturn or neptune,which planet is kälter saturn or neptune,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_007,s1022762,cs_363b0732f112e276,content_word,which vitamins are important,which Vitamine are important,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_008,s1022782,cs_d53bfd59c5c5f731,content_word,what percentage is taken out for taxes,what Prozentsatz is taken out for taxes,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_009,s1025270,cs_b0ddb0e621cd6fe6,content_word,what mammals eat birds,what säugetiere eat birds,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_010,s1027650,cs_126e8b14c0beabed,content_word,what kind of coding does abantecart use?,what kind of coding does abantecart verwendet?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_011,s1030271,cs_f86e20eb845e537f,content_word,what is the weather like in dominican republic,what is the wetter like in dominican republic,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_012,s1031502,cs_39c09fa21ea69cf6,content_word,what is the temperature in flagstaff az?,what is the Temperatur in flagstaff az?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_013,s1035247,cs_fe16b334f78d7d1d,content_word,what is the new trend for kitchen cabinets,what is the neue trend for kitchen cabinets,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_014,s1046648,cs_aea2210d6872e0e7,content_word,who played fiddle for boxcar willie,who spielte fiddle for boxcar willie,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_015,s1046750,cs_95a212fc7cc252ba,content_word,who played howard's mom,who gespielt howard's mom,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_016,s1047662,cs_09d9d6b6a5025c11,content_word,what is psychic remote viewing,what is psychische remote viewing,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_017,s1050695,cs_13f7254bfb3a6c80,content_word,what is motor dyspraxia,what is motorische dyspraxia,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_018,s1051285,cs_c05ba960165a16ba,content_word,what is medicine acyclovir used for,what is medicine acyclovir angewendet for,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_019,s1051475,cs_c62cfd80aecab23a,content_word,what is mca and get weekly paychecks fake?,what is mca and get weekly Gehaltsschecks fake?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_020,s1053253,cs_f1e13ec4be41b827,content_word,what is institutional discrimination?,what is institutionelle discrimination?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_021,s1000000,cs_b6c1f147e004ac8e,function_word,where does real insulin come from,wo does real insulin come from,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_022,s1011925,cs_4204bfbe88504be5,function_word,what was the purpose of gladiators,what war the purpose of gladiators,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_023,s1017204,cs_b4ea91e7fac6ba8a,function_word,what to do with beacon in minecraft,what to do mit beacon in minecraft,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_024,s1017529,cs_3a31c362468adfe8,function_word,what to do for a sore wrist,what to do bei a sore wrist,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_025,s1019200,cs_9093e0c2bd1989f9,function_word,what temperature damages tomato plants,welche temperature damages tomato plants,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_026,s1033007,cs_39fd483363bc37ba,function_word,what is the restaurant in seinfeld,what ist the restaurant in seinfeld,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_027,s1034172,cs_38bf3b1d8eee88f2,function_word,what is the president for?,what ist the president for?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_028,s1035228,cs_e3aa65adb52db3ad,function_word,who is legalshield,who ist legalshield,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_029,s1042099,cs_462a61d4f946dcf6,function_word,what is the current ratio for restaurants industry,what ist the current ratio for restaurants industry,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_030,s1042158,cs_9627cf186a70dd9b,function_word,what is the curfew for minors in hawaii,what ist the curfew for minors in hawaii,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_031,s1042626,cs_9233913906f866a6,function_word,what is the conflict about sleeping beauty,what ist the conflict about sleeping beauty,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_032,s1046093,cs_e3c02ebdb5c7cdaf,function_word,what is smsvchost.exe,what ist smsvchost.exe,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_033,s1046463,cs_445e192cd2196ae5,function_word,what is sealaska corporation,what ist sealaska corporation,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_034,s1046952,cs_869fcd2f48601023,function_word,who played luke on general hospital,who played luke im general hospital,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_035,s1047592,cs_0b2001259b306bd1,function_word,who plays archie's mom on riverdale,who plays archie's mom auf riverdale,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_036,s1047833,cs_4732c06e3d76415c,function_word,cost of hiv/aids yearly treatment,cost der hiv/aids yearly treatment,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_037,s1051372,cs_0c63c5c78ec1905d,function_word,cost for child cineplex,cost für child cineplex,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_038,s1051808,cs_0301de031a09fab4,function_word,what is lmis,what ist lmis,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_039,s1056644,cs_057c57150c9b1f63,function_word,what is diflorasone diacetate cream used for,what wird diflorasone diacetate cream used for,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_040,s1063607,cs_a9b05f994ffbb8cf,function_word,columbine massacre killed how many people,columbine massacre killed wie many people,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_041,s1003213,cs_57221a0d1ff52c5c,named_entity,when wa american blues originated,when wa amerikanische blues originated,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_042,s1020500,cs_e0d6f44e10f47b6e,named_entity,what size electric motor for golf cart,what größe elektromotor for golf cart,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_043,s1036784,cs_0046e666da7ddedd,named_entity,what is the max dose for allopurinol,what is the maximale dose for allopurinol,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_044,s1041473,cs_f59f9312e8fa25ef,named_entity,who is the president of switzerland?,who is the president of schweiz?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_045,s1050747,cs_7370600d96ca5956,named_entity,who sings arabian nights aladdin,who sings arabische nächte aladdin,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_046,s1052948,cs_23cb74de76f1d38f,named_entity,"who unified italy mazzini,garibaldi or cavour","who unified italien mazzini,garibaldi or cavour",,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_047,s1071061,cs_402894585e5dc67f,named_entity,why is kinder gelt provide to german families,why is kinder gelt provide to deutschen families,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_048,s1075156,cs_1d2403d557c8384f,named_entity,why was napalm used in the vietnam war,why was napalm used in Vietnamkrieg,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_049,s1080010,cs_51229468c23e0de4,named_entity,what gardening zone is south korea?,what gardening zone is Südkorea?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_050,s1083642,cs_40a535548b99a61d,named_entity,what does in semper mean in latin,what does in semper mean in lateinisch,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_051,s1083690,cs_975f5ee7d4038449,named_entity,what does hispanic mean?,what does hispanisch mean?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_052,s1087687,cs_c798bd554b690447,named_entity,what are cuban links,what are kubanische links,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_053,s1088973,cs_8c3eb44ea10c93b9,named_entity,vietnamese a happy new year,vietnamese a happy neues Jahr,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_054,s1089312,cs_c5e88276a28f0180,named_entity,types of java fonts,types of Java-Schriftarten,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_055,s1089691,cs_6514c9d783c14d9a,named_entity,the word said hello in swedish,the word said hello in schwedisch,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_056,s1092159,cs_49ab198ae3ab2706,named_entity,northwoods transfer station hours,northwoods transfer station Öffnungszeiten,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_057,s1092311,cs_52d8b55a580ae0da,named_entity,names of flags in french,names of flags in Französisch,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_058,s1093540,cs_7dca00cd1e89439b,named_entity,largest state in usa new twenty,largest state in usa new zwanzig,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_059,s1093564,cs_4e843292d17dd2e8,named_entity,largest industries in north carolina,largest industries in nordkarolina,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_060,s1096431,cs_10324f10dc9404f7,named_entity,how much beef is eaten in the us,how much beef is eaten in the usa,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_061,s1000030,cs_8684f3984f24310a,noun_phrase,where does microtubule formation occur,where does microtubule Bildung occur,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_062,s1000472,cs_3f5acd7cc25a9fd3,noun_phrase,where did the tsunami hit,where did der tsunami hit,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_063,s1000864,cs_998673c04ca2f6ad,noun_phrase,where can i find aztec healing clay,where can i find aztekische heilerde,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_064,s1003319,cs_3657e0115daa0234,noun_phrase,define the natural radioactivity,define die natürliche Radioaktivität,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_065,s1004167,cs_723ea1febce0e2d9,noun_phrase,when is dula birthday,when is dula geburtstag,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_066,s1005500,cs_8081047865c030a7,noun_phrase,which are the organs inside of our body,which are die Organe inside of our body,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_067,s1008911,cs_6bb8ec4315b465eb,noun_phrase,what's the meaning of the name blackburn,what's the meaning of der Name Blackburn,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_068,s1010057,cs_5f80b6e71d8ceb2b,noun_phrase,what years did sonics win championship,what years did sonics win meisterschaft,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_069,s1010700,cs_0b592e531616023e,noun_phrase,which hotel did jfk propose to jackie,welches hotel did jfk propose to jackie,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_070,s1011248,cs_1c6dc7f9a1fd868d,noun_phrase,what wheel do parking brake brakes use?,Welches Rad do parking brake brakes use?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_071,s1019724,cs_471b2f788635ce89,noun_phrase,what stores are in the manchester nh mall,Welche Geschäfte are in the manchester nh mall,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_072,s1024034,cs_977ebcc3bcc39d03,noun_phrase,who are the bantu,who are die bantu,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_073,s1024667,cs_8300c5a5bcb833b9,noun_phrase,what month does winter start in new zealand,welchem ​​Monat does winter start in new zealand,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_074,s1027812,cs_c162120b8a89a74d,noun_phrase,what kind of cancer does patrick have,Welche Art of cancer does patrick have,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_075,s1028098,cs_61a26320354cfeb3,noun_phrase,what islands have pine tree,Welche Inseln have pine tree,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_076,s1031456,cs_28594346911c5a1e,noun_phrase,who is city market grocery stores owned by,wem is city market grocery stores owned by,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_077,s1034136,cs_c2525d9259b12383,noun_phrase,what is the priceline customer service number?,what is die Priceline-Kundendienstnummer?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_078,s1035367,cs_213143110ba269ce,noun_phrase,cto systems meaning,cto systeme meaning,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_079,s1035379,cs_4420a7cf19ec1dd1,noun_phrase,what is the nationality,what is die nationalität,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_080,s1036380,cs_00958844fd0b8f2b,noun_phrase,what is the mechanism for imposing a tariff?,what is the mechanism for imposing ein Zoll?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_081,s1002584,cs_eb3b290cbe5ff2d2,verb_phrase,when was the first comic book released,when was the first comic book veröffentlicht,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_082,s1003603,cs_b7a8373fd40b9bce,verb_phrase,when is the real id required to fly,when is the real id required zu fliegen,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_083,s1015556,cs_7c038263ff08c30f,verb_phrase,which of the following organs contains villi?,which of the folgenden organs contains villi?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_084,s1024950,cs_497f4f7c8df073a5,verb_phrase,who came up with punctuated equilibrium,who came up with unterbrochene equilibrium,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_085,s1043955,cs_83c32687d8c8b07b,verb_phrase,what is the best shovel to dig palms,what is the best shovel Palmen zu graben,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_086,s1045527,cs_a950b0c2a6a0d0c8,verb_phrase,what is surety bond and how it works,what is surety bond and wie funktioniert sie,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_087,s1050923,cs_91c5f510b5f3263d,verb_phrase,what is milk thistle useful in treating?,what is milk thistle useful in Behandlung?,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_088,s1065985,cs_25119bdda15b4377,verb_phrase,why do we need a written constitution,why do we need a geschriebene constitution,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_089,s1073980,cs_c0092e8fa2097204,verb_phrase,why should i have my adenoids removed,why should i have meine Polypen entfernen,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_090,s1078920,cs_3d54aba509d5f22a,verb_phrase,women benefits from taking dim,women benefits from Einnahme von Dim,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_091,s1086266,cs_1bdb72e940a8a04f,verb_phrase,what causes a burning sensation in my ankle,what causes a brennendes sensation in my ankle,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_092,s1087066,cs_979b25d79bae4842,verb_phrase,what are the duplicated strands of dna called,what are the duplizierten strands of dna called,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_093,s1087238,cs_416fa588374f136c,verb_phrase,what are some tissues found in the skin,what are some tissues findet man in der Haut,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_094,s1087581,cs_57a5dd5f1f9177fd,verb_phrase,calories in serving of jelly,calories in Portion Gelee,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_095,s1087795,cs_c22a699872628159,verb_phrase,what application on imac to play wmv,what application on imac wmv zu spielen,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_096,s1089036,cs_38c56f625f9a616a,verb_phrase,vasospasms caused by what,vasospasms verursacht durch was,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_097,s1089678,cs_44774bf2227c8bc1,verb_phrase,things to drink when you have a cold,things zu trinken when you have a cold,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_098,s1094191,cs_ea07d0f1b36ac61c,verb_phrase,is common law marriage legal in what states,is common law marriage legal in welchen Staaten,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_099,s1094693,cs_6522f6507b9ddc30,verb_phrase,idaho definition of signed,idaho definition of signiert,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN
+CTRL_EN_100,s1094943,cs_90f22802ce3f475c,verb_phrase,average time to sit on the toilet,average time zum Sitzen auf der Toilette,,,,,,PARAPHRASE_SAME_INFORMATION_NEED,UNCREATED_NO_RETRIEVAL_RUN

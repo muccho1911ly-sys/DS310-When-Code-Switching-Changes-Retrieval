@@ -1,0 +1,32 @@
+{
+  "rq1_n_rows": 6246,
+  "rq1_n_pairs": 1041,
+  "rq1_models": [
+    "colbertv2",
+    "colbertx",
+    "jina"
+  ],
+  "rq1_corpora": [
+    "A",
+    "B"
+  ],
+  "subword_valid_rows": 6240,
+  "subword_missing_rows": 6,
+  "trace_rows": 4608,
+  "trace_cases": 36,
+  "score_reproduction_checks": 144,
+  "score_reproduction_all_pass": true,
+  "max_score_reproduction_error": 0.0063285828652333,
+  "trace_total_raw_maxsim_matches_retrieval": true,
+  "query_vector_length_uniform_selected_cases": 32,
+  "trace_vector_to_lexical_token_verified": false,
+  "competitor_relevance_verified": false,
+  "positive_document_relevance_adjudicated": false,
+  "independent_full_gpu_rerun": false,
+  "original_stage6_lineage_audit_available": true,
+  "stage3_corpus_size_A": 6637,
+  "stage3_corpus_size_B": 30000,
+  "stage3_pairwise_counts_match": true,
+  "rq1_metric_change_consistent_with_stage4": true,
+  "source_gpu_zip_sha256": "09793e8aef4c9eed2eba04587891af76a972c050942ce18092680ad7d0184049"
+}

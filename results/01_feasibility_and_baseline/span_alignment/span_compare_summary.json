@@ -1,0 +1,64 @@
+[
+  {
+    "model": "Jina-ColBERT-v2",
+    "checkpoint": "jinaai/jina-colbert-v2",
+    "status": "PASS",
+    "query": "what are the symptoms of a Herzinfarkt",
+    "document": "Typische Symptome eines Herzinfarkts sind Brustschmerzen und Atemnot.",
+    "span": "Herzinfarkt",
+    "char_start": 27,
+    "char_end": 38,
+    "span_tokens": [
+      "▁Herz",
+      "infarkt"
+    ],
+    "encoder_token_positions": [
+      8,
+      9
+    ],
+    "scoring_vector_indices": [
+      8,
+      9
+    ],
+    "span_vector_count": 2,
+    "total_scoring_vectors": 32,
+    "span_contribution": 1.5383538007736206,
+    "rest_contribution": 19.71107518672943,
+    "maxsim_manual": 21.24942970275879,
+    "maxsim_native": 21.24942970275879,
+    "maxsim_abs_error": 0.0,
+    "mode": "maxsim",
+    "note": "PASS trên mẫu; expansion được tính ở phần rest, không quy cho span"
+  },
+  {
+    "model": "ColBERT-X",
+    "checkpoint": "hltcoe/plaidx-large-neuclir-mtd-mix-entries-mt5xxl-engeng",
+    "status": "PASS",
+    "query": "what are the symptoms of a Herzinfarkt",
+    "span": "Herzinfarkt",
+    "document": "Typische Symptome eines Herzinfarkts sind Brustschmerzen und Atemnot.",
+    "char_start": 27,
+    "char_end": 38,
+    "span_tokens": [
+      "▁Herz",
+      "infarkt"
+    ],
+    "encoder_token_positions": [
+      9,
+      10
+    ],
+    "scoring_vector_indices": [
+      9,
+      10
+    ],
+    "span_vector_count": 2,
+    "total_scoring_vectors": 32,
+    "span_contribution": 1.850902020931244,
+    "rest_contribution": 28.812748908996582,
+    "maxsim_manual": 30.663650512695312,
+    "maxsim_native": 30.663650512695312,
+    "maxsim_abs_error": 0.0,
+    "mode": "maxsim",
+    "note": "PASS trên mẫu; exact input IDs + projection/mask + official scorer"
+  }
+]

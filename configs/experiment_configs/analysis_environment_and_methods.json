@@ -1,0 +1,18 @@
+{
+  "analysis_python": "3.13.5",
+  "packages_at_build": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.10.8"
+  },
+  "bootstrap_seed": 2026,
+  "bootstrap_samples_per_group": 1200,
+  "bootstrap_samples_model_contrasts": 5000,
+  "OLS_covariance": "HC3",
+  "OLS_formula": "delta_ndcg10 ~ C(span_type) + C(switch_position) + log1p(source_n_words) + query_n_words + source_rel_pos",
+  "inference_scope": "exploratory, conditional on sparse inherited qrels",
+  "RQ2_token_trace": "unrun; accompanying Kaggle GPU notebook is code only",
+  "independent_gpu_rerun": "not executed"
+}

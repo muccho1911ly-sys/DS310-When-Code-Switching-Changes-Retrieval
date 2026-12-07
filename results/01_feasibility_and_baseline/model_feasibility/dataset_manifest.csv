@@ -1,0 +1,3 @@
+dataset,language,source,label_type,n_corpus,n_queries,positive_qrels_in_corpus_queries,retrieval_mode,limitation
+SciFact-EN,en,BEIR SciFact test,human IR qrels,5183,25,25,full corpus exhaustive,
+GermanQuAD-DE,de,deepset/germanquad test-parquet,QA-derived positive context; incomplete IR qrels,474,25,25,full test-context corpus exhaustive,

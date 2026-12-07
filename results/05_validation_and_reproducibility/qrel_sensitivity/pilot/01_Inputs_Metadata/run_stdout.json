@@ -1,0 +1,57 @@
+{
+  "base_errors": {
+    "delta_ndcg10": 2.220446049250313e-16,
+    "delta_rr10": 9.540979117872439e-17,
+    "delta_hit10": 0.0
+  },
+  "input_n": 1249200,
+  "paired_scenario_rows": 18738,
+  "review_rows": 80,
+  "B_confirmation_delta_ndcg": [
+    {
+      "model": "colbertv2",
+      "scenario": "all_unjudged_pooled_top1_as_relevant",
+      "mean_delta": 0.00772720334843482
+    },
+    {
+      "model": "colbertv2",
+      "scenario": "all_unjudged_pooled_top3_as_relevant",
+      "mean_delta": -0.029143494443847458
+    },
+    {
+      "model": "colbertv2",
+      "scenario": "sparse_inherited",
+      "mean_delta": -0.12257624907849103
+    },
+    {
+      "model": "colbertx",
+      "scenario": "all_unjudged_pooled_top1_as_relevant",
+      "mean_delta": -0.0034615502735219302
+    },
+    {
+      "model": "colbertx",
+      "scenario": "all_unjudged_pooled_top3_as_relevant",
+      "mean_delta": -0.0029029295134783833
+    },
+    {
+      "model": "colbertx",
+      "scenario": "sparse_inherited",
+      "mean_delta": -0.029382713453712548
+    },
+    {
+      "model": "jina",
+      "scenario": "all_unjudged_pooled_top1_as_relevant",
+      "mean_delta": 0.0002960161239510758
+    },
+    {
+      "model": "jina",
+      "scenario": "all_unjudged_pooled_top3_as_relevant",
+      "mean_delta": 2.6668970825043907e-05
+    },
+    {
+      "model": "jina",
+      "scenario": "sparse_inherited",
+      "mean_delta": -0.02494179467719692
+    }
+  ]
+}

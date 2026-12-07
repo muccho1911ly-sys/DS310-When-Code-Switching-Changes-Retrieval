@@ -1,0 +1,27 @@
+# Core scientific & statistical computing
+numpy>=1.24,<3.0
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.3
+statsmodels>=0.14
+matplotlib>=3.7
+seaborn>=0.12
+
+# NLP, linguistic feature extraction & bilingual alignment
+spacy>=3.7
+simalign>=0.4
+
+# Deep learning & late-interaction retrieval models (Jina-ColBERT-v2, ColBERTv2.0, ColBERT-X)
+torch>=2.1
+transformers>=4.40
+sentence-transformers>=6.0.0,<7.0.0
+einops
+ninja
+packaging
+psutil
+
+# Notebooks & utilities
+jupyter
+ipykernel
+tqdm
+pyyaml

@@ -1,0 +1,86 @@
+{
+  "run_id": "<tên duy nhất, vd run_colbertx_en_pilot_001>",
+  "created_at": "<ISO8601>",
+  "data_source": {
+    "dataset": "mMARCO",
+    "mmarco_version": "<v1 hoặc v2 — H01 §8 #10 còn mở; không trộn v1/v2>",
+    "split": "dev.small",
+    "collection_url": "<URL tải>",
+    "download_date": "<YYYY-MM-DD>",
+    "sha256": {
+      "collection_en": "<...>",
+      "collection_de": "<...>",
+      "queries_en": "<...>",
+      "queries_de": "<...>",
+      "qrels": "<...>"
+    },
+    "qrels_source": "MS MARCO qrels.dev.small.tsv (kế thừa theo pid; chưa phán định lại trên văn bản Đức)",
+    "data_version": "<vd pilot_v0.1>"
+  },
+  "corpus": {
+    "corpus_lang": "<en | de>",
+    "scope": "<full | subcorpus>",
+    "n_docs": "<số passage đã index>",
+    "subcorpus_rule": "<nếu subcorpus: quy tắc chọn; kết quả subcorpus ≠ kết quả trên kho chính>"
+  },
+  "queries": {
+    "query_set": "<original | switched | both>",
+    "main_set_rule": {
+      "pid_status_included": [
+        "main"
+      ],
+      "drop_list_file": "drop_pids_step1.txt",
+      "n_main_positives": "<chốt với Hiền>"
+    }
+  },
+  "preprocessing": {
+    "unicode_normalization": "<vd NFC>",
+    "strip_whitespace": true,
+    "encoding_fix": {
+      "function": "<tên hàm>",
+      "version": "<phiên bản>",
+      "tokens_fixed_en": "<số>",
+      "tokens_fixed_de": "<số>"
+    }
+  },
+  "model": {
+    "name": "<ColBERT-X hoặc tương đương>",
+    "checkpoint": "<điền từ T01>",
+    "tokenizer": "<điền từ T01>",
+    "max_query_len": "<...>",
+    "max_doc_len": "<...>",
+    "normalize_embeddings": "<true|false>",
+    "scoring_fn": "maxsim_sum",
+    "maxsim_details": {
+      "similarity": "<cosine|dot>",
+      "mask_query_padding": "<...>",
+      "special_tokens_in_score": "<...>",
+      "aggregation": "sum_over_query_tokens_of_max_over_doc_tokens"
+    }
+  },
+  "retrieval": {
+    "top_k": "<điền từ T03>",
+    "index_config": {
+      "type": "<...>",
+      "params": {}
+    },
+    "random_seed": "<...>"
+  },
+  "metrics": {
+    "primary": "ndcg@10",
+    "secondary": [
+      "rr@k",
+      "mrr"
+    ],
+    "not_in_topk_rule": "rank=NULL; RR@K=0"
+  },
+  "environment": {
+    "gpu": "<...>",
+    "libraries": "<xem requirements.txt>",
+    "code_commit": "<git hash>"
+  },
+  "outputs": {
+    "runs_file": "<đường dẫn runs.csv>",
+    "hidden_states_dir": "<đường dẫn tensor, nếu lưu>"
+  }
+}

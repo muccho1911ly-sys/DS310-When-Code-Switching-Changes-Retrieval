@@ -1,0 +1,57 @@
+{
+  "source_zip_sha256": "f49a9372be6814327656891e101238a3fe999128ee38f92e128615387b69c2f0",
+  "technical_checks": {
+    "n_rows_matches_summary": true,
+    "n_seeds_matches_summary": true,
+    "processed_equals_selected": true,
+    "audit_per_seed_unique": true,
+    "audit_all_ok": true,
+    "candidate_ids_unique": true,
+    "all_candidate_queries_changed": true,
+    "all_source_spans_match_offsets": true,
+    "all_target_spans_match_offsets": true,
+    "all_replacements_match": true,
+    "counts_match_audit_per_seed": true,
+    "all_unverified": true,
+    "zero_error_seeds": true
+  },
+  "technical_status": "PASS",
+  "scope": "generated candidates only, no semantic or human review",
+  "n_seeds": 5283,
+  "n_candidates": 15386,
+  "unique_seed_cs_queries": 15246,
+  "duplicate_extra_rows": 140,
+  "duplicate_group_rows": 280,
+  "n_single_word_sources": 11181,
+  "n_alignment_source_coverage_below_one": 464,
+  "n_target_gap_positive": 454,
+  "n_cross_boundary_positive": 1487,
+  "n_function_word_candidates": 4042,
+  "n_named_entity_candidates": 445,
+  "review_priorities": {
+    "HIGH": 6911,
+    "MEDIUM": 3216,
+    "STANDARD": 5259
+  },
+  "do_not_interpret_review_priority_as_correctness": true,
+  "gold_dataset": false,
+  "config": {
+    "source_h03_csv_sha256": {
+      "analyzed_queries.csv": "0a31fa009c9cebe6f73b97f2157b622ef6b15a571cbf053b291a94ba87f480d4",
+      "phrase_candidates_full.csv": "4f7903d6f31501a23ec5523f4dbdcc5e9271f6bb85057b6149e8a681339fef53",
+      "token_annotations.csv": "154dae294a705769cc5024bcfaf68abe55c878fb556051ee54693e0eb4b48935"
+    },
+    "n_seeds": 0,
+    "max_per_seed": 3,
+    "max_target_words": 6,
+    "min_src_coverage": 0.6,
+    "seed": 2026,
+    "alignment_model": "bert",
+    "direction": "en_to_de",
+    "alignment_methods": [
+      "inter",
+      "itermax"
+    ],
+    "signature": "2b6fa89c1368e7031c92068f303178f85d23e2f59e1eeb18dc38531e2003bb6b"
+  }
+}

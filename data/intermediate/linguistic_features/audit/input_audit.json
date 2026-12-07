@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "input_n_pairs": 5283,
+  "input_n_queries": 10566,
+  "languages": {
+    "en": 5283,
+    "de": 5283
+  },
+  "input_sha256": "971ce9a310e80b6f855715644a275a030b47e33bc9d3a44057d9391717ba5e41"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS_SCORE_REPRODUCTION; TOKEN_ALIGNMENT_TENTATIVE",
+  "models": [
+    {
+      "model": "jina",
+      "expected_cases": 12,
+      "actual_passed_cases": 12,
+      "trace_files": 12,
+      "subword_rows": 1041
+    },
+    {
+      "model": "colbertv2",
+      "expected_cases": 12,
+      "actual_passed_cases": 12,
+      "trace_files": 12,
+      "subword_rows": 1041
+    },
+    {
+      "model": "colbertx",
+      "expected_cases": 12,
+      "actual_passed_cases": 12,
+      "trace_files": 12,
+      "subword_rows": 1041
+    }
+  ],
+  "n_maxsim_trace_rows": 4608,
+  "important_limitation": "Cannot interpret vector index as lexical token without checkpoint-native mapping verification"
+}

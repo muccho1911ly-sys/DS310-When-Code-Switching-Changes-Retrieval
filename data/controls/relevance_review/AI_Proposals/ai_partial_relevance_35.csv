@@ -1,0 +1,36 @@
+﻿review_group,review_id,seed_id,pair_id,doc_id,ai_relevance,ai_same_information_need,inherited_positive,ai_rationale_vi,annotation_source,human_consensus
+G3_relevance_pilot,P3_QREL_001,s885308,cs_ad6d049db59ebbd1,7595984,1,yes,0,"Trình bày các bộ phận của bộ ly hợp, chưa xác định ly hợp thuộc vị trí/bộ phận nào của xe.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_004,s75342,cs_5dd7433c7977df04,7365860,1,yes,0,"Nêu nghiên cứu trên chuột về acid acetic và mỡ, chưa chứng minh kết luận hiệu quả ở người.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_013,s529230,cs_21ac3caf8ad3d661,7677029,1,yes,0,Liệt kê các loại cây cán bột rolling pin; câu hỏi pin không xác định loại pin.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_014,s539957,cs_7885eb727bea22f7,7414435,1,yes,0,Chỉ nói Emily Kinney giống diễn viên Harry Potter; không trả lời trực tiếp cô có đóng phim không.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_015,s544260,cs_d3d70d5d82452861,7686460,1,yes,0,"Có thời tiết một ngày cụ thể năm 2018, không xác minh được yêu cầu thời tiết 'today' tại thời điểm hỏi.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_023,s488416,cs_6abde754a5ffac9b,4513710,1,yes,0,"Tư vấn đón em bé và vai trò anh chị lớn, không làm rõ đối tượng/kiểu phản ứng được hỏi.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_026,s992407,cs_d9b0f4d1004266f3,6997168,1,yes,0,"Chỉ nêu cơ quan tiểu bang quản lý chương trình trợ cấp cựu quân nhân UCX, không bao quát luật chung.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_032,s1100192,cs_ac1412cc27fda60c,2305132,1,yes,0,"Giới thiệu gốm Hy Lạp, chưa giải thích ý nghĩa hoa văn/loại gốm.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_034,s1065985,cs_25119bdda15b4377,3219651,1,yes,0,"Định nghĩa hiến pháp thành văn, chưa giải thích đầy đủ vì sao cần nó.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_037,s1055889,cs_2987874c95fbbd46,582926,1,yes,0,"Định nghĩa lĩnh vực nội tiết, không giải thích trực tiếp một phòng khám nội tiết là gì.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_040,s527769,cs_466caa029b317b70,3548022,1,yes,0,"Nêu ví dụ cactus có hoa thuộc Opuntia, chưa trình bày hệ thống loại đầy đủ.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_044,s902855,cs_03d932102dd69c4b,5659468,1,yes,0,"Đưa xét nghiệm để chẩn đoán nhồi máu cơ tim, không phải danh mục sàng lọc tim nói chung.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_046,s1005520,cs_b0b54a12b9229460,593463,1,yes,0,"Có mã vùng 800 miễn phí, nhưng chưa xác định các mã vùng có cước theo yêu cầu.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_051,s225752,cs_f9156cc9f201ff45,3409515,1,yes,0,"Nêu hạng về tốc độ tăng trưởng, không rõ có đúng tiêu chí xếp hạng Charlotte được hỏi.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_055,s685717,cs_6d4f5490bdfe2f47,308436,1,yes,0,Là quảng cáo bán thuyền Grady White; cho biết loại hàng nhưng không giải thích thương hiệu/đặc điểm.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_061,s1000864,cs_998673c04ca2f6ad,7262315,1,yes,1,"Nêu nguồn địa lý của đất sét Aztec, không chỉ địa điểm có thể mua/tìm.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_066,s1036380,cs_00958844fd0b8f2b,7207608,1,yes,1,"Định nghĩa và mục tiêu thuế quan, không nêu thủ tục/cơ chế áp thuế cụ thể.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_067,s1044244,cs_df99b2a623736337,7195770,1,yes,1,Mô tả tương quan sải tay và chiều cao tuổi thiếu niên nhưng thiếu số trung bình chính xác.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_069,s1054339,cs_58fafb019cad0710,7178272,1,yes,1,"Chỉ định nghĩa Student Growth Objectives ngành giáo dục, không bao quát growth objective chung.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_071,s1058141,cs_17290196443d01ed,4422656,1,yes,1,"Định nghĩa 'conjugate' ở bối cảnh toán học, không chắc phù hợp nghĩa từ chung.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_074,s1063974,cs_7aae919891ef77a9,7164384,1,yes,1,"Định nghĩa hợp kim C22, không chắc trùng với alloy C được hỏi.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_005,s1011925,cs_4204bfbe88504be5,5464614,1,yes,1,"Nêu vai trò gladiator đối với quân đội, không trả lời mục đích chính của đấu sĩ biểu diễn.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_006,s882002,cs_1d5a9a9b310cd5b5,6878181,1,yes,0,"Chỉ đưa một ngưỡng huyết áp người lớn, không trình bày theo nhiều độ tuổi.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_010,s626701,cs_13b30a5613d04179,6262264,1,yes,0,"Giải thích nghĩa 'crude oil', trong khi từ crude chưa được xác định có nói về dầu hay không.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_014,s424449,cs_77d6d9ed76091605,7482175,1,yes,1,Trực tiếp bàn việc Spotify có niêm yết nhưng thông tin đã lỗi thời sau khi Spotify lên sàn.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_015,s323592,cs_8d2c045f6a9cb8a5,4299628,1,yes,0,"Nêu công thức và thời gian hưởng trợ cấp Massachusetts, không đưa mức tiền cụ thể.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_028,s1034136,cs_c2525d9259b12383,6726092,1,yes,0,Liệt kê thông tin liên hệ Priceline nhưng đoạn trích không chứa số điện thoại.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_032,s1003319,cs_3657e0115daa0234,1882141,1,yes,0,"Định nghĩa phóng xạ tổng quát, chưa giải thích tính tự nhiên một cách đầy đủ.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_035,s624176,cs_c189e3ec743508af,5218505,1,yes,0,"Giải thích chức năng chung của chất béo, không phân biệt rõ loại dầu được hỏi.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_045,s1086266,cs_1bdb72e940a8a04f,452501,1,yes,0,"Mô tả nóng rát bàn chân/chân do bệnh thần kinh, chưa trực tiếp đánh giá mắt cá.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_046,s1090107,cs_920846c8786ea5ff,734866,1,yes,0,"Nêu điều kiện quyên góp được khấu trừ, chưa nói khoản mục khai thuế cụ thể.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_047,s1101503,cs_1276fe235adc5c7e,7813513,1,yes,1,Có phân biệt taste/flavor nhưng diễn giải flavor không chính xác hoặc quá đơn giản.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_064,s624176,cs_c189e3ec743508af,7570903,1,yes,1,"Mô tả body oils cho da, trong khi 'oil' trong câu hỏi không chỉ rõ loại dầu.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_065,s954711,cs_0284415694fe6d01,3123064,1,yes,1,Mô tả điều kiện vết thương để tháo chỉ nhưng không đưa thời gian tháo cụ thể.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_069,s601128,cs_802d2254e078edae,1650585,1,yes,0,Mô tả động lực và điều nhân viên mong muốn; truy vấn gốc rất thiếu ngữ pháp.,single_ai_semantic_review,not_available

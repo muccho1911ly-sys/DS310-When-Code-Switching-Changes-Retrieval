@@ -1,0 +1,51 @@
+﻿query_id,seed_id,qid_source,lang,query_text,span_text,char_start,char_end,span_type,entity_label,pos_pattern,head_pos,n_words,rel_pos,pos_quality,validation_status,phrase_id,position_bin,span_word_length_bin
+s1002596-en,s1002596,1002596,en,when was the fica tool created,fica,13,17,named_entity,GPE,PROPN,PROPN,1,0.433333,auto_spacy,unreviewed,s1002596-en-p0005,middle,1
+s1004258-en,s1004258,1004258,en,when he was born ben franklin,ben franklin,17,29,named_entity,PERSON,PROPN PROPN,PROPN,2,0.586207,auto_spacy,unreviewed,s1004258-en-p0006,middle,2
+s1005475-en,s1005475,1005475,en,when do female dogs first go into heat,first,20,25,named_entity,ORDINAL,ADV,ADV,1,0.526316,auto_spacy,unreviewed,s1005475-en-p0006,middle,1
+s1018032-en,s1018032,1018032,en,what time is it in ohio,ohio,19,23,named_entity,GPE,PROPN,PROPN,1,0.826087,auto_spacy,unreviewed,s1018032-en-p0007,end,1
+s1031032-en,s1031032,1031032,en,what is the third law,third,12,17,named_entity,ORDINAL,ADJ,ADJ,1,0.571429,auto_spacy,unreviewed,s1031032-en-p0005,middle,1
+s1000585-en,s1000585,1000585,en,where did jaws take place,jaws,10,14,noun_phrase,,NOUN,NOUN,1,0.4,auto_spacy,unreviewed,s1000585-en-p0004,middle,1
+s1000585-en,s1000585,1000585,en,where did jaws take place,place,20,25,noun_phrase,,NOUN,NOUN,1,0.8,auto_spacy,unreviewed,s1000585-en-p0006,end,1
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,the map,9,16,noun_phrase,,DET NOUN,NOUN,2,0.204545,auto_spacy,unreviewed,s1000951-en-p0004,start,2
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,macedonia located number,20,44,noun_phrase,,PROPN VERB NOUN,NOUN,3,0.454545,auto_spacy,unreviewed,s1000951-en-p0009,middle,3
+s1001926-en,s1001926,1001926,en,where are bacteria found?,bacteria,10,18,noun_phrase,,NOUN,NOUN,1,0.4,auto_spacy,unreviewed,s1001926-en-p0003,middle,1
+s1000585-en,s1000585,1000585,en,where did jaws take place,where did jaws take place,0,25,verb_phrase,,SCONJ AUX NOUN VERB NOUN,VERB,5,0.0,auto_spacy,unreviewed,s1000585-en-p0002,start,5+
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,macedonia located,20,37,verb_phrase,,PROPN VERB,VERB,2,0.454545,auto_spacy,unreviewed,s1000951-en-p0008,middle,2
+s1002596-en,s1002596,1002596,en,when was the fica tool created,created,23,30,verb_phrase,,VERB,VERB,1,0.766667,auto_spacy,unreviewed,s1002596-en-p0007,end,1
+s1003603-en,s1003603,1003603,en,when is the real id required to fly,required to fly,20,35,verb_phrase,,VERB PART VERB,VERB,3,0.571429,auto_spacy,unreviewed,s1003603-en-p0009,middle,3
+s1003603-en,s1003603,1003603,en,when is the real id required to fly,to fly,29,35,verb_phrase,,PART VERB,VERB,2,0.828571,auto_spacy,unreviewed,s1003603-en-p0011,end,2
+s1000585-en,s1000585,1000585,en,where did jaws take place,take,15,19,content_word,,VERB,VERB,1,0.6,auto_spacy,unreviewed,s1000585-en-p0005,middle,1
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,map,13,16,content_word,,NOUN,NOUN,1,0.295455,auto_spacy,unreviewed,s1000951-en-p0005,start,1
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,macedonia,20,29,content_word,,PROPN,PROPN,1,0.454545,auto_spacy,unreviewed,s1000951-en-p0007,middle,1
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,located,30,37,content_word,,VERB,VERB,1,0.681818,auto_spacy,unreviewed,s1000951-en-p0010,end,1
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,number,38,44,content_word,,NOUN,NOUN,1,0.863636,auto_spacy,unreviewed,s1000951-en-p0011,end,1
+s1000585-en,s1000585,1000585,en,where did jaws take place,where,0,5,function_word,,SCONJ,SCONJ,1,0.0,auto_spacy,unreviewed,s1000585-en-p0001,start,1
+s1000585-en,s1000585,1000585,en,where did jaws take place,did,6,9,function_word,,AUX,AUX,1,0.24,auto_spacy,unreviewed,s1000585-en-p0003,start,1
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,where,0,5,function_word,,SCONJ,SCONJ,1,0.0,auto_spacy,unreviewed,s1000951-en-p0001,start,1
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,on,6,8,function_word,,ADP,ADP,1,0.136364,auto_spacy,unreviewed,s1000951-en-p0002,start,1
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,the,9,12,function_word,,DET,DET,1,0.204545,auto_spacy,unreviewed,s1000951-en-p0003,start,1
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,mazedonien,31,41,named_entity,LOC,ADJ,ADJ,1,0.645833,auto_spacy,unreviewed,s1000951-de-p0008,middle,1
+s1002596-de,s1002596,1002596,de,wann wurde das fica-tool erstellt,fica-tool,15,24,named_entity,MISC,NOUN,NOUN,1,0.454545,auto_spacy,unreviewed,s1002596-de-p0006,middle,1
+s1003603-de,s1003603,1003603,de,"wann ist der echte ausweis erforderlich, um zu fliegen?",wann,0,4,named_entity,PER,ADV,ADV,1,0.0,auto_spacy,unreviewed,s1003603-de-p0001,start,1
+s1004258-de,s1004258,1004258,de,als er geboren wurde ben franklin,ben franklin,21,33,named_entity,PER,DET PROPN,DET,2,0.636364,auto_spacy,unreviewed,s1004258-de-p0006,middle,2
+s1010670-de,s1010670,1010670,de,in welchem ​​jahr wurde silber in potosi . entdeckt,potosi,34,40,named_entity,LOC,NOUN,NOUN,1,0.666667,auto_spacy,unreviewed,s1010670-de-p0008,end,1
+s1000585-de,s1000585,1000585,de,wo fanden Kiefer statt?,Kiefer,10,16,noun_phrase,,PROPN,PROPN,1,0.434783,auto_spacy,unreviewed,s1000585-de-p0003,middle,1
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,der karte,7,16,noun_phrase,,DET NOUN,NOUN,2,0.145833,auto_spacy,unreviewed,s1000951-de-p0004,start,2
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,sich,26,30,noun_phrase,,PRON,PRON,1,0.541667,auto_spacy,unreviewed,s1000951-de-p0007,middle,1
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,mazedonien nummer,31,48,noun_phrase,,ADJ NOUN,NOUN,2,0.645833,auto_spacy,unreviewed,s1000951-de-p0009,middle,2
+s1001926-de,s1001926,1001926,de,wo kommen bakterien vor?,bakterien,10,19,noun_phrase,,NOUN,NOUN,1,0.416667,auto_spacy,unreviewed,s1001926-de-p0003,middle,1
+s1002596-de,s1002596,1002596,de,wann wurde das fica-tool erstellt,wann wurde das fica-tool erstellt,0,33,verb_phrase,,ADV AUX DET NOUN VERB,AUX,5,0.0,auto_spacy,unreviewed,s1002596-de-p0002,start,5+
+s1003603-de,s1003603,1003603,de,"wann ist der echte ausweis erforderlich, um zu fliegen?",um zu fliegen,41,54,verb_phrase,,SCONJ PART VERB,VERB,3,0.745455,auto_spacy,unreviewed,s1003603-de-p0009,end,3
+s1004258-de,s1004258,1004258,de,als er geboren wurde ben franklin,geboren,7,14,verb_phrase,,VERB,VERB,1,0.212121,auto_spacy,unreviewed,s1004258-de-p0003,start,1
+s1010670-de,s1010670,1010670,de,in welchem ​​jahr wurde silber in potosi . entdeckt,entdeckt,43,51,verb_phrase,,VERB,VERB,1,0.843137,auto_spacy,unreviewed,s1010670-de-p0009,end,1
+s1028131-de,s1028131,1028131,de,wer hat die absolute monarchie,wer hat die absolute monarchie,0,30,verb_phrase,,PRON VERB DET ADJ NOUN,VERB,5,0.0,auto_spacy,unreviewed,s1028131-de-p0002,start,5+
+s1000585-de,s1000585,1000585,de,wo fanden Kiefer statt?,wo,0,2,content_word,,ADV,ADV,1,0.0,auto_spacy,unreviewed,s1000585-de-p0001,start,1
+s1000585-de,s1000585,1000585,de,wo fanden Kiefer statt?,fanden,3,9,content_word,,VERB,VERB,1,0.130435,auto_spacy,unreviewed,s1000585-de-p0002,start,1
+s1000585-de,s1000585,1000585,de,wo fanden Kiefer statt?,statt,17,22,content_word,,ADV,ADV,1,0.73913,auto_spacy,unreviewed,s1000585-de-p0004,end,1
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,karte,11,16,content_word,,NOUN,NOUN,1,0.229167,auto_spacy,unreviewed,s1000951-de-p0005,start,1
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,befindet,17,25,content_word,,VERB,VERB,1,0.354167,auto_spacy,unreviewed,s1000951-de-p0006,middle,1
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,wo,0,2,function_word,,SCONJ,SCONJ,1,0.0,auto_spacy,unreviewed,s1000951-de-p0001,start,1
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,auf,3,6,function_word,,ADP,ADP,1,0.0625,auto_spacy,unreviewed,s1000951-de-p0002,start,1
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,der,7,10,function_word,,DET,DET,1,0.145833,auto_spacy,unreviewed,s1000951-de-p0003,start,1
+s1001926-de,s1001926,1001926,de,wo kommen bakterien vor?,wo,0,2,function_word,,SCONJ,SCONJ,1,0.0,auto_spacy,unreviewed,s1001926-de-p0001,start,1
+s1001926-de,s1001926,1001926,de,wo kommen bakterien vor?,vor,20,23,function_word,,ADP,ADP,1,0.833333,auto_spacy,unreviewed,s1001926-de-p0004,end,1

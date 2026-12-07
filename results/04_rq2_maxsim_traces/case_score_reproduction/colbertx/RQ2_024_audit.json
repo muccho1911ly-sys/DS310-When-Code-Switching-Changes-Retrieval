@@ -1,0 +1,74 @@
+{
+  "case_id": "RQ2_024",
+  "model": "colbertx",
+  "checkpoint": "hltcoe/plaidx-large-clef-mtd-mix-entries-mt5xxl-engeng",
+  "status": "PASS",
+  "tokenizer_method": "HF_fast_checkpoint_tokenizer",
+  "score_atol": 0.15,
+  "score_checks": [
+    {
+      "variant": "original",
+      "role": "positive",
+      "doc_id": "2982576",
+      "expected": 30.038608551,
+      "actual": 30.03515625,
+      "error": 0.0034523009999993803,
+      "pass": true
+    },
+    {
+      "variant": "original",
+      "role": "unjudged_competitor",
+      "doc_id": "1768491",
+      "expected": 28.762218475,
+      "actual": 28.758663177490234,
+      "error": 0.003555297509766575,
+      "pass": true
+    },
+    {
+      "variant": "cs",
+      "role": "positive",
+      "doc_id": "2982576",
+      "expected": 29.670671463,
+      "actual": 29.6705322265625,
+      "error": 0.00013923643750146653,
+      "pass": true
+    },
+    {
+      "variant": "cs",
+      "role": "unjudged_competitor",
+      "doc_id": "1768491",
+      "expected": 27.708974838,
+      "actual": 27.711036682128906,
+      "error": 0.0020618441289066425,
+      "pass": true
+    }
+  ],
+  "query_alignment_diagnostics": [
+    {
+      "variant": "original",
+      "span_status": "GOLD_ORIGINAL_OFFSETS",
+      "offset_status": "TENTATIVE_COUNT_MATCH_ONLY_NOT_VECTORS_VERIFIED",
+      "span_char_start": 13,
+      "span_char_end": 33,
+      "n_vectors": 32,
+      "tentative_overlap_count": 5
+    },
+    {
+      "variant": "cs",
+      "span_status": "UNIQUE_EXACT_SPAN_TEXT",
+      "offset_status": "TENTATIVE_COUNT_MATCH_ONLY_NOT_VECTORS_VERIFIED",
+      "span_char_start": 13,
+      "span_char_end": 40,
+      "n_vectors": 32,
+      "tentative_overlap_count": 7
+    }
+  ],
+  "raw_scoring_vector_counts": {
+    "original": 32,
+    "cs": 32
+  },
+  "max_abs_score_error": 0.003555297509766575,
+  "maxsim_exact_reproduction": true,
+  "query_vector_mapping": "UNVERIFIED; no content-word attribution allowed",
+  "fixed_doc_pair_labels": "positive inherited unverified; competitor UNJUDGED not verified negative"
+}

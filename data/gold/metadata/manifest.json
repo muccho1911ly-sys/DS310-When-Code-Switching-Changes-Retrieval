@@ -1,0 +1,20 @@
+{
+  "dataset_id": "EN_DE_LOCAL_CODESWITCH_USER_REVIEWED_V1",
+  "date": "2026-11-17",
+  "source_dataset": "H02 mMARCO-derived EN-DE",
+  "version": "cs_user_reviewed_v1.0.0",
+  "scope": "Query quality approved by user; all preexisting LLM-proposed rows retained",
+  "main_retrieval_ready": "REQUIRES_DOCUMENT_RELEVANCE_VALIDATION",
+  "main_scope_local_pairs": 1041,
+  "full_query_replacement_exceptions": 8,
+  "files": {
+    "dataset/cs_gold.csv": "fb42ad5d7324dde43ce9c3e68e4328f5709292c31dbf49b28dc6f41a207b3419",
+    "dataset/cs_gold_main_local_1041.csv": "af7442f94967938e86577a56c452ec2aabfd39f1f9e52dbcd462222970f7ee47",
+    "dataset/out_of_scope_full_replacements_8.csv": "f1b6b27c331f71a2458f6eb5fa5234b6ad46deba0e0f453814e1912d93b8006f",
+    "dataset/qrels_links_1123.csv": "537034a26396cc6560389e177c9dd60b5ff1beae3fa03c98a6a894dbcd5acaec",
+    "dataset/rejected_or_review_r04_r08_188.csv": "a313f766f2dce8407cdfa9e5d58331a5db9a2771537f705b8e89236063367a52",
+    "dataset/source_accepted_1049_unchanged.csv": "cb060a9ec4212f068bd0c20a1ebbdc09586af20152431cd7054bea004de5fbf8"
+  },
+  "data_split": "sha256 seeded deterministic disjoint by semantic seed_id",
+  "frozen": true
+}

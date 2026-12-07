@@ -1,0 +1,59 @@
+{
+  "stage3_gate": "PASS_TECHNICAL_WITH_QREL_CAVEAT",
+  "data_splits": {
+    "exploration": 518,
+    "confirmation": 313,
+    "development": 210
+  },
+  "n_pairs": 1041,
+  "n_models": 3,
+  "n_corpora": 2,
+  "n_variants": 2,
+  "top_k": 100,
+  "expected_ranked_rows": 1249200,
+  "actual_ranked_rows": 1249200,
+  "expected_variant_groups": 12492,
+  "observed_variant_groups": 12492,
+  "expected_paired_metric_rows": 6246,
+  "observed_paired_metric_rows": 6246,
+  "n_chunk_manifests": 420,
+  "checks": {
+    "id_alignment": "PASS",
+    "pair_id_alignment": "PASS",
+    "query_variant_coverage": "PASS",
+    "all_models_and_corpora": "PASS",
+    "corpus_identical_for_q_and_qprime": "PASS",
+    "rank_sequence": "PASS",
+    "rank_score_order": "PASS",
+    "unique_doc_per_ranking": "PASS",
+    "finite_scores": "PASS",
+    "chunk_sha256": "PASS",
+    "corpus_fingerprint": "PASS",
+    "qrels_in_corpus": "PASS",
+    "no_automatic_negative_labels": "PASS",
+    "independent_GPU_rerun": "NOT_PERFORMED",
+    "semantic_qrel_verification": "NOT_PERFORMED"
+  },
+  "qrel_positive_links": 1115,
+  "qrel_status": "SPARSE_INHERITED_POSITIVE_UNVERIFIED",
+  "unjudged_ranked_rows": {
+    "A/jina": 205971,
+    "A/colbertv2": 206005,
+    "A/colbertx": 205973,
+    "B/jina": 205975,
+    "B/colbertv2": 206037,
+    "B/colbertx": 205982
+  },
+  "positive_ranked_rows": {
+    "A/jina": 2229,
+    "A/colbertv2": 2195,
+    "A/colbertx": 2227,
+    "B/jina": 2225,
+    "B/colbertv2": 2163,
+    "B/colbertx": 2218
+  },
+  "corpus_fingerprints": {
+    "A": "6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0",
+    "B": "d2e026a848c40fe84462eba41c0e59059dd8b08406e916798623c39cdbba3387"
+  }
+}

@@ -1,0 +1,153 @@
+﻿review_group,review_id,seed_id,pair_id,doc_id,ai_relevance,ai_same_information_need,inherited_positive,ai_rationale_vi,annotation_source,human_consensus
+G3_relevance_pilot,P3_QREL_001,s885308,cs_ad6d049db59ebbd1,7595984,1,yes,0,"Trình bày các bộ phận của bộ ly hợp, chưa xác định ly hợp thuộc vị trí/bộ phận nào của xe.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_002,s513779,cs_176391e312c4febc,7429889,2,yes,0,"Trực tiếp mô tả thời tiết Thái Lan tháng 12, độ ẩm và nhiệt độ.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_003,s745746,cs_9010fe4a85b2b9d7,874404,2,yes,0,Nêu nhiệm vụ kỹ sư điện trong phát triển sản phẩm và kiểm thử.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_004,s75342,cs_5dd7433c7977df04,7365860,1,yes,0,"Nêu nghiên cứu trên chuột về acid acetic và mỡ, chưa chứng minh kết luận hiệu quả ở người.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_005,s558046,cs_2b53702dcf28b639,2250024,2,yes,0,Liệt kê các dấu hiệu tiền mãn kinh/menopause điển hình.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_006,s1101661,cs_0ccea259325e865b,4016536,2,yes,0,Nêu 4 năm học nha khoa và lộ trình đào tạo liên quan.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_007,s1000000,cs_b6c1f147e004ac8e,5593661,2,yes,0,Xác định tuyến tụy là nơi tạo và tiết insulin.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_008,s1053253,cs_f1e13ec4be41b827,1773260,2,yes,0,Giải thích phân biệt đối xử ở cấp tổ chức kèm ví dụ.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_009,s1063607,cs_a9b05f994ffbb8cf,8446243,2,yes,0,Cung cấp số người thiệt mạng trong vụ Columbine và phân biệt người gây án.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_010,s156688,cs_f846c13008d28c84,5333912,2,yes,0,Giải thích hormone steroid khuếch tán qua màng và điều kiện khuếch tán.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_011,s277632,cs_94a14b51d6603367,4643875,2,yes,0,Nêu khoảng 275 kcal cho khoai tây nướng cỡ lớn.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_012,s39360,cs_2ccd23831759b09a,2750975,0,yes,0,"Các mức lương được trích dẫn thuộc New Hampshire/Maine, không phải Massachusetts.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_013,s529230,cs_21ac3caf8ad3d661,7677029,1,yes,0,Liệt kê các loại cây cán bột rolling pin; câu hỏi pin không xác định loại pin.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_014,s539957,cs_7885eb727bea22f7,7414435,1,yes,0,Chỉ nói Emily Kinney giống diễn viên Harry Potter; không trả lời trực tiếp cô có đóng phim không.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_015,s544260,cs_d3d70d5d82452861,7686460,1,yes,0,"Có thời tiết một ngày cụ thể năm 2018, không xác minh được yêu cầu thời tiết 'today' tại thời điểm hỏi.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_016,s654633,cs_19bd4ef74db1e858,5092566,2,yes,0,Định nghĩa vaginal discharge và giải thích chức năng sinh lý.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_017,s658498,cs_b39ef60ad7d26763,2292329,2,yes,0,Nêu cựu cầu thủ NFL Aaron Hernandez qua đời.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_018,s773924,cs_b4a2ce26083be471,1996091,2,yes,0,Giải thích MPV là mean platelet volume trong xét nghiệm máu.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_019,s812387,cs_c833f3988ad05929,3600290,0,yes,0,"Đưa chiều rộng cầu thang/độ cao đầu người và bậc, không có chiều cao tay vịn.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_020,s85954,cs_1ecb7bfec8e4b28f,1944454,2,yes,0,Nêu các nguyên nhân tử vong hàng đầu thế giới ở giai đoạn lịch sử đã nêu.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_021,s909221,cs_b5373205868b5d24,7645027,2,yes,0,Nêu cây sồi là loài tạo quả acorn.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_022,s1017498,cs_1b52a514a924de74,672554,2,yes,0,"Neptune xa Mặt Trời hơn Saturn và có nhiệt độ rất thấp, đủ suy ra so sánh.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_023,s488416,cs_6abde754a5ffac9b,4513710,1,yes,0,"Tư vấn đón em bé và vai trò anh chị lớn, không làm rõ đối tượng/kiểu phản ứng được hỏi.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_024,s1050923,cs_91c5f510b5f3263d,7365962,2,yes,0,"Nêu công dụng của milk thistle, nhất là hỗ trợ gan.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_025,s485287,cs_784bd469eb087d90,7446343,2,yes,0,Đưa học phí Ranger College theo năm và đối tượng cư trú.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_026,s992407,cs_d9b0f4d1004266f3,6997168,1,yes,0,"Chỉ nêu cơ quan tiểu bang quản lý chương trình trợ cấp cựu quân nhân UCX, không bao quát luật chung.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_027,s1090029,cs_fd3aa177f1767143,58981,2,yes,0,Nêu nhiệt độ trung bình tháng/năm ở Clearwater.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_028,s1094693,cs_6522f6507b9ddc30,5456055,0,yes,0,"Định nghĩa 'signed' chung, không phải định nghĩa theo quy định Idaho.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_029,s1088973,cs_8c3eb44ea10c93b9,7089414,0,yes,0,Mô tả Tết Việt Nam nhưng không cung cấp lời chúc Happy New Year bằng tiếng Việt.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_030,s1100106,cs_64a20c753982e712,4864509,2,yes,0,Xác định James và Lily Potter là cha mẹ Harry.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_031,s339981,cs_68035fe98a8aab53,5168202,2,yes,0,Nêu khoảng thời gian có thể gieo trồng lại sau Roundup.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_032,s1100192,cs_ac1412cc27fda60c,2305132,1,yes,0,"Giới thiệu gốm Hy Lạp, chưa giải thích ý nghĩa hoa văn/loại gốm.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_033,s86094,cs_e53428c180839974,2801559,2,yes,0,Nêu lý do sử dụng thuốc và rượu liên quan sức khỏe tâm thần.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_034,s1065985,cs_25119bdda15b4377,3219651,1,yes,0,"Định nghĩa hiến pháp thành văn, chưa giải thích đầy đủ vì sao cần nó.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_035,s522953,cs_bdb535ae1f7d37ae,4610226,2,yes,0,Đưa số tử vong trong Nội chiến Hoa Kỳ.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_036,s1034172,cs_38bf3b1d8eee88f2,2959175,2,yes,0,Liệt kê những vai trò và mục đích của tổng thống.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_037,s1055889,cs_2987874c95fbbd46,582926,1,yes,0,"Định nghĩa lĩnh vực nội tiết, không giải thích trực tiếp một phòng khám nội tiết là gì.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_038,s218000,cs_a06e685239f20d0a,7982715,2,yes,0,Hướng dẫn dùng ipconfig tìm địa chỉ IP.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_039,s831052,cs_eb5bc0a9bcafbb13,5656775,2,yes,0,Định nghĩa global warming là tăng nhiệt độ trung bình khí quyển.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_040,s527769,cs_466caa029b317b70,3548022,1,yes,0,"Nêu ví dụ cactus có hoa thuộc Opuntia, chưa trình bày hệ thống loại đầy đủ.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_041,s1031502,cs_39c09fa21ea69cf6,5630467,0,yes,0,"Chỉ có nhiệt độ trung bình nhiều năm, không trả lời nhiệt độ tại thời điểm truy vấn.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_042,s1063758,cs_1675b860297353bd,5902604,U,yes,0,"Câu hỏi 'colors in code' thiếu ngữ cảnh; đoạn nói mã màu tóc, không biết có phải mã lập trình.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_043,s588888,cs_59aed4546e5a061d,4141527,2,yes,0,Giải thích tăng alkaline phosphatase do tắc nghẽn đường mật.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_044,s902855,cs_03d932102dd69c4b,5659468,1,yes,0,"Đưa xét nghiệm để chẩn đoán nhồi máu cơ tim, không phải danh mục sàng lọc tim nói chung.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_045,s1083500,cs_c938cae4606e2f39,1259588,2,yes,0,Liệt kê nhiều nguyên nhân tê tay/chân.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_046,s1005520,cs_b0b54a12b9229460,593463,1,yes,0,"Có mã vùng 800 miễn phí, nhưng chưa xác định các mã vùng có cước theo yêu cầu.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_047,s1057476,cs_9a5fc9b9259d0a97,7770483,2,yes,0,Giải thích Hyksos là nhóm người Tây Á không có nguồn gốc Ai Cập.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_048,s1084086,cs_36449a2f3755e778,262706,0,yes,0,"Nêu triệu chứng và định nghĩa bipolar, không nêu nguyên nhân.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_049,s1100937,cs_ed4d1251c1f1c22c,315003,2,yes,0,Mô tả chức năng thiết bị Echo/Alexa như trợ lý giọng nói.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_050,s178612,cs_6ce943d35210b3ab,7828809,2,yes,0,Giải thích cortisol điều hòa phản ứng mạch và ảnh hưởng huyết áp.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_051,s225752,cs_f9156cc9f201ff45,3409515,1,yes,0,"Nêu hạng về tốc độ tăng trưởng, không rõ có đúng tiêu chí xếp hạng Charlotte được hỏi.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_052,s416228,cs_16e9981421c154f0,1271532,2,yes,0,Đưa nhận xét trực tiếp so sánh Lenovo với HP về độ bền/giá.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_053,s591898,cs_a1bc19b2bdd25ef5,378086,2,yes,0,Nêu các bệnh da gây vết loét trên đầu.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_054,s616415,cs_fb30912d9f666b72,4313840,0,yes,0,"Chỉ cung cấp ngày trận Bunker Hill, không đưa mốc diễn ra cuộc Revolutionary War.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_055,s685717,cs_6d4f5490bdfe2f47,308436,1,yes,0,Là quảng cáo bán thuyền Grady White; cho biết loại hàng nhưng không giải thích thương hiệu/đặc điểm.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_056,s822649,cs_da5950c9e4753f43,7553811,2,yes,0,Mô tả cơ chóp xoay vận động cánh tay và ổn định vai.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_057,s828036,cs_ec4e182a9f4b1319,1055037,0,yes,0,"Bài viết về làm thêm giờ tại Maryland, không cho biết tuổi lao động hợp pháp.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_058,s839128,cs_cb5059880aebad95,8802159,2,yes,0,Giải thích thang pH và pH nước tinh khiết gần 7.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_059,s853471,cs_1f85b78098f3bdaf,6410349,2,yes,0,Mô tả nhiệt độ và khí hậu thung lũng Death Valley.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_060,s927989,cs_f4d20f1f624af61a,7658956,0,yes,0,"Bài viết về album Metallica (1991), không phải album đầu tay Kill 'Em All (1983).",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_061,s1000864,cs_998673c04ca2f6ad,7262315,1,yes,1,"Nêu nguồn địa lý của đất sét Aztec, không chỉ địa điểm có thể mua/tìm.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_062,s1003319,cs_3657e0115daa0234,7257909,2,yes,1,Giải thích sự phân rã hạt nhân tự phát là phóng xạ tự nhiên.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_063,s1020500,cs_e0d6f44e10f47b6e,7232975,2,yes,1,Nêu động cơ chuẩn 2 mã lực ở xe golf điện.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_064,s1022782,cs_d53bfd59c5c5f731,7229464,2,yes,1,Đưa tỷ lệ thuế an sinh xã hội và Medicare trừ trong bảng lương Mỹ.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_065,s1035379,cs_4420a7cf19ec1dd1,7209295,2,yes,1,Định nghĩa nationality và đưa ví dụ quốc tịch.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_066,s1036380,cs_00958844fd0b8f2b,7207608,1,yes,1,"Định nghĩa và mục tiêu thuế quan, không nêu thủ tục/cơ chế áp thuế cụ thể.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_067,s1044244,cs_df99b2a623736337,7195770,1,yes,1,Mô tả tương quan sải tay và chiều cao tuổi thiếu niên nhưng thiếu số trung bình chính xác.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_068,s1045072,cs_e20d39a60b4c9de2,2643049,2,yes,1,Đưa khoảng tuổi bắt đầu dậy thì theo giới.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_069,s1054339,cs_58fafb019cad0710,7178272,1,yes,1,"Chỉ định nghĩa Student Growth Objectives ngành giáo dục, không bao quát growth objective chung.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_070,s1057334,cs_3a1fdded316bf9cb,7173075,2,yes,1,Giải thích phần mềm tùy biến viết riêng cho một tổ chức.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_071,s1058141,cs_17290196443d01ed,4422656,1,yes,1,"Định nghĩa 'conjugate' ở bối cảnh toán học, không chắc phù hợp nghĩa từ chung.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_072,s1059077,cs_37f5e8bce59adadd,7170192,2,yes,1,Giải thích composite objects với cấu trúc/lập trình.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_073,s1060040,cs_022e480942182c93,7168976,U,yes,1,Từ 'Betts' không có ngữ cảnh; đoạn chỉ nói riêng về nghệ sĩ Dickey Betts.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_074,s1063974,cs_7aae919891ef77a9,7164384,1,yes,1,"Định nghĩa hợp kim C22, không chắc trùng với alloy C được hỏi.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_075,s1066966,cs_3be259e520524df8,180622,0,yes,1,"Giới thiệu ngành assisted living, không mô tả phòng studio trong cơ sở đó.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_076,s1070361,cs_75ae6f72d157079b,7736917,2,yes,1,Trực tiếp giải thích tại sao cần chính phủ trong xã hội.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_077,s107077,cs_7755ddfcbd17c10a,7344388,2,yes,1,Đưa mức chi phí mái lợp slate theo diện tích.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_078,s1073801,cs_4d6a06d3482bcd6b,7155348,2,yes,1,Đưa các loại carbohydrate làm ví dụ.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_079,s1073980,cs_c0092e8fa2097204,7921235,2,yes,1,Nêu các chỉ định thường gặp để cắt VA/adenoids.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_080,s1075636,cs_0d81d8e876efca29,7153226,2,yes,1,Định nghĩa attribute là tính chất/đặc điểm gán cho người hay vật.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_001,s682105,cs_d96c535d214d2f7c,4954845,0,yes,0,"Định nghĩa tray, không phải ngăn kéo tủ dresser.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_002,s1015556,cs_7c038263ff08c30f,7279250,2,yes,0,Xác định ruột non chứa nhung mao villi.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_003,s882002,cs_1d5a9a9b310cd5b5,22656,2,yes,1,Giải thích biểu đồ huyết áp theo độ tuổi kèm giá trị tham khảo.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_004,s1011248,cs_1c6dc7f9a1fd868d,7320890,0,yes,0,Mô tả các hệ thống phanh nhưng không cho biết phanh tay tác động lên bánh nào.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_005,s1011925,cs_4204bfbe88504be5,5464614,1,yes,1,"Nêu vai trò gladiator đối với quân đội, không trả lời mục đích chính của đấu sĩ biểu diễn.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_006,s882002,cs_1d5a9a9b310cd5b5,6878181,1,yes,0,"Chỉ đưa một ngưỡng huyết áp người lớn, không trình bày theo nhiều độ tuổi.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_007,s321363,cs_ad0971e3076f9b2c,1967245,U,yes,1,Từ 'switch' không xác định công tắc ô tô hay máy Nintendo; giá công tắc khóa điện chỉ đúng một cách hiểu.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_008,s766238,cs_6626b607ddce142e,1129153,0,yes,0,"Đưa nguồn gốc tên Lisa, không cung cấp quốc tịch người tên Lisa nào.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_009,s1070361,cs_75ae6f72d157079b,7736917,2,yes,1,Giải thích vì sao cần chính phủ.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_010,s626701,cs_13b30a5613d04179,6262264,1,yes,0,"Giải thích nghĩa 'crude oil', trong khi từ crude chưa được xác định có nói về dầu hay không.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_011,s954711,cs_0284415694fe6d01,5850153,2,yes,0,Nêu số ngày tháo chỉ theo vị trí vết thương.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_012,s1086266,cs_1bdb72e940a8a04f,7111812,2,yes,1,Nêu hội chứng ống cổ chân gây cảm giác nóng rát ở mắt cá.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_013,s1085197,cs_fbc0b39481add1f3,2951704,0,yes,1,Định nghĩa sclera nhưng không cho biết màng phủ lên sclera.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_014,s424449,cs_77d6d9ed76091605,7482175,1,yes,1,Trực tiếp bàn việc Spotify có niêm yết nhưng thông tin đã lỗi thời sau khi Spotify lên sàn.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_015,s323592,cs_8d2c045f6a9cb8a5,4299628,1,yes,0,"Nêu công thức và thời gian hưởng trợ cấp Massachusetts, không đưa mức tiền cụ thể.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_016,s1011248,cs_1c6dc7f9a1fd868d,7246062,2,yes,1,Nêu phanh đỗ xe tác động lên bánh sau.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_017,s1015556,cs_7c038263ff08c30f,4834776,2,yes,1,Xác định ruột non chứa nhung mao và giải thích chức năng.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_018,s1085197,cs_fbc0b39481add1f3,3755692,2,yes,0,Trực tiếp xác định kết mạc (conjunctiva) phủ lên củng mạc.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_019,s424449,cs_77d6d9ed76091605,8712038,0,yes,0,"Nói về hiệp hội công ty niêm yết Israel, không liên quan Spotify.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_020,s323592,cs_8d2c045f6a9cb8a5,7976943,2,yes,1,Nêu mức trợ cấp thất nghiệp Massachusetts bằng một nửa tiền lương trung bình tham chiếu.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_021,s635497,cs_9fc2d0d4b70e2e67,7676631,2,yes,1,Giải thích D.O. là Doctor of Osteopathic Medicine.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_022,s1011925,cs_4204bfbe88504be5,6663,0,yes,0,"Dùng gladiators ẩn dụ cho cầu thủ bóng đá, không nói về đấu sĩ La Mã.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_023,s1017204,cs_b4ea91e7fac6ba8a,3321725,2,yes,0,Hướng dẫn cách chế tạo và sử dụng beacon trong Minecraft.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_024,s1070361,cs_75ae6f72d157079b,6968594,0,yes,0,"Nói về máy dệt power loom, không liên quan vai trò chính phủ.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_025,s1098787,cs_71b3df5d466a6bcf,1473701,2,yes,0,Nêu giới hạn độ tuổi tiêm HPV ở nam theo khuyến cáo trong tài liệu.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_026,s1086022,cs_fbb06e8e220441dd,6425089,2,yes,1,Liệt kê các nguyên nhân gây lớp màng trắng ở lưỡi/miệng.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_027,s1003319,cs_3657e0115daa0234,7257909,2,yes,1,Định nghĩa natural radioactivity là phản ứng hạt nhân tự phát.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_028,s1034136,cs_c2525d9259b12383,6726092,1,yes,0,Liệt kê thông tin liên hệ Priceline nhưng đoạn trích không chứa số điện thoại.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_029,s1094579,cs_93cba1162db68b58,7690447,0,yes,0,"Nói về bệnh AAC, không phải tín thuế ACTC.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_030,s1034136,cs_c2525d9259b12383,7211406,2,yes,1,Cung cấp số điện thoại dịch vụ khách hàng Priceline.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_031,s1101503,cs_1276fe235adc5c7e,2904522,2,yes,0,Phân biệt taste từ vị giác và flavor gồm cả khứu giác.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_032,s1003319,cs_3657e0115daa0234,1882141,1,yes,0,"Định nghĩa phóng xạ tổng quát, chưa giải thích tính tự nhiên một cách đầy đủ.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_033,s1094943,cs_90f22802ce3f475c,2982576,0,yes,1,"Bình luận chuyện đi vệ sinh, không cho biết thời gian trung bình.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_034,s185009,cs_ad6bc340191f036a,7310715,2,yes,1,Nêu Albert Einstein sinh ngày 14/3 trùng Pi Day.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_035,s624176,cs_c189e3ec743508af,5218505,1,yes,0,"Giải thích chức năng chung của chất béo, không phân biệt rõ loại dầu được hỏi.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_036,s635497,cs_9fc2d0d4b70e2e67,6897789,2,yes,0,Mô tả D.O. là Doctor of Osteopathy sau tên bác sĩ.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_037,s626701,cs_13b30a5613d04179,7512494,2,yes,1,Định nghĩa crude là dạng nguyên liệu thô và các nghĩa khác.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_038,s1093650,cs_d8cafe350e32fe41,7731775,2,yes,1,Nêu tên Kyna nghĩa là brave.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_039,s1086022,cs_fbb06e8e220441dd,8601324,2,yes,0,Giải thích nhiều nguyên nhân gây lớp trắng trên lưỡi/miệng.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_040,s820027,cs_f464f2382f2a9843,7415306,0,yes,0,"Chỉ định nghĩa electron donor theo phản ứng oxi hóa-khử, không chỉ ra chất cho electron trong lithotrophy.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_041,s1085780,cs_eeac4b4a4be66468,7116112,2,yes,0,Nêu Bryant Bulldogs thi đấu trong Northeast Conference (theo thời điểm bài viết).,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_042,s1019200,cs_9093e0c2bd1989f9,7235182,2,yes,1,Đưa khoảng nhiệt 0–5°C gây tổn thương lạnh cho cà chua.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_043,s1073980,cs_c0092e8fa2097204,3720946,2,yes,0,Giải thích vì sao VA/adenoids lớn cần được phẫu thuật.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_044,s1093650,cs_d8cafe350e32fe41,443244,0,yes,0,"Đoạn nói về tên Kyah, không phải Kyna.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_045,s1086266,cs_1bdb72e940a8a04f,452501,1,yes,0,"Mô tả nóng rát bàn chân/chân do bệnh thần kinh, chưa trực tiếp đánh giá mắt cá.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_046,s1090107,cs_920846c8786ea5ff,734866,1,yes,0,"Nêu điều kiện quyên góp được khấu trừ, chưa nói khoản mục khai thuế cụ thể.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_047,s1101503,cs_1276fe235adc5c7e,7813513,1,yes,1,Có phân biệt taste/flavor nhưng diễn giải flavor không chính xác hoặc quá đơn giản.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_048,s766238,cs_6626b607ddce142e,7829824,0,yes,1,Đưa tiểu sử Lisa Ling nhưng không nêu quốc tịch cụ thể.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_049,s1094579,cs_93cba1162db68b58,1693502,2,yes,1,Giải thích ACTC là Additional Child Tax Credit trong ngữ cảnh thuế.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_050,s1089678,cs_44774bf2227c8bc1,7082454,2,yes,1,"Đề xuất trà, súp, nước uống khi bị cảm lạnh.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_051,s165135,cs_b1991be9dcbb8941,8000476,2,yes,1,Nêu báo cáo ho ở người sử dụng Crestor.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_052,s820027,cs_f464f2382f2a9843,7969211,2,yes,1,Nêu các chất cho electron vô cơ cho quá trình lithotrophy.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_053,s1090961,cs_bf0b1d08e55af800,7955587,2,yes,1,Nêu giá Royal Enfield Classic Stealth Black bằng rupee.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_054,s1073980,cs_c0092e8fa2097204,7921235,2,yes,1,Nêu nhiễm trùng tái phát và ngưng thở khi ngủ là lý do cắt VA.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_055,s1089678,cs_44774bf2227c8bc1,4868299,2,yes,0,Nêu nước và thức uống nóng phù hợp khi bị cảm.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_056,s1090107,cs_920846c8786ea5ff,7078279,2,yes,1,Giải thích quyên góp từ thiện thường khai Schedule A chứ không khai chi phí kinh doanh Schedule C.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_057,s165135,cs_b1991be9dcbb8941,7350972,0,yes,0,"Nêu ho do Diovan/ACE inhibitors, không liên quan thuốc Crestor.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_058,s1017204,cs_b4ea91e7fac6ba8a,7237997,2,yes,1,"Mô tả công dụng, kích hoạt và hiệu ứng của beacon Minecraft.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_059,s1085780,cs_eeac4b4a4be66468,7116118,2,yes,1,Xác định Bryant football thuộc Northeast Conference theo nguồn văn bản.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_060,s160339,cs_5ac17b4b58d962ad,5656082,0,yes,0,"Nói về phí giáo dục và đỗ xe, không phải copay y tế.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_061,s160339,cs_5ac17b4b58d962ad,7352893,2,yes,1,Giải thích nghĩa vụ thu copay của bác sĩ theo quy định/hợp đồng.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_062,s601128,cs_802d2254e078edae,7660127,0,yes,1,"Mô tả nhân viên thuyết phục khách hàng chuyển hợp đồng, không trả lời nhu cầu nhân viên.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_063,s185009,cs_ad6bc340191f036a,7763416,0,yes,0,"Nói về nhân vật Ice P, không liên quan người sinh ngày Pi Day.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_064,s624176,cs_c189e3ec743508af,7570903,1,yes,1,"Mô tả body oils cho da, trong khi 'oil' trong câu hỏi không chỉ rõ loại dầu.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_065,s954711,cs_0284415694fe6d01,3123064,1,yes,1,Mô tả điều kiện vết thương để tháo chỉ nhưng không đưa thời gian tháo cụ thể.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_066,s1094943,cs_90f22802ce3f475c,1768491,0,yes,0,"Nêu dung dịch vệ sinh bồn cầu và thời gian ngâm, không phải thời gian người ngồi toilet.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_067,s1019200,cs_9093e0c2bd1989f9,1117519,2,yes,0,Đưa ngưỡng dưới 55°F gây ảnh hưởng sức khỏe cây cà chua.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_068,s321363,cs_ad0971e3076f9b2c,7760975,U,yes,0,Câu hỏi chỉ hỏi 'a switch' không chỉ định Nintendo; giá máy Nintendo Switch phù hợp một nghĩa nhưng không thể xác nhận mục đích.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_069,s601128,cs_802d2254e078edae,1650585,1,yes,0,Mô tả động lực và điều nhân viên mong muốn; truy vấn gốc rất thiếu ngữ pháp.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_070,s682105,cs_d96c535d214d2f7c,7472654,2,yes,1,Giải thích dresser là đồ nội thất nhiều ngăn kéo.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_071,s1090961,cs_bf0b1d08e55af800,7191485,0,yes,0,"Giá đồng hồ Royal Oak, không phải Royal Enfield Stealth Black.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_072,s1098787,cs_71b3df5d466a6bcf,7313842,2,yes,1,Giải thích giới hạn độ tuổi HPV cho nam theo khuyến cáo trong tài liệu.,single_ai_semantic_review,not_available

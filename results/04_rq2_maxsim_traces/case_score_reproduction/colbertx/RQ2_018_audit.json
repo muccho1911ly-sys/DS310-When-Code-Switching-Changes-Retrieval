@@ -1,0 +1,74 @@
+{
+  "case_id": "RQ2_018",
+  "model": "colbertx",
+  "checkpoint": "hltcoe/plaidx-large-clef-mtd-mix-entries-mt5xxl-engeng",
+  "status": "PASS",
+  "tokenizer_method": "HF_fast_checkpoint_tokenizer",
+  "score_atol": 0.15,
+  "score_checks": [
+    {
+      "variant": "original",
+      "role": "positive",
+      "doc_id": "7570903",
+      "expected": 30.647800446,
+      "actual": 30.645538330078125,
+      "error": 0.0022621159218765285,
+      "pass": true
+    },
+    {
+      "variant": "original",
+      "role": "unjudged_competitor",
+      "doc_id": "5218505",
+      "expected": 30.782114029,
+      "actual": 30.784076690673828,
+      "error": 0.0019626616738293023,
+      "pass": true
+    },
+    {
+      "variant": "cs",
+      "role": "positive",
+      "doc_id": "7570903",
+      "expected": 29.551589966,
+      "actual": 29.5494327545166,
+      "error": 0.00215721148340009,
+      "pass": true
+    },
+    {
+      "variant": "cs",
+      "role": "unjudged_competitor",
+      "doc_id": "5218505",
+      "expected": 29.52828598,
+      "actual": 29.5277099609375,
+      "error": 0.0005760190624997108,
+      "pass": true
+    }
+  ],
+  "query_alignment_diagnostics": [
+    {
+      "variant": "original",
+      "span_status": "GOLD_ORIGINAL_OFFSETS",
+      "offset_status": "TENTATIVE_COUNT_MATCH_ONLY_NOT_VECTORS_VERIFIED",
+      "span_char_start": 18,
+      "span_char_end": 27,
+      "n_vectors": 32,
+      "tentative_overlap_count": 2
+    },
+    {
+      "variant": "cs",
+      "span_status": "UNIQUE_EXACT_SPAN_TEXT",
+      "offset_status": "TENTATIVE_COUNT_MATCH_ONLY_NOT_VECTORS_VERIFIED",
+      "span_char_start": 18,
+      "span_char_end": 31,
+      "n_vectors": 32,
+      "tentative_overlap_count": 2
+    }
+  ],
+  "raw_scoring_vector_counts": {
+    "original": 32,
+    "cs": 32
+  },
+  "max_abs_score_error": 0.0022621159218765285,
+  "maxsim_exact_reproduction": true,
+  "query_vector_mapping": "UNVERIFIED; no content-word attribution allowed",
+  "fixed_doc_pair_labels": "positive inherited unverified; competitor UNJUDGED not verified negative"
+}

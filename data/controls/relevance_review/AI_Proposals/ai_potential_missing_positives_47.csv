@@ -1,0 +1,48 @@
+﻿review_group,review_id,seed_id,pair_id,doc_id,ai_relevance,ai_same_information_need,inherited_positive,ai_rationale_vi,annotation_source,human_consensus
+G3_relevance_pilot,P3_QREL_002,s513779,cs_176391e312c4febc,7429889,2,yes,0,"Trực tiếp mô tả thời tiết Thái Lan tháng 12, độ ẩm và nhiệt độ.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_003,s745746,cs_9010fe4a85b2b9d7,874404,2,yes,0,Nêu nhiệm vụ kỹ sư điện trong phát triển sản phẩm và kiểm thử.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_005,s558046,cs_2b53702dcf28b639,2250024,2,yes,0,Liệt kê các dấu hiệu tiền mãn kinh/menopause điển hình.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_006,s1101661,cs_0ccea259325e865b,4016536,2,yes,0,Nêu 4 năm học nha khoa và lộ trình đào tạo liên quan.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_007,s1000000,cs_b6c1f147e004ac8e,5593661,2,yes,0,Xác định tuyến tụy là nơi tạo và tiết insulin.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_008,s1053253,cs_f1e13ec4be41b827,1773260,2,yes,0,Giải thích phân biệt đối xử ở cấp tổ chức kèm ví dụ.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_009,s1063607,cs_a9b05f994ffbb8cf,8446243,2,yes,0,Cung cấp số người thiệt mạng trong vụ Columbine và phân biệt người gây án.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_010,s156688,cs_f846c13008d28c84,5333912,2,yes,0,Giải thích hormone steroid khuếch tán qua màng và điều kiện khuếch tán.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_011,s277632,cs_94a14b51d6603367,4643875,2,yes,0,Nêu khoảng 275 kcal cho khoai tây nướng cỡ lớn.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_016,s654633,cs_19bd4ef74db1e858,5092566,2,yes,0,Định nghĩa vaginal discharge và giải thích chức năng sinh lý.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_017,s658498,cs_b39ef60ad7d26763,2292329,2,yes,0,Nêu cựu cầu thủ NFL Aaron Hernandez qua đời.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_018,s773924,cs_b4a2ce26083be471,1996091,2,yes,0,Giải thích MPV là mean platelet volume trong xét nghiệm máu.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_020,s85954,cs_1ecb7bfec8e4b28f,1944454,2,yes,0,Nêu các nguyên nhân tử vong hàng đầu thế giới ở giai đoạn lịch sử đã nêu.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_021,s909221,cs_b5373205868b5d24,7645027,2,yes,0,Nêu cây sồi là loài tạo quả acorn.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_022,s1017498,cs_1b52a514a924de74,672554,2,yes,0,"Neptune xa Mặt Trời hơn Saturn và có nhiệt độ rất thấp, đủ suy ra so sánh.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_024,s1050923,cs_91c5f510b5f3263d,7365962,2,yes,0,"Nêu công dụng của milk thistle, nhất là hỗ trợ gan.",single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_025,s485287,cs_784bd469eb087d90,7446343,2,yes,0,Đưa học phí Ranger College theo năm và đối tượng cư trú.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_027,s1090029,cs_fd3aa177f1767143,58981,2,yes,0,Nêu nhiệt độ trung bình tháng/năm ở Clearwater.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_030,s1100106,cs_64a20c753982e712,4864509,2,yes,0,Xác định James và Lily Potter là cha mẹ Harry.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_031,s339981,cs_68035fe98a8aab53,5168202,2,yes,0,Nêu khoảng thời gian có thể gieo trồng lại sau Roundup.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_033,s86094,cs_e53428c180839974,2801559,2,yes,0,Nêu lý do sử dụng thuốc và rượu liên quan sức khỏe tâm thần.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_035,s522953,cs_bdb535ae1f7d37ae,4610226,2,yes,0,Đưa số tử vong trong Nội chiến Hoa Kỳ.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_036,s1034172,cs_38bf3b1d8eee88f2,2959175,2,yes,0,Liệt kê những vai trò và mục đích của tổng thống.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_038,s218000,cs_a06e685239f20d0a,7982715,2,yes,0,Hướng dẫn dùng ipconfig tìm địa chỉ IP.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_039,s831052,cs_eb5bc0a9bcafbb13,5656775,2,yes,0,Định nghĩa global warming là tăng nhiệt độ trung bình khí quyển.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_043,s588888,cs_59aed4546e5a061d,4141527,2,yes,0,Giải thích tăng alkaline phosphatase do tắc nghẽn đường mật.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_045,s1083500,cs_c938cae4606e2f39,1259588,2,yes,0,Liệt kê nhiều nguyên nhân tê tay/chân.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_047,s1057476,cs_9a5fc9b9259d0a97,7770483,2,yes,0,Giải thích Hyksos là nhóm người Tây Á không có nguồn gốc Ai Cập.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_049,s1100937,cs_ed4d1251c1f1c22c,315003,2,yes,0,Mô tả chức năng thiết bị Echo/Alexa như trợ lý giọng nói.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_050,s178612,cs_6ce943d35210b3ab,7828809,2,yes,0,Giải thích cortisol điều hòa phản ứng mạch và ảnh hưởng huyết áp.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_052,s416228,cs_16e9981421c154f0,1271532,2,yes,0,Đưa nhận xét trực tiếp so sánh Lenovo với HP về độ bền/giá.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_053,s591898,cs_a1bc19b2bdd25ef5,378086,2,yes,0,Nêu các bệnh da gây vết loét trên đầu.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_056,s822649,cs_da5950c9e4753f43,7553811,2,yes,0,Mô tả cơ chóp xoay vận động cánh tay và ổn định vai.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_058,s839128,cs_cb5059880aebad95,8802159,2,yes,0,Giải thích thang pH và pH nước tinh khiết gần 7.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_059,s853471,cs_1f85b78098f3bdaf,6410349,2,yes,0,Mô tả nhiệt độ và khí hậu thung lũng Death Valley.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_002,s1015556,cs_7c038263ff08c30f,7279250,2,yes,0,Xác định ruột non chứa nhung mao villi.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_011,s954711,cs_0284415694fe6d01,5850153,2,yes,0,Nêu số ngày tháo chỉ theo vị trí vết thương.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_018,s1085197,cs_fbc0b39481add1f3,3755692,2,yes,0,Trực tiếp xác định kết mạc (conjunctiva) phủ lên củng mạc.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_023,s1017204,cs_b4ea91e7fac6ba8a,3321725,2,yes,0,Hướng dẫn cách chế tạo và sử dụng beacon trong Minecraft.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_025,s1098787,cs_71b3df5d466a6bcf,1473701,2,yes,0,Nêu giới hạn độ tuổi tiêm HPV ở nam theo khuyến cáo trong tài liệu.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_031,s1101503,cs_1276fe235adc5c7e,2904522,2,yes,0,Phân biệt taste từ vị giác và flavor gồm cả khứu giác.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_036,s635497,cs_9fc2d0d4b70e2e67,6897789,2,yes,0,Mô tả D.O. là Doctor of Osteopathy sau tên bác sĩ.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_039,s1086022,cs_fbb06e8e220441dd,8601324,2,yes,0,Giải thích nhiều nguyên nhân gây lớp trắng trên lưỡi/miệng.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_041,s1085780,cs_eeac4b4a4be66468,7116112,2,yes,0,Nêu Bryant Bulldogs thi đấu trong Northeast Conference (theo thời điểm bài viết).,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_043,s1073980,cs_c0092e8fa2097204,3720946,2,yes,0,Giải thích vì sao VA/adenoids lớn cần được phẫu thuật.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_055,s1089678,cs_44774bf2227c8bc1,4868299,2,yes,0,Nêu nước và thức uống nóng phù hợp khi bị cảm.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_067,s1019200,cs_9093e0c2bd1989f9,1117519,2,yes,0,Đưa ngưỡng dưới 55°F gây ảnh hưởng sức khỏe cây cà chua.,single_ai_semantic_review,not_available

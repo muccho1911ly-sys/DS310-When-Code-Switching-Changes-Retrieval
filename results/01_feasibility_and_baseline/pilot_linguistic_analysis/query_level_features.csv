@@ -1,0 +1,401 @@
+﻿query_id,seed_id,qid_source,lang,text,n_chars,unicode_nfc_ok,has_repeated_whitespace,n_word_tokens,n_content_tokens,n_function_tokens,n_entities,n_phrase_candidates
+s1000585-de,s1000585,1000585,de,wo fanden Kiefer statt?,23,True,False,4,4,0,0,4
+s1000585-en,s1000585,1000585,en,where did jaws take place,25,True,False,5,3,2,0,6
+s1000951-de,s1000951,1000951,de,wo auf der karte befindet sich mazedonien nummer,48,True,False,8,4,4,1,10
+s1000951-en,s1000951,1000951,en,where on the map is macedonia located number,44,True,False,8,4,4,0,11
+s1001926-de,s1001926,1001926,de,wo kommen bakterien vor?,24,True,False,4,2,2,0,4
+s1001926-en,s1001926,1001926,en,where are bacteria found?,25,True,False,4,2,2,0,4
+s1002596-de,s1002596,1002596,de,wann wurde das fica-tool erstellt,33,True,False,5,3,2,1,7
+s1002596-en,s1002596,1002596,en,when was the fica tool created,30,True,False,6,3,3,1,7
+s1003603-de,s1003603,1003603,de,"wann ist der echte ausweis erforderlich, um zu fliegen?",55,True,False,9,5,4,1,11
+s1003603-en,s1003603,1003603,en,when is the real id required to fly,35,True,False,9,5,4,0,12
+s1004240-de,s1004240,1004240,de,wann ist die beste zeit für zitronenbaum,40,True,False,7,4,3,0,8
+s1004240-en,s1004240,1004240,en,when is best time for lemon tree,32,True,False,7,4,3,0,9
+s1004258-de,s1004258,1004258,de,als er geboren wurde ben franklin,33,True,False,6,2,4,1,7
+s1004258-en,s1004258,1004258,en,when he was born ben franklin,29,True,False,6,3,3,1,7
+s1005475-de,s1005475,1005475,de,Wann werden Hündinnen zum ersten Mal läufig,43,True,False,7,5,2,0,8
+s1005475-en,s1005475,1005475,en,when do female dogs first go into heat,38,True,False,8,5,3,1,9
+s1010670-de,s1010670,1010670,de,in welchem ​​jahr wurde silber in potosi . entdeckt,51,True,False,8,4,4,1,9
+s1010670-en,s1010670,1010670,en,what year did silver discovered at potosi,41,True,False,7,4,3,0,7
+s1018032-de,s1018032,1018032,de,wie spät ist es in ohio,23,True,False,6,3,3,1,6
+s1018032-en,s1018032,1018032,en,what time is it in ohio,23,True,False,6,2,4,1,7
+s10264-de,s10264,10264,de,Kosten für den Zugriff auf Parallelen,37,True,False,6,3,3,0,7
+s10264-en,s10264,10264,en,access parallels cost,21,True,False,3,3,0,0,5
+s1028131-de,s1028131,1028131,de,wer hat die absolute monarchie,30,True,False,5,3,2,0,7
+s1028131-en,s1028131,1028131,en,who has absolute monarchy,25,True,False,4,3,1,0,6
+s1030378-de,s1030378,1030378,de,cwh Kursziel,12,True,False,2,1,0,1,2
+s1030378-en,s1030378,1030378,en,cwh price target,16,True,False,3,3,0,0,4
+s1031032-de,s1031032,1031032,de,Was ist das dritte Gesetz?,26,True,False,5,2,3,0,6
+s1031032-en,s1031032,1031032,en,what is the third law,21,True,False,5,2,3,1,6
+s1031580-de,s1031580,1031580,de,wie ist die temperatur für costa rica,37,True,False,7,4,3,1,9
+s1031580-en,s1031580,1031580,en,what is the temp for costa rica,31,True,False,7,3,4,1,9
+s1033250-de,s1033250,1033250,de,was ist die am schnellsten blühende pflanze,43,True,False,7,3,4,0,8
+s1033250-en,s1033250,1033250,en,what is the quickest flowering plant,36,True,False,6,3,3,0,7
+s1036214-de,s1036214,1036214,de,Was ist der Microfeed in Sharepoint?,36,True,False,6,2,4,2,7
+s1036214-en,s1036214,1036214,en,what is the microfeed in sharepoint,35,True,False,6,2,4,0,7
+s1037781-de,s1037781,1037781,de,wer ist robbie robertson?,25,True,False,4,2,2,1,5
+s1037781-en,s1037781,1037781,en,who is robbie robertson,23,True,False,4,2,2,1,5
+s1040099-de,s1040099,1040099,de,Was ist der Adlerflieger?,25,True,False,4,1,3,1,5
+s1040099-en,s1040099,1040099,en,what is the eagle flyer,23,True,False,5,2,3,0,6
+s1045567-de,s1045567,1045567,de,Was ist Super-Duplex-Edelstahl?,31,True,False,3,1,2,1,3
+s1045567-en,s1045567,1045567,en,what is super duplex stainless steel,36,True,False,6,4,2,0,7
+s1045717-de,s1045717,1045717,de,Was ist ein Step-Up-Ring-Adapter?,33,True,False,4,1,3,0,5
+s1045717-en,s1045717,1045717,en,what is step up ring adapter,28,True,False,6,3,3,0,6
+s1047592-de,s1047592,1047592,de,wer spielt Archies Mutter auf Riverdale,39,True,False,6,4,2,1,7
+s1047592-en,s1047592,1047592,en,who plays archie's mom on riverdale,35,True,False,7,4,3,0,8
+s1048565-de,s1048565,1048565,de,wer spielt sebastian michaelis,30,True,False,4,3,1,1,6
+s1048565-en,s1048565,1048565,en,who plays sebastian michaelis,29,True,False,4,3,1,1,6
+s1049221-de,s1049221,1049221,de,Wer hat das Lied noch aufgenommen?,34,True,False,6,3,3,0,8
+s1049221-en,s1049221,1049221,en,who recorded the song still the one?,36,True,False,7,4,3,0,8
+s1051214-de,s1051214,1051214,de,was ist meningitis.,19,True,False,3,1,2,1,3
+s1051214-en,s1051214,1051214,en,what is meningitis.,19,True,False,3,1,2,0,3
+s1051943-de,s1051943,1051943,de,Kostenalternative zur Restaurierung,35,True,False,3,2,1,0,3
+s1051943-en,s1051943,1051943,en,cost alternative to restasis,28,True,False,4,3,1,0,5
+s1054328-de,s1054328,1054328,de,was ist garantiegarantie,24,True,False,3,1,2,0,3
+s1054328-en,s1054328,1054328,en,what is guarantee bond,22,True,False,4,2,2,0,4
+s1056580-de,s1056580,1056580,de,Was sind Krankheitsmodelle?,27,True,False,3,1,2,0,3
+s1056580-en,s1056580,1056580,en,what is disease models,22,True,False,4,2,2,0,5
+s1057334-de,s1057334,1057334,de,Was ist kundenspezifische Software?,35,True,False,4,2,2,0,5
+s1057334-en,s1057334,1057334,en,what is custom software,23,True,False,4,2,2,0,5
+s1059253-de,s1059253,1059253,de,Was ist Buckyball?,18,True,False,3,1,2,0,3
+s1059253-en,s1059253,1059253,en,what is buckyball,17,True,False,3,1,2,0,3
+s1061324-de,s1061324,1061324,de,Was ist Kunstintegration?,25,True,False,3,1,2,0,3
+s1061324-en,s1061324,1061324,en,what is arts integration,24,True,False,4,2,2,0,5
+s1064206-de,s1064206,1064206,de,Farbe des Urins,15,True,False,3,2,1,0,4
+s1064206-en,s1064206,1064206,en,color of urine,14,True,False,3,2,1,0,3
+s1066916-de,s1066916,1066916,de,Was ist ein Schwefelatom?,25,True,False,4,1,3,0,5
+s1066916-en,s1066916,1066916,en,what is a sulfur atom,21,True,False,5,2,3,0,6
+s1066966-de,s1066966,1066966,de,Was ist ein Studiozimmer im Betreuten Wohnen,44,True,False,7,3,4,0,9
+s1066966-en,s1066966,1066966,en,what is a studio room in assisted living,40,True,False,8,4,4,0,10
+s1068715-de,s1068715,1068715,de,was ist ein protokoll beispiele,31,True,False,5,2,3,0,6
+s1068715-en,s1068715,1068715,en,what is a protocol examples,27,True,False,5,2,3,0,6
+s1068952-de,s1068952,1068952,de,was hat Priorität,17,True,False,3,2,1,0,4
+s1068952-en,s1068952,1068952,en,what is a priority,18,True,False,4,1,3,0,5
+s1071992-de,s1071992,1071992,de,was ist ein illusionist,23,True,False,4,1,3,0,5
+s1071992-en,s1071992,1071992,en,what is a illusionist,21,True,False,4,1,3,0,5
+s1073980-de,s1073980,1073980,de,Warum sollte ich meine Polypen entfernen lassen?,48,True,False,7,4,3,0,10
+s1073980-en,s1073980,1073980,en,why should i have my adenoids removed,37,True,False,7,3,4,0,9
+s1075313-de,s1075313,1075313,de,was ist ein Konglomerat,23,True,False,4,1,3,0,5
+s1075313-en,s1075313,1075313,en,what is a conglomerates,23,True,False,4,1,3,0,5
+s1082872-de,s1082872,1082872,de,wofür steht tcp/ip in computern?,32,True,False,6,4,2,1,6
+s1082872-en,s1082872,1082872,en,what does tcp/ip stand for in computers,39,True,False,8,4,4,0,8
+s1084408-de,s1084408,1084408,de,Was macht ein Psychotherapeut?,30,True,False,4,2,2,0,5
+s1084408-en,s1084408,1084408,en,what does a psychotherapist do,30,True,False,5,2,3,0,6
+s1084848-de,s1084848,1084848,de,was bedeuten kalte hände und füße,33,True,False,6,4,2,0,7
+s1084848-en,s1084848,1084848,en,what do cold hands and feet indicate,36,True,False,7,4,3,0,8
+s1085572-de,s1085572,1085572,de,in welchem ​​bezirk liegt elkhart texas,39,True,False,6,4,2,1,8
+s1085572-en,s1085572,1085572,en,what county is elkhart texas in,31,True,False,6,3,3,1,8
+s1085762-de,s1085762,1085762,de,was enthält capsaicin,21,True,False,3,2,1,0,4
+s1085762-en,s1085762,1085762,en,what contains capsaicin,23,True,False,3,2,1,0,4
+s1086186-de,s1086186,1086186,de,was verursacht dystonie,23,True,False,3,2,1,0,4
+s1086186-en,s1086186,1086186,en,what causes dystonia,20,True,False,3,2,1,0,4
+s108622-de,s108622,108622,de,Kosten Wurzelkanal,18,True,False,2,2,0,1,3
+s108622-en,s108622,108622,en,cost root canal,15,True,False,3,3,0,0,4
+s1087915-de,s1087915,1087915,de,ab welchem ​​alter kann man mit gitarrenunterricht beginnen,59,True,False,8,3,5,0,10
+s1087915-en,s1087915,1087915,en,what age can you start guitar lessons,37,True,False,7,4,3,0,9
+s1088541-de,s1088541,1088541,de,"Wetter in Fletcher, nc",22,True,False,4,3,1,1,4
+s1088541-en,s1088541,1088541,en,"weather in fletcher,nc",22,True,False,4,3,1,0,4
+s1088653-de,s1088653,1088653,de,Wetter in Brügge im März,24,True,False,5,3,2,1,5
+s1088653-en,s1088653,1088653,en,weather in bruges in march,26,True,False,5,3,2,1,5
+s1089896-de,s1089896,1089896,de,die sammlung filmbesetzung,26,True,False,3,2,1,0,4
+s1089896-en,s1089896,1089896,en,the collection film cast,24,True,False,4,3,1,0,5
+s1091473-de,s1091473,1091473,de,Bevölkerung von Hillcrest co,28,True,False,4,3,1,0,4
+s1091473-en,s1091473,1091473,en,population of hillcrest co,26,True,False,4,3,1,0,4
+s1091529-de,s1091529,1091529,de,Polystone uhmw Gewicht,22,True,False,3,3,0,1,4
+s1091529-en,s1091529,1091529,en,polystone uhmw weight,21,True,False,3,3,0,0,3
+s1092023-de,s1092023,1092023,de,Studiengebühren für alte Herrschaften,37,True,False,4,3,1,0,5
+s1092023-en,s1092023,1092023,en,old dominion university tuition cost,36,True,False,5,5,0,0,6
+s1092263-de,s1092263,1092263,de,nebl münze preis,16,True,False,3,3,0,1,5
+s1092263-en,s1092263,1092263,en,nebl coin price,15,True,False,3,3,0,1,4
+s1093305-de,s1093305,1093305,de,Lovenox bzw. Effekte,20,True,False,3,2,1,0,3
+s1093305-en,s1093305,1093305,en,lovenox resp effects,20,True,False,3,3,0,0,4
+s1093901-de,s1093901,1093901,de,Banglalink-Hotline-Nummer,25,True,False,1,1,0,1,1
+s1093901-en,s1093901,1093901,en,banglalink helpline number,26,True,False,3,3,0,0,4
+s1096850-de,s1096850,1096850,de,Wie viele Patienten sieht Texas Oncology?,41,True,False,6,5,1,1,8
+s1096850-en,s1096850,1096850,en,how many patients does texas oncology see?,42,True,False,7,5,2,1,9
+s1096911-de,s1096911,1096911,de,durchschnittliches Einkommen für einen Flugingenieur,52,True,False,5,3,2,0,7
+s1096911-en,s1096911,1096911,en,average income for a flight engineer,36,True,False,6,4,2,0,8
+s1096998-de,s1096998,1096998,de,wie viele kinder hat jack osbourne,34,True,False,6,4,2,1,8
+s1096998-en,s1096998,1096998,en,how many kids does jack osbourne have,37,True,False,7,5,2,0,9
+s1098802-de,s1098802,1098802,de,wie ist das wetter in barcelona spanien,39,True,False,7,4,3,1,9
+s1098802-en,s1098802,1098802,en,how is the weather in barcelona spain,37,True,False,7,3,4,2,8
+s1099632-de,s1099632,1099632,de,wie kann man stickstoff fixieren,32,True,False,5,3,2,0,6
+s1099632-en,s1099632,1099632,en,how can nitrogen be fixed,25,True,False,5,2,3,0,6
+s1099834-de,s1099834,1099834,de,Heimatgebiet der amerikanischen Bisons,38,True,False,4,3,1,1,5
+s1099834-en,s1099834,1099834,en,home range of american bison,28,True,False,5,4,1,2,7
+s1099911-de,s1099911,1099911,de,Wandern auf dem Mount Rainier im Winter,39,True,False,7,4,3,1,9
+s1099911-en,s1099911,1099911,en,hiking on mount rainier in the winter,37,True,False,7,4,3,1,9
+s1100188-de,s1100188,1100188,de,grüne Feldbedeutung,19,True,False,2,2,0,0,3
+s1100188-en,s1100188,1100188,en,green fielding meaning,22,True,False,3,3,0,0,4
+s1100192-de,s1100192,1100192,de,griechische keramik und ihre bedeutung,38,True,False,5,3,2,1,7
+s1100192-en,s1100192,1100192,en,greek pottery and their meaning,31,True,False,5,3,2,1,7
+s1100218-de,s1100218,1100218,de,Sind Kichererbsen eine gute Ballaststoffquelle?,47,True,False,5,3,2,1,6
+s1100218-en,s1100218,1100218,en,are garbanzo beans a good source of fiber?,42,True,False,8,5,3,0,9
+s1100229-de,s1100229,1100229,de,Google Family Security Credit Union Routing-Nummer,50,True,False,6,6,0,0,6
+s1100229-en,s1100229,1100229,en,google family security credit union routing number,50,True,False,7,7,0,1,9
+s1100319-de,s1100319,1100319,de,Benzinpreis in Brüssel,22,True,False,3,2,1,1,3
+s1100319-en,s1100319,1100319,en,gasoline price in brussels,26,True,False,4,3,1,1,5
+s11006-de,s11006,11006,de,"Schauspielerin, die Alice auf den Zauberern spielt",50,True,False,7,4,3,2,8
+s11006-en,s11006,11006,en,actress who plays alice on the magicians,40,True,False,7,4,3,0,8
+s1100732-de,s1100732,1100732,de,Beispiele ist der Flaschenhalseffekt in der Biologie,52,True,False,7,3,4,0,9
+s1100732-en,s1100732,1100732,en,examples is bottleneck effect in biology,40,True,False,6,4,2,0,7
+s1101443-de,s1101443,1101443,de,Ankerdefinition in der Literatur,32,True,False,4,2,2,0,5
+s1101443-en,s1101443,1101443,en,anchor definition in literature,31,True,False,4,3,1,0,5
+s1101576-de,s1101576,1101576,de,Dialyse-Langzeiteffekte,23,True,False,1,1,0,1,1
+s1101576-en,s1101576,1101576,en,dialysis long term effects,26,True,False,4,4,0,0,5
+s118448-de,s118448,118448,de,Definieren Sie die Muskelausdauer des Körpers,45,True,False,6,3,3,0,8
+s118448-en,s118448,118448,en,define body muscular endurance,30,True,False,4,4,0,0,6
+s130034-de,s130034,130034,de,Definition Möbius-Syndrom,25,True,False,2,2,0,1,3
+s130034-en,s130034,130034,en,definition moebius syndrome,27,True,False,3,3,0,0,4
+s135633-de,s135633,135633,de,Definition von introspektiv.,28,True,False,3,2,1,0,3
+s135633-en,s135633,135633,en,definition of introspective.,28,True,False,3,2,1,0,3
+s139405-de,s139405,139405,de,Definition der westeuropäischen Zeitzone,40,True,False,4,3,1,0,5
+s139405-en,s139405,139405,en,definition of western european time zone,40,True,False,6,5,1,1,8
+s144857-de,s144857,144857,de,Hat Prinzessin Margaret jemals Peter geheiratet?,48,True,False,6,5,1,1,7
+s144857-en,s144857,144857,en,did princess margaret ever marry peter,38,True,False,6,5,1,2,8
+s145569-de,s145569,145569,de,Hat die Zonendiät bei dir funktioniert,38,True,False,6,2,4,0,8
+s145569-en,s145569,145569,en,did the zone diet work for you,30,True,False,7,4,3,0,8
+s153048-de,s153048,153048,de,entfernung zwischen cordoba und cadiz,37,True,False,5,3,2,2,5
+s153048-en,s153048,153048,en,distance between cordoba and cadiz,34,True,False,5,3,2,1,5
+s164282-de,s164282,164282,de,Verursacht Carbamazepin eine Hyponatriämie?,43,True,False,4,3,1,1,6
+s164282-en,s164282,164282,en,does carbamazepine cause hyponatremia,37,True,False,4,3,1,0,6
+s178627-de,s178627,178627,de,Wirkung der Detox-Saftreinigung,31,True,False,3,2,1,1,4
+s178627-en,s178627,178627,en,effects of detox juice cleanse,30,True,False,5,4,1,0,6
+s178741-de,s178741,178741,de,Auswirkungen von Hyperthyreose,30,True,False,3,2,1,1,3
+s178741-en,s178741,178741,en,effects of hyperthyroidism,26,True,False,3,2,1,0,3
+s194531-de,s194531,194531,de,Vorteile des ätherischen Öls von Geranienrose,45,True,False,6,4,2,1,7
+s194531-en,s194531,194531,en,geranium rose essential oil benefits,36,True,False,5,5,0,0,7
+s199572-de,s199572,199572,de,kopfschmerzen kopfhaut,22,True,False,2,2,0,0,3
+s199572-en,s199572,199572,en,head sores scalp,16,True,False,3,3,0,0,5
+s199837-de,s199837,199837,de,gesundheitliche Vorteile von Neembaum,37,True,False,4,3,1,1,5
+s199837-en,s199837,199837,en,health benefits of neem tree,28,True,False,5,4,1,0,7
+s204924-de,s204924,204924,de,Homocystein Routinetest,23,True,False,2,2,0,1,3
+s204924-en,s204924,204924,en,homocysteine routine test,25,True,False,3,3,0,0,4
+s205251-de,s205251,205251,de,hopalong cassidys pferdename,28,True,False,3,3,0,1,4
+s205251-en,s205251,205251,en,hopalong cassidy's horse's name,31,True,False,6,4,2,1,7
+s209764-de,s209764,209764,de,wie die Atmung beim Menschen abläuft,36,True,False,6,3,3,0,7
+s209764-en,s209764,209764,en,how breathing takes place in human,34,True,False,6,4,2,0,6
+s22231-de,s22231,22231,de,sind eier oder trauben besser gegen erkältungen,47,True,False,7,4,3,0,8
+s22231-en,s22231,22231,en,are eggs or grapes better to fight colds,40,True,False,8,5,3,0,9
+s235534-de,s235534,235534,de,Wie heiß ist Madrid im Sommer,29,True,False,6,4,2,1,6
+s235534-en,s235534,235534,en,how hot is madrid in the summer,31,True,False,7,3,4,1,8
+s25036-de,s25036,25036,de,sind Krämpfe schädlich,22,True,False,3,2,1,1,3
+s25036-en,s25036,25036,en,are spasms harmful,18,True,False,3,2,1,0,3
+s259417-de,s259417,259417,de,wie lange dauert die pause,26,True,False,5,4,1,0,7
+s259417-en,s259417,259417,en,how long does respite last,26,True,False,5,3,2,0,6
+s260853-de,s260853,260853,de,wie lange dauert es bis die gebrochene schulter verheilt ist?,61,True,False,10,6,4,0,12
+s260853-en,s260853,260853,en,how long for broken shoulder to heal,36,True,False,7,4,3,0,9
+s26485-de,s26485,26485,de,argumentieren über den Sinn einer Debatte,41,True,False,6,3,3,0,8
+s26485-en,s26485,26485,en,argue the meaning of a debate,29,True,False,6,3,3,0,8
+s288200-de,s288200,288200,de,wie viele Megabyte in einem Gigabyte-Konverter,46,True,False,6,3,3,1,8
+s288200-en,s288200,288200,en,how many megabytes in a gigabyte converter,42,True,False,7,4,3,0,9
+s303777-de,s303777,303777,de,wie viel kaffee ist sicher pro tag schwangerschaft,50,True,False,8,5,3,0,9
+s303777-en,s303777,303777,en,how much coffee is safe per day pregnancy,41,True,False,8,5,3,0,9
+s32176-de,s32176,32176,de,Durchschnittliche Kosten für betreutes Wohnen in Syrakus ny,59,True,False,8,6,2,1,10
+s32176-en,s32176,32176,en,average cost for assisted living in syracuse ny,47,True,False,8,6,2,0,11
+s325929-de,s325929,325929,de,"wie viel Sauerstoff benötigt wird, um das Leben zu unterstützen",63,True,False,10,5,5,0,13
+s325929-en,s325929,325929,en,how much oxygen is needed to support life,41,True,False,8,5,3,0,10
+s357519-de,s357519,357519,de,wie man erhöhten ck erklärt,27,True,False,5,3,2,0,6
+s357519-en,s357519,357519,en,how to explain elevated ck,26,True,False,5,3,2,0,6
+s358150-de,s358150,358150,de,So finden Sie einen Partner für die Badsanierung,48,True,False,8,4,4,0,10
+s358150-en,s358150,358150,en,how to find a bathroom remodel contractor,41,True,False,7,4,3,0,8
+s399527-de,s399527,399527,de,Ist ein Anruf eine Option?,26,True,False,5,2,3,0,7
+s399527-en,s399527,399527,en,is a call an option?,20,True,False,5,2,3,0,7
+s406140-de,s406140,406140,de,ist Chihuahua-Yorkshire-Mix,27,True,False,2,1,1,1,2
+s406140-en,s406140,406140,en,is chihuahua yorkshire mix,26,True,False,4,3,1,1,6
+s406181-de,s406181,406181,de,Ist China eine Reservewährung?,30,True,False,4,2,2,1,5
+s406181-en,s406181,406181,en,is china a reserve currency,27,True,False,5,3,2,1,6
+s417404-de,s417404,417404,de,ist marlo thomas gestorben,26,True,False,4,3,1,1,5
+s417404-en,s417404,417404,en,is marlo thomas died,20,True,False,4,3,1,1,6
+s423878-de,s423878,423878,de,ist Hautkrebs genetisch bedingt,31,True,False,4,3,1,0,4
+s423878-en,s423878,423878,en,is skin cancer genetic,22,True,False,4,3,1,0,4
+s427086-de,s427086,427086,de,gelten die philippinen als pazifische insulaner,47,True,False,6,4,2,1,8
+s427086-en,s427086,427086,en,is the philippines considered pacific islander,46,True,False,6,4,2,0,9
+s433220-de,s433220,433220,de,Bewerberdefinition,18,True,False,1,1,0,1,1
+s433220-en,s433220,433220,en,job applicant definition,24,True,False,3,3,0,0,4
+s433685-de,s433685,433685,de,Begründung Definition Literatur,31,True,False,3,3,0,0,4
+s433685-en,s433685,433685,en,justification definition literature,35,True,False,3,3,0,0,4
+s43649-de,s43649,43649,de,Durchschnittsgehalt Bauingenieur,32,True,False,2,2,0,1,2
+s43649-en,s43649,43649,en,average salary structural engineer,34,True,False,4,4,0,0,5
+s43781-de,s43781,43781,de,durchschnittliche Ersparnis pro Altersgruppe,44,True,False,4,3,1,0,5
+s43781-en,s43781,43781,en,average savings per age group,29,True,False,5,4,1,0,5
+s450093-de,s450093,450093,de,Bedeutung des Namens rumah,26,True,False,4,3,1,0,5
+s450093-en,s450093,450093,en,meaning of the name rumah,25,True,False,5,3,2,0,6
+s450681-de,s450681,450681,de,bedeutet Krankheit der Brust ist,32,True,False,5,3,2,0,7
+s450681-en,s450681,450681,en,means disease of the chest is,29,True,False,6,3,3,0,7
+s452200-de,s452200,452200,de,"Medikamente, die Zittern verursachen",36,True,False,4,3,1,0,6
+s452200-en,s452200,452200,en,medicine that causes tremor,27,True,False,4,3,1,0,5
+s462979-de,s462979,462979,de,Ndola Lime Adresse,18,True,False,3,3,0,1,5
+s462979-en,s462979,462979,en,ndola lime address,18,True,False,3,3,0,0,5
+s467274-de,s467274,467274,de,Krankenschwestern Ellenbogen verursacht,39,True,False,3,3,0,0,4
+s467274-en,s467274,467274,en,nurses elbow causes,19,True,False,3,3,0,0,5
+s471705-de,s471705,471705,de,parasympathische Dominanz Definition,36,True,False,3,3,0,0,4
+s471705-en,s471705,471705,en,parasympathetic dominance definition,36,True,False,3,3,0,0,4
+s478220-de,s478220,478220,de,Bevölkerung von skagway alaska,30,True,False,4,3,1,1,5
+s478220-en,s478220,478220,en,population of skagway alaska,28,True,False,4,3,1,0,4
+s490903-de,s490903,490903,de,ryan gosling wie groß,21,True,False,4,3,1,1,6
+s490903-en,s490903,490903,en,ryan gosling how tall,21,True,False,4,3,1,0,5
+s492988-de,s492988,492988,de,saptco-Busfahrplan,18,True,False,1,1,0,1,1
+s492988-en,s492988,492988,en,saptco bus schedule,19,True,False,3,3,0,0,4
+s503381-de,s503381,503381,de,Satzmeilen definition,21,True,False,2,2,0,0,3
+s503381-en,s503381,503381,en,statute miles definition,24,True,False,3,3,0,0,5
+s512087-de,s512087,512087,de,temperatur in fort myers,24,True,False,4,3,1,0,4
+s512087-en,s512087,512087,en,temperature in fort myers,25,True,False,4,3,1,1,5
+s523062-de,s523062,523062,de,touristenattraktionen in genf schweiz,37,True,False,4,3,1,2,5
+s523062-en,s523062,523062,en,tourist attractions in geneva switzerland,41,True,False,5,4,1,2,7
+s524699-de,s524699,524699,de,Tricare-Servicenummer,21,True,False,1,1,0,1,1
+s524699-en,s524699,524699,en,tricare service number,22,True,False,3,3,0,0,4
+s526013-de,s526013,526013,de,Art des Antibiotikums ist Oseltamivir,37,True,False,5,3,2,1,6
+s526013-en,s526013,526013,en,type of antibiotic is oseltamivir,33,True,False,5,3,2,0,5
+s535743-de,s535743,535743,de,Krampfadern spirituelle Bedeutung,33,True,False,3,3,0,0,4
+s535743-en,s535743,535743,en,varicose veins spiritual meaning,32,True,False,4,4,0,0,5
+s556952-de,s556952,556952,de,was sind comps?,15,True,False,3,1,2,0,3
+s556952-en,s556952,556952,en,what are comps?,15,True,False,3,1,2,0,3
+s557492-de,s557492,557492,de,Was sind Dartrix-Entwicklungen?,31,True,False,3,1,2,0,3
+s557492-en,s557492,557492,en,what are dartrix evolutions,27,True,False,4,2,2,0,5
+s566335-de,s566335,566335,de,Was sind Stärken beim Schreiben,31,True,False,5,2,3,1,5
+s566335-en,s566335,566335,en,what are strengths in writing,29,True,False,5,2,3,0,5
+s56740-de,s56740,56740,de,"Bürstenverbrennungen, wie man sie loswird",41,True,False,5,2,3,2,6
+s56740-en,s56740,56740,en,brush burns how to get rid of them,34,True,False,8,3,5,0,8
+s570725-de,s570725,570725,de,was sind die inhaltsstoffe in stemuderm,39,True,False,6,2,4,1,7
+s570725-en,s570725,570725,en,what are the ingredients in stemuderm,37,True,False,6,2,4,0,7
+s574317-de,s574317,574317,de,Was sind die Symptome von Präeklampsie und Eklampsie?,53,True,False,8,3,5,0,9
+s574317-en,s574317,574317,en,what are the symptoms of preeclampsia and eclampsia,51,True,False,8,3,5,2,9
+s584500-de,s584500,584500,de,"Was führt dazu, dass eine Spülmaschine auf dem Boden ausläuft?",62,True,False,10,5,5,0,12
+s584500-en,s584500,584500,en,what causes a dishwasher to leak on floor,41,True,False,8,4,4,0,9
+s585806-de,s585806,585806,de,"Was verursacht Blähungen, Bluthochdruck und Verstopfung?",56,True,False,6,4,2,0,6
+s585806-en,s585806,585806,en,"what causes bloating ,high blood pressure, and constipation",59,True,False,8,6,2,0,8
+s592235-de,s592235,592235,de,Was verursacht plötzliche Müdigkeit,35,True,False,4,3,1,0,6
+s592235-en,s592235,592235,en,what causes sudden tiredness,28,True,False,4,3,1,0,6
+s596088-de,s596088,596088,de,welche stadt ist orange county ca,33,True,False,6,4,2,1,8
+s596088-en,s596088,596088,en,what city is orange county ca,29,True,False,6,3,3,1,8
+s600231-de,s600231,600231,de,Welcher Konquistador hat die Inka erobert?,42,True,False,6,3,3,2,9
+s600231-en,s600231,600231,en,what conquistador conquered the inca,36,True,False,5,3,2,0,8
+s602957-de,s602957,602957,de,Welche Grafschaft ist Bedford ny,32,True,False,5,2,3,1,6
+s602957-en,s602957,602957,en,what county is bedford ny,25,True,False,5,3,2,0,7
+s60339-de,s60339,60339,de,Kalorien in Hackfleisch-Stroganoff,34,True,False,3,2,1,1,3
+s60339-en,s60339,60339,en,calories in ground beef stroganoff,34,True,False,5,4,1,0,6
+s60677-de,s60677,60677,de,Kalorien in einer Scheibe Schinken,34,True,False,5,3,2,0,6
+s60677-en,s60677,60677,en,calories in one slice ham,25,True,False,5,4,1,1,6
+s618486-de,s618486,618486,de,Welche Geräte verwenden Firewire?,33,True,False,4,3,1,0,5
+s618486-en,s618486,618486,en,what devices use firewire,25,True,False,4,3,1,0,6
+s633399-de,s633399,633399,de,Was bedeutet Bindung ans Gefängnis?,35,True,False,5,3,2,0,5
+s633399-en,s633399,633399,en,what does bond to jail mean?,28,True,False,6,3,3,0,6
+s634412-de,s634412,634412,de,Wofür steht Chop bei Chemotherapie-Behandlungen?,48,True,False,5,4,1,2,5
+s634412-en,s634412,634412,en,what does chop stand for in chemotherapy treatments,51,True,False,8,4,4,0,10
+s635150-de,s635150,635150,de,was bedeutet coterminaler winkel,32,True,False,4,3,1,0,5
+s635150-en,s635150,635150,en,what does coterminal angle mean,31,True,False,5,3,2,0,7
+s635647-de,s635647,635647,de,Was sagt uns das Verhältnis von Schulden zum BIP?,49,True,False,9,4,5,0,10
+s635647-en,s635647,635647,en,what does debt to gdp ratio tell us,35,True,False,8,4,4,0,9
+s644658-de,s644658,644658,de,wofür steht ofii,16,True,False,3,3,0,0,4
+s644658-en,s644658,644658,en,what does ofii stand for,24,True,False,5,2,3,0,6
+s653041-de,s653041,653041,de,was bedeutet der begriff fremd,30,True,False,5,3,2,0,7
+s653041-en,s653041,653041,en,what does the term alien mean,29,True,False,6,3,3,0,7
+s656371-de,s656371,656371,de,Welche Ausbildung brauchen Rohrleger?,37,True,False,4,3,1,0,5
+s656371-en,s656371,656371,en,what education do pipelayers need,33,True,False,5,3,2,0,7
+s677460-de,s677460,677460,de,Was ist eine Zinktur?,21,True,False,4,1,3,0,5
+s677460-en,s677460,677460,en,what is a cincture,18,True,False,4,1,3,0,5
+s689885-de,s689885,689885,de,was ist ein malanga,19,True,False,4,1,3,0,5
+s689885-en,s689885,689885,en,what is a malanga,17,True,False,4,1,3,0,5
+s690606-de,s690606,690606,de,Was ist ein Melaminschwamm,26,True,False,4,1,3,0,5
+s690606-en,s690606,690606,en,what is a melamine sponge,25,True,False,5,2,3,0,6
+s709342-de,s709342,709342,de,wofür wird alkohol verwendet,28,True,False,4,3,1,0,5
+s709342-en,s709342,709342,en,what is alcohol used for,24,True,False,5,2,3,0,6
+s721409-de,s721409,721409,de,Was ist der durchschnittliche Kilometerstand eines Autos?,57,True,False,7,3,4,0,9
+s721409-en,s721409,721409,en,what is average mileage on a car,32,True,False,7,3,4,0,9
+s724571-de,s724571,724571,de,Was ist Schwarzbein?,20,True,False,3,1,2,1,3
+s724571-en,s724571,724571,en,what is blackleg,16,True,False,3,1,2,0,3
+s731545-de,s731545,731545,de,was ist ahnung,14,True,False,3,1,2,0,3
+s731545-en,s731545,731545,en,what is clue,12,True,False,3,1,2,0,3
+s731736-de,s731736,731736,de,Was ist Küstenerosion,21,True,False,3,1,2,1,3
+s731736-en,s731736,731736,en,what is coastal erosion,23,True,False,4,2,2,0,5
+s732631-de,s732631,732631,de,Was ist kompetenzbasierte Bildung?,34,True,False,4,2,2,0,5
+s732631-en,s732631,732631,en,what is competency based education,34,True,False,5,3,2,0,7
+s733591-de,s733591,733591,de,was gilt als durchschnittlicher iq,34,True,False,5,2,2,0,5
+s733591-en,s733591,733591,en,what is considered an average iq,32,True,False,6,3,3,0,7
+s73788-de,s73788,73788,de,können Sponsoren die Champva-Vorteile nutzen,44,True,False,5,3,2,1,7
+s73788-en,s73788,73788,en,can sponsor use champva benefits,32,True,False,5,4,1,0,7
+s738165-de,s738165,738165,de,Was ist die Definition von Fugenmusik?,38,True,False,6,2,4,0,7
+s738165-en,s738165,738165,en,what is definition of fugue music,33,True,False,6,3,3,0,7
+s75608-de,s75608,75608,de,Können wir für die Einwanderung von Brüdern sponsern?,53,True,False,8,3,5,1,9
+s75608-en,s75608,75608,en,can we sponsor for brothers immigration,39,True,False,6,3,3,0,7
+s760817-de,s760817,760817,de,was ist ihre individuelle steueridentifikationsnummer (itin),60,True,False,6,3,3,0,6
+s760817-en,s760817,760817,en,what is irs individual taxpayer identification number (itin),60,True,False,8,6,2,1,9
+s766804-de,s766804,766804,de,Was ist die Langzeitwirkung von Sandostatin Shot?,49,True,False,7,3,4,1,9
+s766804-en,s766804,766804,en,what is long term effect of sandostatin shot,44,True,False,8,5,3,0,10
+s77034-de,s77034,77034,de,Kannst du vor dem Fastenlabor Wasser trinken?,45,True,False,7,4,3,1,9
+s77034-en,s77034,77034,en,can you drink water before fasting labs,39,True,False,7,4,3,0,8
+s771734-de,s771734,771734,de,Was ist Michael Strahans Gehalt?,32,True,False,5,3,2,1,6
+s771734-en,s771734,771734,en,what is michael strahans salary,31,True,False,5,3,2,1,6
+s773155-de,s773155,773155,de,Was ist Häutung in der Wissenschaft?,36,True,False,6,2,4,0,7
+s773155-en,s773155,773155,en,what is molting in science,26,True,False,5,2,3,0,6
+s782696-de,s782696,782696,de,was thront,10,True,False,2,1,1,0,3
+s782696-en,s782696,782696,en,what is perched,15,True,False,3,1,2,0,4
+s783981-de,s783981,783981,de,was heißt pinipig auf englisch,30,True,False,5,3,2,0,6
+s783981-en,s783981,783981,en,what is pinipig in english,26,True,False,5,2,3,1,5
+s79698-de,s79698,79698,de,kannst du den alkohol in hartem seltzer riechen?,48,True,False,8,5,3,1,11
+s79698-en,s79698,79698,en,can you smell the alcohol in hard seltzer,41,True,False,8,4,4,0,10
+s828036-de,s828036,828036,de,was ist das gesetzliche arbeitsalter in maryland,48,True,False,7,3,4,1,8
+s828036-en,s828036,828036,en,what is the legal working age in maryland,41,True,False,8,4,4,1,9
+s828596-de,s828596,828596,de,Was ist die Lithosphäre und ihre Eigenschaften?,47,True,False,7,2,5,0,9
+s828596-en,s828596,828596,en,what is the lithosphere and its characteristics,47,True,False,7,2,5,0,9
+s840061-de,s840061,840061,de,Wie viele Einwohner hat Perryville Missouri,43,True,False,6,5,1,1,8
+s840061-en,s840061,840061,en,what is the population of perryville missouri,45,True,False,7,3,4,1,9
+s840445-de,s840445,840445,de,"was ist das prentice-hall Corporation system, inc.",50,True,False,7,4,3,1,9
+s840445-en,s840445,840445,en,"what is the prentice-hall corporation system, inc.",50,True,False,8,5,3,0,9
+s845888-de,s845888,845888,de,wie heißt die wissenschaft der kartografie?,43,True,False,6,3,3,0,8
+s845888-en,s845888,845888,en,what is the science of mapmaking called,39,True,False,7,3,4,0,8
+s857956-de,s857956,857956,de,Was verbirgt Trump wirklich?,28,True,False,4,3,1,1,4
+s857956-en,s857956,857956,en,what is trump truly hiding,26,True,False,5,3,2,0,6
+s8798-de,s8798,8798,de,"_______ ist ein Kraftstoff, der durch Gärung von Pflanzen hergestellt wird.",75,True,False,10,4,6,0,12
+s8798-en,s8798,8798,en,_______ is a fuel produced by fermenting crops.,47,True,False,7,4,3,0,10
+s88375-de,s88375,88375,de,Ursachen für einen langsamen Blutfluss,38,True,False,5,3,2,0,6
+s88375-en,s88375,88375,en,causes of slow blood flow,25,True,False,5,4,1,0,6
+s884870-de,s884870,884870,de,welcher Teil des Körpers eine seröse Membran,44,True,False,7,4,3,1,9
+s884870-en,s884870,884870,en,what part of the body a serous membrane,39,True,False,8,4,4,0,10
+s89143-de,s89143,89143,de,verursacht Bauchblähungen bei Frauen,36,True,False,4,3,1,0,5
+s89143-en,s89143,89143,en,causes stomach bloating women,29,True,False,4,4,0,0,6
+s900164-de,s900164,900164,de,Welches System verwendet Straight Talk?,39,True,False,5,4,1,1,7
+s900164-en,s900164,900164,en,what system does straight talk use?,35,True,False,6,4,2,0,8
+s900599-de,s900599,900599,de,Für welches Team wird Johnson spielen?,38,True,False,6,3,3,1,7
+s900599-en,s900599,900599,en,what team does will johnson play for,36,True,False,7,3,4,1,8
+s903479-de,s903479,903479,de,was zum Teufel sind Salatfinger,31,True,False,5,2,3,2,5
+s903479-en,s903479,903479,en,what the hell is salad fingers,30,True,False,6,3,3,0,7
+s916901-de,s916901,916901,de,Welcher Vitaminmangel verursacht Wunden im Mund,47,True,False,6,4,2,1,7
+s916901-en,s916901,916901,en,what vitamin deficiency causes mouth sores,42,True,False,6,5,1,0,8
+s917489-de,s917489,917489,de,Welche Vitamine brauchst du in der Stillzeit,44,True,False,7,3,4,0,9
+s917489-en,s917489,917489,en,what vitamins you need while breastfeeding,42,True,False,6,3,3,0,8
+s926700-de,s926700,926700,de,in welchem ​​jahr hat tosende wasser geöffnet,45,True,False,7,4,3,0,9
+s926700-en,s926700,926700,en,what year did raging waters open,32,True,False,6,4,2,0,7
+s933652-de,s933652,933652,de,wie ist das wetter in riga in celsius,37,True,False,8,4,4,2,9
+s933652-en,s933652,933652,en,what's the weather in riga in celsius,37,True,False,8,3,5,1,9
+s934964-de,s934964,934964,de,wann wurde kemi geboren,23,True,False,4,3,1,1,5
+s934964-en,s934964,934964,en,when was kemi born,18,True,False,4,2,2,0,4
+s940940-de,s940940,940940,de,wann ist st anne gestorben,26,True,False,5,4,1,1,7
+s940940-en,s940940,940940,en,when did st anne die,20,True,False,5,3,2,0,7
+s954307-de,s954307,954307,de,wann sollte eine brautparty stattfinden,39,True,False,5,3,2,1,6
+s954307-en,s954307,954307,en,when should a bridal shower happen,34,True,False,6,3,3,0,7
+s957688-de,s957688,957688,de,wann wurde das erste moderne ballett aufgeführt?,48,True,False,7,5,2,0,8
+s957688-en,s957688,957688,en,when was first modern ballet performed,38,True,False,6,4,2,1,7
+s969066-de,s969066,969066,de,woher kommen oliven,19,True,False,3,2,1,0,4
+s969066-en,s969066,969066,en,where did olives originate from,31,True,False,5,2,3,0,6
+s979054-de,s979054,979054,de,wo ist Caba,11,True,False,3,2,1,1,3
+s979054-en,s979054,979054,en,where is caba,13,True,False,3,1,2,0,3
+s985158-de,s985158,985158,de,Warum schwellen Lymphknoten im Wachstumsbereich an?,51,True,False,6,4,2,0,8
+s985158-en,s985158,985158,en,why are lymph nodes swelling in growing area,44,True,False,8,5,3,0,11
+s985207-de,s985207,985207,de,Warum sind gesunde Mikroglia wichtig?,37,True,False,5,4,1,1,6
+s985207-en,s985207,985207,en,why are healthy microglia important?,36,True,False,5,3,2,0,5
+s988954-de,s988954,988954,de,wer ist der charakter kain auf lucifer,38,True,False,7,3,4,2,8
+s988954-en,s988954,988954,en,who is the character cain on lucifer,36,True,False,7,3,4,0,8
+s989644-de,s989644,989644,de,wo ist die oheohe straße,24,True,False,5,3,2,1,7
+s989644-en,s989644,989644,en,where is oheohe street,22,True,False,4,2,2,0,5
+s992618-de,s992618,992618,de,Wo liegt Seneca South Carolina?,31,True,False,5,5,0,1,6
+s992618-en,s992618,992618,en,where is seneca south carolina?,31,True,False,5,3,2,1,7
+s993419-de,s993419,993419,de,wo ist der heilige martin,25,True,False,5,3,2,0,6
+s993419-en,s993419,993419,en,where is st martin,18,True,False,4,2,2,0,5
+s994792-de,s994792,994792,de,Welches Ereignis hätte beinahe einen Atomkrieg verursacht?,58,True,False,7,4,3,0,10
+s994792-en,s994792,994792,en,which event nearly caused nuclear war?,38,True,False,6,5,1,0,8
+s998192-de,s998192,998192,de,Wo ist Nym in Nyms Festung?,27,True,False,6,4,2,1,7
+s998192-en,s998192,998192,en,where is nym in nym's stronghold,32,True,False,7,3,4,2,9
+s998735-de,s998735,998735,de,wo ist jones strand,19,True,False,4,2,2,0,5
+s998735-en,s998735,998735,en,where is jones beach,20,True,False,4,2,2,0,5

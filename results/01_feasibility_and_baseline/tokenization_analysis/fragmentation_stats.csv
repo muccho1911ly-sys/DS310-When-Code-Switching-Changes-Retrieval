@@ -1,0 +1,3 @@
+﻿tokenizer,lang,n_queries,n_word_tokens,n_word_types,mean_subword_per_word_tokenlevel,mean_subword_per_word_typelevel,pct_words_ge3_subwords,pct_words_1_subword,max_subword_in_a_word
+jinaai/jina-colbert-v2,en,5283,28383,7594,1.3365394778564634,1.93889913089281,6.78575203466864,75.00616566254448,16
+jinaai/jina-colbert-v2,de,5283,25863,9232,1.6579669798553918,2.547335355285962,16.753663534779413,65.0659242933921,16

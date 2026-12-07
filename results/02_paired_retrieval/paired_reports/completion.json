@@ -1,0 +1,30 @@
+{
+  "status": "ALL_SIX_SETTINGS_PASS",
+  "corpora": [
+    "A",
+    "B"
+  ],
+  "models": [
+    "jina",
+    "colbertv2",
+    "colbertx"
+  ],
+  "n_pairs": 1041,
+  "n_variants_per_seed": 2,
+  "n_models": 3,
+  "n_corpora": 2,
+  "top_k": 100,
+  "ranked_rows": 1249200,
+  "n_paired_rows": 6246,
+  "positive_qrels_inherited": 1115,
+  "n_docs_A": 6637,
+  "n_docs_B": 30000,
+  "qrels_status": "inherited positive-only; unjudged documents not verified negatives",
+  "qrels_manual_semantic_adjudication": "NOT COMPLETED",
+  "repro_note": "manifest fingerprint, source SHA256, chunk SHA256, strict ranking assertions, deterministic seed; GPU numerical reproducibility not independently reexecuted",
+  "input_fingerprints": {
+    "A": "6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0",
+    "B": "d2e026a848c40fe84462eba41c0e59059dd8b08406e916798623c39cdbba3387"
+  },
+  "n_queries_for_confirmation_not_used_in_B_mining": 313
+}

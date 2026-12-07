@@ -1,0 +1,10 @@
+﻿round,reviewed,accept_added,reject,review,cumulative_accept,source
+Legacy 300,,300,,,300,GĐ2 Gold_300.csv; denominator not directly attributable
+Round01,,50,,,350,Cumulative file provenance; no full review log
+Round02,,70,,,420,Cumulative file provenance; no full review log
+Round03,120,75,41,4,495,User-supplied conversation summary; no row-level review log attached
+Round04,112,80,22,10,575,Round04 reviews CSV; Round08 includes 49 reserve finally added
+Round05,150,97,32,21,672,Round05 reviews CSV; Round08 includes 49 reserve finally added
+Round06,150,114,32,4,786,Round06 reviews CSV; Round08 includes 49 reserve finally added
+Round07,180,146,27,7,932,Round07 reviews CSV; Round08 includes 49 reserve finally added
+Round08,150,117,22,11,1049,Round08 reviews CSV; Round08 includes 49 reserve finally added

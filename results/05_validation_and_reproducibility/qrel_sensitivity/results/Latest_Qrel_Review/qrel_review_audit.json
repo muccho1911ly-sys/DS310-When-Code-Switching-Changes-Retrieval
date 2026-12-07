@@ -1,0 +1,17 @@
+{
+  "raw_AI_review_rows": 152,
+  "distinct_reviewed_seed_doc_pairs": 149,
+  "distinct_reviewed_seeds": 113,
+  "duplicate_conflicts": 0,
+  "models": 3,
+  "corpora": 2,
+  "status": "AI_PROPOSAL_NOT_HUMAN_ADJUDICATION",
+  "limitations": [
+    "Not a representative sample.",
+    "No full-corpus qrel completion.",
+    "U judgments never transformed to zero.",
+    "Scenarios apply the same reviewed judgment to q and qprime only if identical AI grades and same-information-need=yes.",
+    "Baseline inherited qrels remain unchanged.",
+    "These are sensitivity diagnostics, not unbiased corrected metrics."
+  ]
+}

@@ -1,0 +1,1042 @@
+seed_id,head_pos,pos_pattern,source_entity_label,span_type,source_span_en,target_span_de,source_phrase_id,data_split
+s1017529,ADP,ADP,,function_word,for,bei,s1017529-en-p0004,exploration
+s509907,NOUN,NOUN NOUN,DATE,named_entity,earth day,Tag der Erde,s509907-en-p0004,exploration
+s1084086,ADJ,ADJ,,content_word,bipolar,bipolaren,s1084086-en-p0005,exploration
+s837467,ADJ,ADJ,,content_word,oldest,älteste,s837467-en-p0005,exploration
+s293421,NOUN,DET NOUN PART ADJ NOUN,,noun_phrase,a women's lacrosse team,einem Damen-Lacrosse-Team,s293421-en-p0007,exploration
+s839488,PRON,PRON,,noun_phrase,what,Was,s839488-en-p0001,exploration
+s1082893,ADP,ADP,,function_word,on,auf,s1082893-en-p0006,confirmation
+s61277,ADP,ADP,,function_word,per,pro,s61277-en-p0002,exploration
+s626701,ADP,ADP,,function_word,by,mit,s626701-en-p0005,exploration
+s454258,VERB,PART VERB NOUN NOUN,,verb_phrase,to play ncaa sports,ncaa sports zu spielen,s454258-en-p0005,development
+s509730,NOUN,NOUN,,content_word,word,Wort,s509730-en-p0005,confirmation
+s891082,PRON,PRON,,noun_phrase,what,was,s891082-en-p0001,exploration
+s1088254,ADP,ADP,,function_word,in,im,s1088254-en-p0006,development
+s53991,ADP,ADP,,function_word,per,pro,s53991-en-p0006,exploration
+s1095377,ADJ,ADJ,,content_word,much,viel,s1095377-en-p0003,confirmation
+s1003213,ADJ,ADJ,NORP,named_entity,american,amerikanische,s1003213-en-p0005,exploration
+s328072,NOUN,NOUN,,noun_phrase,employee,Mitarbeiter,s328072-en-p0007,confirmation
+s998802,NOUN,DET NOUN NOUN,,noun_phrase,a plant body,einem pflanzenkörper,s998802-en-p0008,confirmation
+s1078920,VERB,VERB NOUN,,verb_phrase,taking dim,Einnahme von Dim,s1078920-en-p0006,development
+s1087238,VERB,VERB ADP DET NOUN,,verb_phrase,found in the skin,findet man in der Haut,s1087238-en-p0007,development
+s1087675,AUX,AUX,,function_word,are,sind,s1087675-en-p0002,exploration
+s585165,NOUN,ADJ NOUN,,noun_phrase,achy eyes,schmerzende augen,s585165-en-p0005,confirmation
+s999385,SCONJ,SCONJ,,function_word,where,Wo,s999385-en-p0001,confirmation
+s244808,ADV,ADV,,content_word,long,lange,s244808-en-p0002,exploration
+s959228,VERB,VERB PROPN,PERSON,named_entity,founded thurman,gegründet thurman,s959228-en-p0006,exploration
+s116517,NOUN,ADJ NOUN,,noun_phrase,deepest voice,tiefste Stimme,s116517-en-p0002,development
+s637208,NOUN,NOUN,,content_word,mean,bedeutet,s637208-en-p0006,exploration
+s993320,VERB,VERB,,content_word,have,haben,s993320-en-p0003,exploration
+s107077,NOUN,NOUN,,noun_phrase,slate,Schiefer,s107077-en-p0003,exploration
+s456551,VERB,PART VERB,,verb_phrase,to visit,zu besuchen,s456551-en-p0006,exploration
+s1083690,ADJ,ADJ,NORP,named_entity,hispanic,hispanisch,s1083690-en-p0003,exploration
+s544974,ADP,ADP,,function_word,in,im,s544974-en-p0006,exploration
+s424898,NOUN,DET ADJ NOUN,,noun_phrase,a mental illness,eine psychische Erkrankung,s424898-en-p0006,confirmation
+s482412,ADP,ADP,,function_word,in,bei,s482412-en-p0005,exploration
+s1100051,NOUN,NOUN,,content_word,health,gesundheitliche,s1100051-en-p0001,exploration
+s1102028,NOUN,NOUN,,content_word,branch,Zweig,s1102028-en-p0005,confirmation
+s890890,NOUN,DET NOUN,,noun_phrase,what region,welcher region,s890890-en-p0002,exploration
+s837681,NOUN,NOUN,,content_word,opposite,Gegenteil,s837681-en-p0005,development
+s1099391,NOUN,VERB NOUN,,noun_phrase,plasma membranes,Plasmamembranen,s1099391-en-p0005,development
+s334558,PROPN,PROPN,GPE,named_entity,canada,kanada,s334558-en-p0004,exploration
+s1037662,NOUN,NOUN,,content_word,lemonade,limonade,s1037662-en-p0005,confirmation
+s1095982,ADJ,ADJ,,content_word,much,viel,s1095982-en-p0003,development
+s1086296,PRON,PRON,,function_word,what,Welche,s1086296-en-p0001,development
+s1085456,PRON,PRON,,function_word,what,Welche,s1085456-en-p0001,confirmation
+s1092258,NOUN,NOUN,,content_word,meaning,bedeutung,s1092258-en-p0004,development
+s543813,NOUN,PROPN NOUN,,noun_phrase,cleveland area,Gegend von Cleveland,s543813-en-p0004,exploration
+s1094959,VERB,VERB,,verb_phrase,belonging,Zugehörigkeitsgefühl,s1094959-en-p0006,exploration
+s548673,NOUN,NOUN NOUN,,noun_phrase,http files,http-Dateien,s548673-en-p0004,exploration
+s196720,NOUN,NOUN,,content_word,meaning,bedeutung,s196720-en-p0004,exploration
+s1090043,ADP,ADP,,function_word,in,auf,s1090043-en-p0004,confirmation
+s259128,ADV,ADV,,content_word,long,lange,s259128-en-p0003,exploration
+s218000,NOUN,PRON PROPN NOUN,,noun_phrase,my Ip address,meine IP-Adresse,s218000-en-p0006,development
+s1027650,NOUN,NOUN,,content_word,use,verwendet,s1027650-en-p0009,exploration
+s1082653,VERB,VERB,,content_word,mean,bedeutet,s1082653-en-p0008,confirmation
+s860078,PRON,PRON,,noun_phrase,what,was,s860078-en-p0001,development
+s853057,NOUN,NOUN,,content_word,voltage,Spannung,s853057-en-p0005,confirmation
+s1092327,NOUN,ADJ NOUN,,noun_phrase,nasal irrigation,Nasenspülung,s1092327-en-p0004,confirmation
+s663950,NOUN,NOUN,,content_word,secrete,sondert,s663950-en-p0004,development
+s1047592,ADP,ADP,,function_word,on,auf,s1047592-en-p0007,exploration
+s393268,VERB,VERB,,verb_phrase,banking,Bankwesen,s393268-en-p0002,exploration
+s290091,NOUN,NOUN PART NOUN NOUN,,noun_phrase,beethoven's moonlight sonata,beethovens mondscheinsonate,s290091-en-p0007,confirmation
+s987791,PROPN,PROPN,GPE,named_entity,mexico,Mexiko,s987791-en-p0003,exploration
+s1003210,PROPN,PROPN PROPN,,noun_phrase,president lincoln,präsident lincoln,s1003210-en-p0005,confirmation
+s1003114,VERB,VERB,,content_word,born,geboren,s1003114-en-p0007,development
+s1087581,VERB,VERB ADP NOUN,,verb_phrase,serving of jelly,Portion Gelee,s1087581-en-p0004,exploration
+s829087,NOUN,DET VERB NOUN NOUN,,noun_phrase,the luling zip code,die Postleitzahl von Luling,s829087-en-p0004,development
+s1094869,NOUN,NOUN,,noun_phrase,anise,Anis,s1094869-en-p0005,confirmation
+s338637,AUX,AUX,,function_word,is,ist,s338637-en-p0003,exploration
+s956624,AUX,AUX,,function_word,was,wurde,s956624-en-p0002,development
+s1093540,NUM,NUM,CARDINAL,named_entity,twenty,zwanzig,s1093540-en-p0007,exploration
+s31222,NOUN,ADJ PROPN NOUN,,noun_phrase,average august temperatures,durchschnittliche Augusttemperaturen,s31222-en-p0002,development
+s780336,NOUN,NOUN,,noun_phrase,orthorexia,Orthorexie,s780336-en-p0003,exploration
+s723781,NOUN,DET NOUN NOUN,,noun_phrase,a blood test,einem Bluttest,s723781-en-p0006,confirmation
+s339981,VERB,VERB NOUN,,verb_phrase,using roundup,Verwendung von Roundup,s339981-en-p0008,development
+s1093621,ADP,ADP,,function_word,per,pro,s1093621-en-p0006,confirmation
+s499818,NOUN,PROPN NOUN,,noun_phrase,va benefits,VA-Leistungen,s499818-en-p0008,confirmation
+s1003351,VERB,VERB,,content_word,occurs,auftritt,s1003351-en-p0006,confirmation
+s144682,NOUN,DET PROPN NOUN NOUN,,noun_phrase,any supreme court judges,irgendwelche Richter am Obersten Gerichtshof,s144682-en-p0006,exploration
+s455456,ADP,ADP,,function_word,of,von,s455456-en-p0004,exploration
+s417080,NOUN,NOUN,,noun_phrase,drugs,drogen,s417080-en-p0007,development
+s1075156,PROPN,DET PROPN PROPN,EVENT,named_entity,the vietnam war,Vietnamkrieg,s1075156-en-p0007,development
+s870693,NOUN,DET ADJ NOUN,,noun_phrase,a colorectal surgeon,ein kolorektalchirurg,s870693-en-p0008,exploration
+s436586,NOUN,DET NOUN,,noun_phrase,the world,der Welt,s436586-en-p0009,confirmation
+s585806,CCONJ,CCONJ,,function_word,and,und,s585806-en-p0007,confirmation
+s703383,NOUN,NOUN,,content_word,thoracentesis,thorakozentese,s703383-en-p0005,exploration
+s149161,CCONJ,CCONJ,,function_word,and,und,s149161-en-p0004,exploration
+s950139,VERB,NOUN VERB,,verb_phrase,e filing,e-einreichung,s950139-en-p0004,exploration
+s1066966,ADJ,ADJ,,content_word,assisted,Betreuten,s1066966-en-p0008,exploration
+s904295,NOUN,DET ADJ NOUN NOUN,,noun_phrase,the american stock markets,die amerikanischen börsen,s904295-en-p0006,exploration
+s156215,VERB,VERB,,content_word,include,inklusive,s156215-en-p0006,exploration
+s726076,AUX,AUX,,function_word,is,ist,s726076-en-p0002,confirmation
+s727551,AUX,AUX,,function_word,is,ist,s727551-en-p0002,exploration
+s1100229,VERB,VERB NOUN,,verb_phrase,routing number,Routing-Nummer,s1100229-en-p0008,exploration
+s648877,NOUN,NOUN,,noun_phrase,pregnancy,schwangerschaft,s648877-en-p0007,confirmation
+s1034172,AUX,AUX,,function_word,is,ist,s1034172-en-p0002,exploration
+s424509,VERB,VERB,,verb_phrase,taxed,besteuert,s424509-en-p0005,confirmation
+s1092984,ADP,ADP,,function_word,of,von,s1092984-en-p0002,confirmation
+s926436,VERB,VERB,,verb_phrase,rapping,rappen,s926436-en-p0007,development
+s99676,NOUN,NOUN,,content_word,constitution,Verfassung,s99676-en-p0007,exploration
+s1101698,NOUN,DET NOUN,DATE,named_entity,each day,jeden Tag,s1101698-en-p0006,exploration
+s1097304,NOUN,SCONJ ADJ NOUN,,noun_phrase,how many cups,wie viele Tassen,s1097304-en-p0002,development
+s545575,PROPN,PROPN,GPE,named_entity,mexico,Mexiko,s545575-en-p0010,confirmation
+s432680,PROPN,PROPN,GPE,named_entity,jamaica,jamaika,s432680-en-p0001,exploration
+s436249,DET,DET,,function_word,the,der,s436249-en-p0006,confirmation
+s203646,NOUN,DET NOUN,,noun_phrase,the usa,den USA,s203646-en-p0006,development
+s737940,NOUN,PROPN NOUN,,noun_phrase,nfl uniforms,nfl uniformen,s737940-en-p0006,exploration
+s1073980,VERB,PRON NOUN VERB,,verb_phrase,my adenoids removed,meine Polypen entfernen,s1073980-en-p0007,exploration
+s619159,VERB,VERB,,content_word,sell,verkauft,s619159-en-p0006,exploration
+s815891,AUX,AUX,,function_word,is,ist,s815891-en-p0002,exploration
+s1096943,SCONJ,SCONJ,,function_word,how,wie,s1096943-en-p0001,development
+s1044244,NOUN,DET ADJ ADJ NOUN NOUN,,noun_phrase,the average teenage arm span,die durchschnittliche Armspanne von Teenagern,s1044244-en-p0004,exploration
+s185009,NOUN,NOUN NOUN,DATE,named_entity,pi day,Pi-Tag,s185009-en-p0009,development
+s147090,PROPN,PROPN,,noun_phrase,diverticulitis,Divertikulitis,s147090-en-p0003,confirmation
+s986936,AUX,AUX,,function_word,was,war,s986936-en-p0002,confirmation
+s1057446,NOUN,NOUN,,content_word,founder,begründer,s1057446-en-p0005,development
+s635058,VERB,VERB,,content_word,mean,bedeutet,s635058-en-p0004,exploration
+s1052717,DET,DET,,function_word,the,die,s1052717-en-p0003,confirmation
+s882002,NOUN,NOUN,,noun_phrase,age,alter,s882002-en-p0007,exploration
+s1007242,VERB,VERB,,content_word,come,kam,s1007242-en-p0005,confirmation
+s1085733,VERB,VERB,,content_word,cause,verursachen,s1085733-en-p0003,confirmation
+s759038,PRON,PRON,,noun_phrase,what,was,s759038-en-p0001,exploration
+s1093042,NOUN,ADJ NOUN,,noun_phrase,historical method,historischen Methode,s1093042-en-p0004,development
+s826518,AUX,AUX,,function_word,is,lautet,s826518-en-p0002,exploration
+s174592,ADJ,ADJ,,content_word,good,gut,s174592-en-p0004,development
+s139405,ADJ,ADJ ADJ,NORP,named_entity,western european,westeuropäischen,s139405-en-p0004,development
+s1091467,ADP,ADP,,function_word,of,von,s1091467-en-p0002,confirmation
+s1094579,AUX,AUX,,function_word,is,ist,s1094579-en-p0006,exploration
+s30039,VERB,VERB,,verb_phrase,automated,automatisierte,s30039-en-p0001,exploration
+s1098520,NOUN,NOUN,,noun_phrase,salmon,Lachs,s1098520-en-p0006,confirmation
+s529230,ADP,ADP,,function_word,of,von,s529230-en-p0002,development
+s1042158,AUX,AUX,,function_word,is,ist,s1042158-en-p0002,exploration
+s812387,AUX,AUX,,function_word,is,ist,s812387-en-p0002,exploration
+s1084276,NOUN,NOUN,,content_word,audiologist,audiologe,s1084276-en-p0005,exploration
+s184436,PROPN,PROPN,,content_word,rhyme,Reim,s184436-en-p0003,development
+s14151,ADP,ADP,,function_word,for,für,s14151-en-p0004,exploration
+s1065551,ADJ,ADJ,,content_word,variable,variabler,s1065551-en-p0005,exploration
+s568895,PRON,PRON,,noun_phrase,what,Welche,s568895-en-p0001,confirmation
+s796812,AUX,AUX,,function_word,is,ist,s796812-en-p0002,development
+s1087795,VERB,PART VERB ADJ,,verb_phrase,to play wmv,wmv zu spielen,s1087795-en-p0007,development
+s1099084,AUX,AUX,,function_word,is,ist,s1099084-en-p0003,exploration
+s1043955,VERB,PART VERB NOUN,,verb_phrase,to dig palms,Palmen zu graben,s1043955-en-p0008,exploration
+s130825,ADP,ADP,,function_word,for,für,s130825-en-p0002,exploration
+s942915,ADP,ADP,,function_word,out,raus,s942915-en-p0007,exploration
+s418633,AUX,AUX,,function_word,is,ist,s418633-en-p0001,confirmation
+s543849,ADP,ADP,,function_word,in,im,s543849-en-p0006,development
+s423878,NOUN,NOUN,,content_word,genetic,genetisch,s423878-en-p0004,exploration
+s761963,PROPN,PROPN,DATE,named_entity,january,januar,s761963-en-p0003,exploration
+s555179,NOUN,PROPN NOUN,,noun_phrase,atlas cedars,Atlas-Zedern,s555179-en-p0004,development
+s1050923,VERB,VERB,,verb_phrase,treating,Behandlung,s1050923-en-p0007,development
+s624176,NOUN,PRON NOUN,,noun_phrase,your body,deinem Körper,s624176-en-p0007,exploration
+s925766,AUX,AUX,,function_word,are,sind,s925766-en-p0005,confirmation
+s544260,NOUN,NOUN,,noun_phrase,weather,Wetter,s544260-en-p0001,development
+s160339,VERB,VERB,,content_word,collect,einsammeln,s160339-en-p0006,development
+s166468,PROPN,PROPN NOUN,ORG,named_entity,forskolin diet,Forskolin-Diät,s166468-en-p0004,confirmation
+s568841,NOUN,DET NOUN,,noun_phrase,the differences,die unterschiede,s568841-en-p0004,development
+s783981,PROPN,PROPN,LANGUAGE,named_entity,english,englisch,s783981-en-p0005,confirmation
+s1089293,ADP,ADP,,function_word,of,der,s1089293-en-p0002,exploration
+s1064195,NOUN,NOUN,,content_word,aircraft,flugzeug,s1064195-en-p0003,exploration
+s82100,VERB,PART VERB NOUN NOUN,,verb_phrase,to adobe pdf printer,auf adobe pdf-drucker,s82100-en-p0005,exploration
+s992367,AUX,AUX,,function_word,are,sind,s992367-en-p0002,confirmation
+s1024950,VERB,VERB,,verb_phrase,punctuated,unterbrochene,s1024950-en-p0005,exploration
+s65267,VERB,VERB,,content_word,cause,verursachen,s65267-en-p0004,development
+s884870,DET,DET,,function_word,what,welcher,s884870-en-p0001,development
+s751778,PROPN,PROPN,,noun_phrase,gomorrah,gomorra,s751778-en-p0003,confirmation
+s973731,VERB,VERB,,content_word,fly,fliegt,s973731-en-p0005,development
+s514767,PRON,PRON,,noun_phrase,what,was,s514767-en-p0005,development
+s584500,ADP,ADP,,function_word,on,auf,s584500-en-p0008,development
+s991044,PROPN,PROPN PROPN,PERSON,named_entity,christopher columbus,christoph kolumbus,s991044-en-p0004,confirmation
+s456305,ADP,ADP,,function_word,for,für,s456305-en-p0006,confirmation
+s1035367,NOUN,PROPN NOUN,,noun_phrase,cto systems,cto systeme,s1035367-en-p0002,exploration
+s454018,NOUN,DET ADJ NOUN,,noun_phrase,a powered rail,eine angetriebene schiene,s454018-en-p0006,exploration
+s1094943,VERB,PART VERB ADP DET NOUN,,verb_phrase,to sit on the toilet,zum Sitzen auf der Toilette,s1094943-en-p0005,development
+s1096742,NOUN,DET ADJ NOUN,QUANTITY,named_entity,a metric ton,einer metrischen Tonne,s1096742-en-p0008,confirmation
+s1083362,NOUN,ADJ NOUN,,noun_phrase,mild anemia,leichten Anämie,s1083362-en-p0004,development
+s1085779,PROPN,PROPN,,content_word,insurance,versicherung,s1085779-en-p0005,exploration
+s926980,NOUN,DET ADJ NOUN,EVENT,named_entity,the korean war,der Koreakrieg,s926980-en-p0005,confirmation
+s988954,AUX,AUX,,function_word,is,ist,s988954-en-p0002,exploration
+s1096964,PROPN,PROPN PROPN,GPE,named_entity,south korea,südkorea,s1096964-en-p0008,confirmation
+s303045,NOUN,DET ADJ NOUN,,noun_phrase,a hoverboard cost,ein hoverboard kosten,s303045-en-p0005,confirmation
+s1072513,NOUN,DET NOUN,,noun_phrase,a gsep,ein gsep,s1072513-en-p0004,confirmation
+s1094634,VERB,VERB,,content_word,cost,Kosten,s1094634-en-p0005,development
+s414276,NOUN,DET NOUN,,noun_phrase,a raid,einen Raid,s414276-en-p0008,development
+s1097492,ADP,ADP,,function_word,of,für,s1097492-en-p0004,exploration
+s282530,PROPN,PROPN,GPE,named_entity,us,usa,s282530-en-p0009,confirmation
+s368728,NOUN,PROPN PROPN NOUN NOUN NOUN,,noun_phrase,dd mango pineapple ice tea,Dd Mango Ananas Eistee,s368728-en-p0005,development
+s517117,NOUN,DET NOUN,,noun_phrase,the meaning,die Bedeutung,s517117-en-p0002,development
+s663006,VERB,VERB,,content_word,died,gestorben,s663006-en-p0008,development
+s488416,NOUN,NOUN NOUN,,noun_phrase,baby home,Baby nach Hause,s488416-en-p0007,development
+s1094731,ADP,ADP,,function_word,per,pro,s1094731-en-p0004,exploration
+s416228,VERB,SCONJ VERB,,verb_phrase,than hp,als hp,s416228-en-p0005,exploration
+s611152,AUX,AUX,,function_word,is,liegt,s611152-en-p0004,exploration
+s387848,VERB,VERB,,content_word,used,verwendet,s387848-en-p0007,confirmation
+s1050747,NOUN,ADJ NOUN,TIME,named_entity,arabian nights,arabische nächte,s1050747-en-p0005,exploration
+s1097937,NOUN,DET ADJ NOUN,ORG,named_entity,the chinese wall,die chinesische mauer,s1097937-en-p0005,development
+s541135,NOUN,DET ADJ NOUN NOUN,,noun_phrase,a true bagger vance,eine echte Bagger-Vance,s541135-en-p0004,confirmation
+s421437,NOUN,DET ADJ NOUN,,noun_phrase,a burn ban,einem Verbrennungsverbot,s421437-en-p0007,development
+s1017498,ADJ,ADJ,,content_word,colder,kälter,s1017498-en-p0005,exploration
+s427340,PROPN,DET PROPN PROPN,ORG,named_entity,the sheboygan clinic,die Sheboygan-Klinik,s427340-en-p0003,confirmation
+s1051211,NOUN,ADJ NOUN,,noun_phrase,mepap certification,Mepap-Zertifizierung,s1051211-en-p0004,exploration
+s685177,NOUN,DET ADJ ADJ NOUN,,noun_phrase,a good facial cleanser,ein guter Gesichtsreiniger,s685177-en-p0004,exploration
+s338917,VERB,PART VERB,,verb_phrase,to portuguese,dem portugiesischen,s338917-en-p0006,development
+s1095155,ADJ,ADJ,,content_word,old,alt,s1095155-en-p0002,exploration
+s992839,NOUN,NOUN,,noun_phrase,curfew,Ausgangssperre,s992839-en-p0003,exploration
+s143849,PRON,PRON,,noun_phrase,himself,sich,s143849-en-p0007,exploration
+s1096607,NOUN,NUM ADJ NOUN,QUANTITY,named_entity,one fourth cup,einer vierten Tasse,s1096607-en-p0007,exploration
+s66707,VERB,VERB,,content_word,smell,riechen,s66707-en-p0004,development
+s61180,ADJ,ADJ,NORP,named_entity,italian,italienisches,s61180-en-p0003,exploration
+s154372,ADP,ADP,,function_word,onto,auf,s154372-en-p0004,development
+s656250,AUX,AUX,,function_word,is,ist,s656250-en-p0005,exploration
+s483241,PROPN,PROPN PROPN,ORG,named_entity,protein diet,Proteindiät,s483241-en-p0002,development
+s148016,CCONJ,CCONJ,,function_word,and,und,s148016-en-p0004,exploration
+s2235,NOUN,PRON NOUN,DATE,named_entity,what year,welchem ​​Jahr,s2235-en-p0008,confirmation
+s622734,CCONJ,CCONJ,,function_word,and,und,s622734-en-p0005,development
+s85954,DET,DET,,function_word,the,der,s85954-en-p0005,exploration
+s1052948,PROPN,PROPN,GPE,named_entity,italy,italien,s1052948-en-p0003,development
+s1034587,ADP,ADP,,function_word,for,gegen,s1034587-en-p0004,confirmation
+s1087687,ADJ,ADJ,NORP,named_entity,cuban,kubanische,s1087687-en-p0003,exploration
+s114037,ADP,ADP,,function_word,of,für,s114037-en-p0004,development
+s1002197,ADJ,ADJ,ORDINAL,named_entity,first,ersten,s1002197-en-p0005,confirmation
+s482496,SCONJ,SCONJ,,function_word,when,wenn,s482496-en-p0006,development
+s149670,VERB,PART VERB DET NOUN,,verb_phrase,to create a painting,ein Gemälde zu erstellen,s149670-en-p0006,confirmation
+s402427,NOUN,DET ADJ NOUN,,noun_phrase,an american staffordshire,ein amerikanischer Staffordshire,s402427-en-p0003,development
+s1093238,NOUN,PROPN NOUN,,noun_phrase,maluma height,maluma größe,s1093238-en-p0002,exploration
+s549738,NOUN,NOUN,DATE,named_entity,yesterday,gestern,s549738-en-p0005,confirmation
+s1053253,ADJ,ADJ,,content_word,institutional,institutionelle,s1053253-en-p0003,exploration
+s153794,ADP,ADP,,function_word,to,nach,s153794-en-p0007,exploration
+s626005,CCONJ,CCONJ,,function_word,and,und,s626005-en-p0004,development
+s1003603,VERB,PART VERB,,verb_phrase,to fly,zu fliegen,s1003603-en-p0011,exploration
+s170982,NOUN,NOUN NOUN,,noun_phrase,weight gain,Gewichtszunahme,s170982-en-p0006,confirmation
+s998192,NOUN,NOUN,,content_word,stronghold,Festung,s998192-en-p0009,exploration
+s1092029,PROPN,PROPN PROPN,LOC,named_entity,mount kenya,Mount Kenia,s1092029-en-p0005,confirmation
+s99183,NOUN,NOUN,,noun_phrase,joules,joule,s99183-en-p0005,confirmation
+s1089044,ADP,ADP,,function_word,of,von,s1089044-en-p0002,exploration
+s1092108,NOUN,VERB NOUN NOUN,,noun_phrase,endangered plant species,gefährdeter pflanzenarten,s1092108-en-p0004,confirmation
+s543251,NOUN,NOUN,,noun_phrase,weather,wetter,s543251-en-p0001,confirmation
+s841961,NOUN,NOUN,,content_word,purpose,Zweck,s841961-en-p0005,exploration
+s1101861,NOUN,NOUN NOUN,,noun_phrase,phone number,Telefonnummer,s1101861-en-p0005,confirmation
+s58409,NOUN,NOUN,,noun_phrase,days,Tage,s58409-en-p0003,exploration
+s795991,AUX,AUX,,function_word,is,ist,s795991-en-p0002,development
+s1088973,NOUN,ADJ NOUN,DATE,named_entity,new year,neues Jahr,s1088973-en-p0007,exploration
+s403361,NOUN,DET ADJ NOUN,,noun_phrase,a new dsm,einem neuen dsm,s403361-en-p0006,exploration
+s936273,NOUN,DET NOUN,,noun_phrase,a rental,einer Anmietung,s936273-en-p0009,exploration
+s1075636,NOUN,DET NOUN NOUN,,noun_phrase,a character attribute,ein charakterattribut,s1075636-en-p0004,exploration
+s64960,VERB,VERB NOUN,,verb_phrase,birth control,Geburtenkontrolle,s64960-en-p0003,exploration
+s492853,PRON,PRON,,noun_phrase,she,sie,s492853-en-p0005,exploration
+s569939,PRON,PRON,,noun_phrase,what,Welche,s569939-en-p0001,confirmation
+s38608,ADP,ADP,,function_word,for,für,s38608-en-p0005,confirmation
+s370734,NOUN,NUM ADJ NOUN,,noun_phrase,2 excel files,2 Excel-Dateien,s370734-en-p0005,exploration
+s704398,NOUN,NOUN,,content_word,tsp,TL,s704398-en-p0005,confirmation
+s633617,ADP,ADP,,function_word,in,beim,s633617-en-p0006,confirmation
+s1093757,AUX,AUX,,function_word,is,ist,s1093757-en-p0005,confirmation
+s1084076,PRON,PRON,,noun_phrase,what,Was,s1084076-en-p0001,confirmation
+s165135,NOUN,NOUN,,content_word,cough,Husten,s165135-en-p0007,exploration
+s1035247,ADJ,ADJ,,content_word,new,neue,s1035247-en-p0005,exploration
+s601128,NOUN,NOUN,,content_word,convinces,überzeugt,s601128-en-p0004,exploration
+s206549,CCONJ,CCONJ,,function_word,and,und,s206549-en-p0004,confirmation
+s418195,NOUN,NOUN,,noun_phrase,cats,katzen,s418195-en-p0005,exploration
+s1097027,VERB,VERB,,verb_phrase,killed,getötet,s1097027-en-p0007,exploration
+s1071061,ADJ,ADJ,NORP,named_entity,german,deutschen,s1071061-en-p0008,development
+s995756,ADP,ADP,,function_word,of,von,s995756-en-p0002,exploration
+s724947,NOUN,NOUN,,content_word,neuroscience,neurowissenschaft,s724947-en-p0005,exploration
+s1000472,NOUN,DET NOUN,,noun_phrase,the tsunami,der tsunami,s1000472-en-p0005,exploration
+s1056644,AUX,AUX,,function_word,is,wird,s1056644-en-p0002,exploration
+s917536,PROPN,PROPN,GPE,named_entity,switzerland,schweiz,s917536-en-p0007,exploration
+s622658,NOUN,NOUN,,content_word,earn,verdienen,s622658-en-p0005,exploration
+s137919,NOUN,ADJ NOUN NOUN,,noun_phrase,routine foot care,Routine-Fußpflege,s137919-en-p0004,confirmation
+s802794,NOUN,NOUN NOUN,,noun_phrase,technology world,technologiewelt,s802794-en-p0004,exploration
+s986162,PROPN,PROPN PROPN,GPE,named_entity,north africa,nordafrika,s986162-en-p0009,confirmation
+s1092330,ADP,ADP,,function_word,on,auf,s1092330-en-p0004,exploration
+s1089312,NOUN,ADV NOUN,PERSON,named_entity,java fonts,Java-Schriftarten,s1089312-en-p0004,exploration
+s1078187,VERB,VERB NOUN,,verb_phrase,speed definition,Geschwindigkeitsdefinition,s1078187-en-p0006,confirmation
+s530611,NOUN,NOUN,,noun_phrase,types,Typen,s530611-en-p0001,confirmation
+s301777,SCONJ,SCONJ,,function_word,how,Wie,s301777-en-p0001,confirmation
+s1093650,NOUN,NOUN,,noun_phrase,meaning,bedeutung,s1093650-en-p0004,exploration
+s1047833,ADP,ADP,,function_word,of,der,s1047833-en-p0002,exploration
+s859376,AUX,AUX,,function_word,is,ist,s859376-en-p0002,exploration
+s960397,VERB,VERB,,verb_phrase,written,geschrieben,s960397-en-p0007,development
+s1090107,ADP,ADP,,function_word,under,unter,s1090107-en-p0007,exploration
+s1098895,NOUN,NOUN,,noun_phrase,science,Wissenschaft,s1098895-en-p0007,confirmation
+s1045527,VERB,SCONJ PRON VERB,,verb_phrase,how it works,wie funktioniert sie,s1045527-en-p0008,exploration
+s551309,NOUN,PRON NOUN,,noun_phrase,what age,welchem ​​alter,s551309-en-p0002,confirmation
+s916306,VERB,VERB,,content_word,use,nützt,s916306-en-p0003,confirmation
+s555590,AUX,AUX,,function_word,are,ist,s555590-en-p0002,exploration
+s789439,AUX,AUX,,function_word,is,ist,s789439-en-p0002,development
+s487569,NOUN,PROPN NOUN,,noun_phrase,amsterdam prices,amsterdam preise,s487569-en-p0004,exploration
+s408945,VERB,VERB ADP PROPN NOUN,,verb_phrase,related to adam brody,verwandt mit adam brody,s408945-en-p0006,exploration
+s809933,PRON,PRON,,noun_phrase,what,was,s809933-en-p0001,confirmation
+s261683,ADJ,ADJ,,content_word,habitable,bewohnbar,s261683-en-p0006,confirmation
+s306105,VERB,VERB,,content_word,weigh,wiegen,s306105-en-p0008,exploration
+s409694,NOUN,DET ADJ CCONJ NOUN NOUN,,noun_phrase,an exothermic or endothermic process,ein exothermer oder endothermer Prozess,s409694-en-p0004,exploration
+s76283,NOUN,DET NOUN NOUN,,noun_phrase,a sinus infection,eine Nasennebenhöhlenentzündung,s76283-en-p0005,development
+s853471,NOUN,NOUN,,content_word,weather,Wetter,s853471-en-p0005,exploration
+s685717,NOUN,NOUN,,content_word,boat,boot,s685717-en-p0007,exploration
+s1041146,NOUN,NOUN,,content_word,description,Beschreibung,s1041146-en-p0005,confirmation
+s435794,ADJ,ADJ,,content_word,largest,größter,s435794-en-p0001,exploration
+s782381,ADJ,ADJ,,content_word,peculiar,eigentümliche,s782381-en-p0003,confirmation
+s78418,NOUN,NOUN,,content_word,meringue,Baiser,s78418-en-p0006,exploration
+s127098,VERB,VERB,,content_word,define,definieren,s127098-en-p0001,confirmation
+s540983,NOUN,NOUN,,content_word,philippines,philippinen,s540983-en-p0004,confirmation
+s251445,ADV,ADV,,content_word,long,lange,s251445-en-p0002,exploration
+s822642,NOUN,NOUN,,content_word,function,Funktion,s822642-en-p0005,confirmation
+s184105,PROPN,PROPN,,noun_phrase,explanation,Erklärung,s184105-en-p0001,confirmation
+s1098802,NOUN,DET NOUN,,noun_phrase,the weather,das wetter,s1098802-en-p0004,exploration
+s1096855,NOUN,SCONJ ADJ NOUN,,noun_phrase,how many pages,wie viele Seiten,s1096855-en-p0002,exploration
+s270642,NOUN,DET NOUN,,noun_phrase,a bachelors,einen bachelor,s270642-en-p0007,development
+s186446,NOUN,SCONJ ADJ ADJ NOUN,,noun_phrase,how many elemental iron,wie viel elementares Eisen,s186446-en-p0005,exploration
+s403454,NOUN,NOUN,,noun_phrase,anxiety,Angstzuständen,s403454-en-p0006,exploration
+s983499,NOUN,DET NOUN,,noun_phrase,the earth,der erde,s983499-en-p0008,confirmation
+s1029909,PRON,PRON,,noun_phrase,what,was,s1029909-en-p0001,confirmation
+s627323,NOUN,NOUN PART NOUN,,noun_phrase,hashimoto's disease,Hashimoto-Krankheit,s627323-en-p0007,confirmation
+s889046,NOUN,DET NOUN NOUN,,noun_phrase,what program converts,Welches Programm wandelt,s889046-en-p0002,development
+s1041753,NOUN,DET NOUN,,noun_phrase,the singer,der sänger,s1041753-en-p0004,exploration
+s988745,NOUN,DET PROPN PROPN PROPN NOUN,,noun_phrase,the new york county clerk,der new york county clerk,s988745-en-p0004,exploration
+s922593,NOUN,DET NOUN NOUN,,noun_phrase,the encomienda system,das Encomienda-System,s922593-en-p0008,confirmation
+s744764,NOUN,ADJ NOUN,,noun_phrase,escheatment process,Escheatment-Prozess,s744764-en-p0004,exploration
+s1087066,VERB,VERB,,verb_phrase,duplicated,duplizierten,s1087066-en-p0005,exploration
+s1065985,VERB,VERB,,verb_phrase,written,geschriebene,s1065985-en-p0007,exploration
+s325929,VERB,PART VERB NOUN,,verb_phrase,to support life,um das Leben zu unterstützen,s325929-en-p0008,confirmation
+s469873,VERB,PART VERB,,verb_phrase,to treat,zur Behandlung,s469873-en-p0008,confirmation
+s29089,VERB,VERB,,verb_phrase,done,fertig,s29089-en-p0008,exploration
+s183874,DET,DET,,function_word,the,den,s183874-en-p0002,exploration
+s714636,AUX,AUX,,function_word,is,ist,s714636-en-p0002,exploration
+s679390,AUX,AUX,,function_word,is,ist,s679390-en-p0002,exploration
+s961921,SCONJ,SCONJ,,function_word,when,wann,s961921-en-p0001,exploration
+s982348,SCONJ,SCONJ,,function_word,where,wo,s982348-en-p0001,confirmation
+s407274,AUX,AUX,,function_word,is,ist,s407274-en-p0001,exploration
+s1090242,ADP,ADP,,function_word,of,von,s1090242-en-p0002,confirmation
+s828036,AUX,AUX,,function_word,is,ist,s828036-en-p0002,development
+s996653,SCONJ,SCONJ,,function_word,where,Wo,s996653-en-p0001,confirmation
+s1092759,ADP,ADP,,function_word,of,von,s1092759-en-p0004,exploration
+s766301,AUX,AUX,,function_word,is,ist,s766301-en-p0002,development
+s909221,PRON,PRON,,function_word,what,Welcher,s909221-en-p0001,development
+s1093082,ADP,ADP,,function_word,of,von,s1093082-en-p0002,development
+s1063478,AUX,AUX,,function_word,is,ist,s1063478-en-p0004,confirmation
+s993501,SCONJ,SCONJ,,function_word,where,wo,s993501-en-p0001,confirmation
+s1099290,SCONJ,SCONJ,,function_word,how,wie,s1099290-en-p0001,exploration
+s605169,PRON,PRON,,function_word,what,welchem,s605169-en-p0001,development
+s1098725,NOUN,DET NOUN,DATE,named_entity,the days,die tage,s1098725-en-p0005,development
+s225752,PROPN,PROPN PROPN,GPE,named_entity,united states,vereinigten staaten,s225752-en-p0010,exploration
+s1096431,PROPN,PROPN,GPE,named_entity,us,usa,s1096431-en-p0010,exploration
+s1092311,NOUN,NOUN,NORP,named_entity,french,Französisch,s1092311-en-p0005,exploration
+s430229,NOUN,NUM NOUN,DATE,named_entity,two weeks,zwei Wochen,s430229-en-p0003,exploration
+s1056211,PROPN,PROPN,,content_word,constructivism,Konstruktivismus,s1056211-en-p0001,exploration
+s1094232,VERB,VERB,,content_word,caused,verursacht,s1094232-en-p0003,exploration
+s98847,VERB,VERB,,content_word,convert,Konvertieren,s98847-en-p0001,exploration
+s953355,NOUN,NOUN,,content_word,rib,rippe,s953355-en-p0005,exploration
+s1080031,NOUN,NOUN,,content_word,office,büro,s1080031-en-p0004,development
+s877845,NOUN,NOUN,,content_word,metal,​​Metall,s877845-en-p0003,development
+s994397,VERB,VERB,,content_word,regulated,reguliert,s994397-en-p0005,exploration
+s997044,NOUN,NOUN,,content_word,town,stadt,s997044-en-p0005,confirmation
+s1005520,NOUN,NOUN,,content_word,calls,Anrufe,s1005520-en-p0008,development
+s166111,ADJ,ADJ,,content_word,excessive,übermäßiger,s166111-en-p0002,exploration
+s1003334,VERB,VERB,,content_word,born,geboren,s1003334-en-p0007,confirmation
+s125627,VERB,VERB,,content_word,define,definieren,s125627-en-p0001,confirmation
+s588888,VERB,VERB,,content_word,causes,verursacht,s588888-en-p0002,exploration
+s440098,NOUN,ADJ NOUN,,noun_phrase,same flight,demselben Flug,s440098-en-p0007,confirmation
+s1024667,NOUN,PRON NOUN,,noun_phrase,what month,welchem ​​Monat,s1024667-en-p0002,exploration
+s160808,PRON,PRON,,noun_phrase,you,Sie,s160808-en-p0002,exploration
+s18840,NOUN,NOUN,,noun_phrase,reaper,Schnitter,s18840-en-p0005,development
+s1000864,NOUN,ADJ VERB NOUN,,noun_phrase,aztec healing clay,aztekische heilerde,s1000864-en-p0006,development
+s594831,NOUN,DET NOUN,,noun_phrase,what channel,Welcher Kanal,s594831-en-p0002,confirmation
+s671219,NOUN,DET NOUN,,noun_phrase,what injection,Welche Spritze,s671219-en-p0002,exploration
+s1073365,PRON,PRON,,noun_phrase,what,Was,s1073365-en-p0001,exploration
+s885308,NOUN,DET NOUN,,noun_phrase,what part,Welcher Teil,s885308-en-p0002,exploration
+s719749,PRON,PRON,,noun_phrase,what,Was,s719749-en-p0001,confirmation
+s559198,NOUN,NOUN,,noun_phrase,furuncles,Furunkel,s559198-en-p0003,exploration
+s863499,NOUN,NOUN PART NOUN,,noun_phrase,world's population,die weltbevölkerung,s863499-en-p0004,development
+s1087186,NOUN,PROPN PROPN NOUN,,noun_phrase,camille grammer height,Camille Grammer Größe,s1087186-en-p0003,exploration
+s574944,NOUN,DET PROPN NOUN,,noun_phrase,the toronto tiff,die toronto tiff,s574944-en-p0004,exploration
+s1081569,NOUN,ADJ NOUN,,noun_phrase,youngest actors,Jüngste Schauspieler,s1081569-en-p0002,exploration
+s990526,PRON,PRON,,noun_phrase,who,wer,s990526-en-p0001,exploration
+s810242,NOUN,DET NOUN,,noun_phrase,the cause,die Ursache,s810242-en-p0004,exploration
+s1062961,NOUN,DET NOUN,,noun_phrase,an example,ein Beispiel,s1062961-en-p0004,confirmation
+s717763,NOUN,ADJ NOUN,,noun_phrase,anaphylaxis symptoms,Anaphylaxie-Symptome,s717763-en-p0004,exploration
+s1095868,VERB,AUX VERB,,verb_phrase,is danielle,ist Danielle,s1095868-en-p0004,exploration
+s414757,VERB,PART VERB,,verb_phrase,to die,zu sterben,s414757-en-p0009,exploration
+s1040461,VERB,VERB,,verb_phrase,grinning,grinsende,s1040461-en-p0005,confirmation
+s1098236,VERB,VERB,,verb_phrase,walking,laufen,s1098236-en-p0009,exploration
+s1086713,VERB,VERB ADP NOUN,,verb_phrase,used for paper,für Papier verwendet,s1086713-en-p0007,confirmation
+s1091706,VERB,VERB,,verb_phrase,meaning,Bedeutung,s1091706-en-p0003,confirmation
+s992949,DET,DET,,function_word,which,welche,s992949-en-p0001,confirmation
+s189115,ADP,ADP,,function_word,with,mit,s189115-en-p0005,development
+s994867,ADP,ADP,,function_word,of,von,s994867-en-p0002,exploration
+s1046093,AUX,AUX,,function_word,is,ist,s1046093-en-p0002,exploration
+s1083500,ADP,ADP,,function_word,of,von,s1083500-en-p0002,exploration
+s415815,AUX,AUX,,function_word,is,ist,s415815-en-p0001,confirmation
+s839137,AUX,AUX,,function_word,is,ist,s839137-en-p0002,confirmation
+s611199,PRON,PRON,,function_word,what,Welche,s611199-en-p0001,confirmation
+s717563,AUX,AUX,,function_word,is,ist,s717563-en-p0002,development
+s837202,AUX,AUX,,function_word,is,ist,s837202-en-p0002,exploration
+s998093,AUX,AUX,,function_word,is,ist,s998093-en-p0002,confirmation
+s994112,SCONJ,SCONJ,,function_word,where,wo,s994112-en-p0001,exploration
+s75342,AUX,AUX,,function_word,can,Kann,s75342-en-p0001,development
+s1042099,AUX,AUX,,function_word,is,ist,s1042099-en-p0002,exploration
+s998246,SCONJ,SCONJ,,function_word,where,wo,s998246-en-p0001,exploration
+s992407,DET,DET,,function_word,the,die,s992407-en-p0003,exploration
+s540109,AUX,AUX,,function_word,was,wurde,s540109-en-p0001,exploration
+s1011925,AUX,AUX,,function_word,was,war,s1011925-en-p0002,exploration
+s455862,ADJ,ADJ,DATE,named_entity,monthly,monatliche,s455862-en-p0001,development
+s1041473,PROPN,PROPN,GPE,named_entity,switzerland,schweiz,s1041473-en-p0007,exploration
+s1101347,PROPN,PROPN,LANGUAGE,named_entity,english,Englisch,s1101347-en-p0005,exploration
+s932639,NOUN,NOUN,GPE,named_entity,qatar,Katar,s932639-en-p0008,development
+s927989,ADJ,ADJ,ORDINAL,named_entity,first,erstes,s927989-en-p0009,development
+s1095966,NOUN,NOUN,DATE,named_entity,today,heute,s1095966-en-p0005,confirmation
+s149767,PROPN,PROPN PROPN,FAC,named_entity,oaxaca mexico,Oaxaca Mexiko,s149767-en-p0006,development
+s392393,PROPN,PROPN,GPE,named_entity,india,indien,s392393-en-p0005,confirmation
+s753517,PROPN,PROPN,GPE,named_entity,phobia,phobie,s753517-en-p0005,development
+s580483,PROPN,PROPN,GPE,named_entity,california,kalifornische,s580483-en-p0002,confirmation
+s416457,NOUN,PROPN NOUN NOUN,ORG,named_entity,lincoln park singer,Lincoln Park Sänger,s416457-en-p0003,exploration
+s231482,PROPN,PROPN PROPN,PERSON,named_entity,lugano switzerland,lugano schweiz,s231482-en-p0010,development
+s535599,VERB,PROPN VERB,ORG,named_entity,vanda orchids,Vanda Orchideen,s535599-en-p0002,confirmation
+s498478,ADJ,ADJ,ORDINAL,named_entity,first,erste,s498478-en-p0005,development
+s208494,ADJ,ADJ,,content_word,big,groß,s208494-en-p0003,exploration
+s682105,NOUN,NOUN,,content_word,drawer,schublade,s682105-en-p0006,development
+s994941,NOUN,NOUN,,content_word,centromere,Zentromer,s994941-en-p0005,exploration
+s19940,ADJ,ADJ,,content_word,aplastic,aplastische,s19940-en-p0001,confirmation
+s1085780,NOUN,NOUN,,content_word,conference,Konferenz,s1085780-en-p0003,exploration
+s790110,ADJ,ADJ,,content_word,red,roter,s790110-en-p0003,exploration
+s699243,NOUN,NOUN,,content_word,sea,Meer,s699243-en-p0006,confirmation
+s208339,ADJ,ADJ,,content_word,big,groß,s208339-en-p0003,exploration
+s118457,VERB,VERB,,content_word,define,definiere,s118457-en-p0001,exploration
+s1086477,VERB,VERB,,content_word,belongs,gehört,s1086477-en-p0002,exploration
+s808716,ADJ,ADJ,,content_word,best,beste,s808716-en-p0005,exploration
+s587853,VERB,VERB,,content_word,swell,schwellen,s587853-en-p0006,confirmation
+s701390,ADJ,ADJ,,content_word,static,statisches,s701390-en-p0005,exploration
+s1013492,NOUN,ADJ NOUN,,noun_phrase,real time,echtzeit,s1013492-en-p0005,confirmation
+s230082,NOUN,NOUN,,noun_phrase,miles,Meilen,s230082-en-p0009,exploration
+s129205,NOUN,PROPN PART NOUN,,noun_phrase,wolff's law,Wolffsche Gesetz,s129205-en-p0005,confirmation
+s863623,NOUN,PRON NOUN,,noun_phrase,your ear,dein Ohr,s863623-en-p0007,confirmation
+s1033725,NOUN,DET NOUN,,noun_phrase,the purpose,der Zweck,s1033725-en-p0004,confirmation
+s138492,NOUN,ADJ NOUN,,noun_phrase,subdural hematoma,subduralem Hämatom,s138492-en-p0004,development
+s329515,NOUN,PROPN ADJ NOUN NOUN,,noun_phrase,honda civic ignition switch,honda civic zündschloss,s329515-en-p0006,exploration
+s1091719,NOUN,NOUN NOUN,,noun_phrase,petrol price,Benzinpreis,s1091719-en-p0002,exploration
+s818612,NOUN,DET NOUN,,noun_phrase,the difference,der Unterschied,s818612-en-p0004,confirmation
+s275355,NOUN,SCONJ ADJ ADJ ADJ NOUN,,noun_phrase,how many best western points,Wie viele Best Western Points,s275355-en-p0002,confirmation
+s167566,NOUN,NOUN,,noun_phrase,constipation,Verstopfung,s167566-en-p0006,confirmation
+s283344,NOUN,DET NOUN,,noun_phrase,an apple,ein apfel,s283344-en-p0008,exploration
+s984992,NOUN,DET NOUN,,noun_phrase,a problem,ein Problem,s984992-en-p0006,exploration
+s422600,NOUN,NOUN,,noun_phrase,water,Wasser,s422600-en-p0004,exploration
+s65957,NOUN,NOUN,,noun_phrase,taxes,Steuern,s65957-en-p0005,exploration
+s1072750,NOUN,PROPN PROPN NOUN,,noun_phrase,richmond ky population,Richmond Ky Bevölkerung,s1072750-en-p0004,development
+s357664,NOUN,NOUN,,noun_phrase,date,Datum,s357664-en-p0006,exploration
+s496276,NOUN,NOUN,,noun_phrase,diabetics,Diabetiker,s496276-en-p0003,confirmation
+s1021170,NOUN,PRON NOUN,,noun_phrase,what sea,welches meer,s1021170-en-p0002,confirmation
+s1097213,NOUN,SCONJ ADJ PROPN NOUN,,noun_phrase,how many dna bases,wie viele dna basen,s1097213-en-p0002,confirmation
+s884533,NOUN,DET NOUN,,noun_phrase,what part,Welcher Teil,s884533-en-p0002,exploration
+s791223,NOUN,NOUN NOUN,,noun_phrase,restoril medication,Restoril-Medikament,s791223-en-p0004,exploration
+s975775,VERB,DET NOUN VERB,,verb_phrase,the disorder located,die Störung lokalisiert,s975775-en-p0009,development
+s842596,VERB,VERB,,verb_phrase,polarized,polarisierten,s842596-en-p0007,exploration
+s424449,VERB,ADV VERB,,verb_phrase,publicly traded,börsennotiertes,s424449-en-p0006,exploration
+s733422,VERB,VERB,,verb_phrase,missed,vergessene,s733422-en-p0006,exploration
+s1099456,VERB,VERB,,verb_phrase,reproduce,vermehren,s1099456-en-p0004,confirmation
+s908154,VERB,SCONJ ADJ NOUN VERB NOUN,,verb_phrase,if fallopian tubes has fluid,wenn die Eileiter Flüssigkeit enthält,s908154-en-p0005,confirmation
+s1089678,VERB,PART VERB,,verb_phrase,to drink,zu trinken,s1089678-en-p0003,development
+s562827,VERB,VERB NOUN,,verb_phrase,reducing agents,Reduktionsmittel,s562827-en-p0006,exploration
+s334433,VERB,PROPN VERB NOUN,,verb_phrase,bill gates wife,Bill Gates Frau,s334433-en-p0005,development
+s1089036,VERB,VERB ADP PRON,,verb_phrase,caused by what,verursacht durch was,s1089036-en-p0003,exploration
+s917489,VERB,PRON VERB,,verb_phrase,what vitamins,Welche Vitamine,s917489-en-p0002,exploration
+s1094191,VERB,PRON VERB,,verb_phrase,what states,welchen Staaten,s1094191-en-p0009,development
+s1099632,VERB,VERB,,verb_phrase,nitrogen,stickstoff,s1099632-en-p0004,exploration
+s1099903,AUX,AUX,,function_word,is,liegt,s1099903-en-p0003,exploration
+s888988,DET,DET,,function_word,what,welche,s888988-en-p0001,exploration
+s672109,AUX,AUX,,function_word,is,ist,s672109-en-p0002,confirmation
+s497536,ADP,ADP,,function_word,of,von,s497536-en-p0004,exploration
+s865476,SCONJ,SCONJ,,function_word,when,wenn,s865476-en-p0004,confirmation
+s1097905,ADP,ADP,,function_word,for,für,s1097905-en-p0007,confirmation
+s743696,AUX,AUX,,function_word,is,ist,s743696-en-p0002,confirmation
+s513779,ADP,ADP,,function_word,in,im,s513779-en-p0004,exploration
+s505107,CCONJ,CCONJ,,function_word,and,und,s505107-en-p0002,confirmation
+s74356,AUX,AUX,,function_word,can,Kann,s74356-en-p0001,confirmation
+s1090072,ADP,ADP,,function_word,for,für,s1090072-en-p0004,confirmation
+s261650,SCONJ,SCONJ,,function_word,how,wie,s261650-en-p0001,confirmation
+s613214,PRON,PRON,,function_word,what,Welcher,s613214-en-p0001,confirmation
+s1036784,NOUN,NOUN,PERSON,named_entity,max,maximale,s1036784-en-p0005,exploration
+s1031032,ADJ,ADJ,ORDINAL,named_entity,third,dritte,s1031032-en-p0005,confirmation
+s1088658,PROPN,NOUN PROPN,GPE,named_entity,brinny ireland,brinny irland,s1088658-en-p0004,confirmation
+s277632,NUM,NUM,CARDINAL,named_entity,one,eine,s277632-en-p0006,exploration
+s285656,NOUN,ADJ NOUN,TIME,named_entity,many hours,viele Stunden,s285656-en-p0004,exploration
+s296441,PROPN,PROPN,GPE,named_entity,scotland,Schottland,s296441-en-p0007,exploration
+s1080010,PROPN,PROPN PROPN,GPE,named_entity,south korea,Südkorea,s1080010-en-p0007,exploration
+s1083642,NOUN,NOUN,NORP,named_entity,latin,lateinisch,s1083642-en-p0008,development
+s1020500,NOUN,NOUN ADJ NOUN,ORG,named_entity,size electric motor,größe elektromotor,s1020500-en-p0004,exploration
+s1092159,NOUN,NOUN,TIME,named_entity,hours,Öffnungszeiten,s1092159-en-p0005,exploration
+s184249,NOUN,NOUN,TIME,named_entity,hours,Öffnungszeiten,s184249-en-p0003,exploration
+s274175,NUM,SCONJ ADJ NUM,CARDINAL,named_entity,how many 1000,wie viele 1000,s274175-en-p0002,development
+s456016,NOUN,NOUN,PERSON,named_entity,moon,Mond,s456016-en-p0001,confirmation
+s53109,ADJ,ADJ,NORP,named_entity,german,deutsche,s53109-en-p0003,development
+s1032074,NOUN,NOUN,,content_word,deputy,stellvertretender,s1032074-en-p0003,confirmation
+s184621,VERB,VERB NOUN ADP NOUN,,verb_phrase,affecting demand of labour,Nachfrage nach Arbeitskräften beeinflussen,s184621-en-p0003,confirmation
+s773924,AUX,AUX,,function_word,is,ist,s773924-en-p0002,exploration
+s574317,NOUN,NOUN,,content_word,symptoms,Symptome,s574317-en-p0005,development
+s408427,NOUN,NOUN,,noun_phrase,distance,Abstand,s408427-en-p0002,development
+s594105,PRON,PRON,,function_word,what,Welche,s594105-en-p0001,confirmation
+s961255,ADJ,ADJ,ORDINAL,named_entity,first,erste,s961255-en-p0005,exploration
+s404713,VERB,VERB,,content_word,bran,Kleie,s404713-en-p0003,exploration
+s891498,NOUN,DET NOUN,,noun_phrase,what risks,Welche Risiken,s891498-en-p0002,development
+s616331,DET,DET,,function_word,what,welchem,s616331-en-p0001,exploration
+s541948,PROPN,PROPN,,content_word,watery,tränende,s541948-en-p0001,exploration
+s924844,NOUN,PRON NOUN,,noun_phrase,what wine,Welcher Wein,s924844-en-p0002,confirmation
+s1046475,AUX,AUX,,function_word,is,wird,s1046475-en-p0002,confirmation
+s1088453,PROPN,PROPN PROPN,ORG,named_entity,calories burrito,Kalorien Burrito,s1088453-en-p0002,confirmation
+s242019,ADV,ADV,,content_word,long,lange,s242019-en-p0002,confirmation
+s560357,PRON,PRON,,noun_phrase,what,Was,s560357-en-p0001,exploration
+s1020244,VERB,DET VERB,,verb_phrase,what skills,Welche Fähigkeiten,s1020244-en-p0002,confirmation
+s1086883,AUX,AUX,,function_word,are,sind,s1086883-en-p0002,exploration
+s390813,ADJ,ADJ,DATE,named_entity,monthly,monatliche,s390813-en-p0004,exploration
+s1054451,ADJ,ADJ,,content_word,green,grüne,s1054451-en-p0003,confirmation
+s434369,NOUN,NOUN NOUN,,noun_phrase,kids definition,Kinderdefinition,s434369-en-p0002,exploration
+s428773,AUX,AUX,,function_word,is,Gibt,s428773-en-p0001,development
+s715189,ADJ,ADJ,NORP,named_entity,indian,indischer,s715189-en-p0005,exploration
+s531142,ADJ,ADJ,,content_word,average,durchschnittliche,s531142-en-p0002,confirmation
+s859669,PRON,PRON,,noun_phrase,what,was,s859669-en-p0001,confirmation
+s1086928,AUX,AUX,,function_word,are,sind,s1086928-en-p0002,confirmation
+s1093564,PROPN,PROPN PROPN,GPE,named_entity,north carolina,nordkarolina,s1093564-en-p0006,development
+s1100192,NOUN,NOUN,,content_word,pottery,keramik,s1100192-en-p0003,development
+s1071389,PRON,PRON,,noun_phrase,what,Was,s1071389-en-p0001,development
+s29097,VERB,DET NOUN AUX VERB NOUN,,verb_phrase,what temperature should cooling fans,welcher Temperatur sollen Kühllüfter,s29097-en-p0004,confirmation
+s753040,AUX,AUX,,function_word,is,ist,s753040-en-p0002,exploration
+s212236,PROPN,PROPN,GPE,named_entity,india,Indien,s212236-en-p0006,confirmation
+s1022832,NOUN,NOUN,,content_word,percent,Prozent,s1022832-en-p0003,confirmation
+s983708,NOUN,NOUN NOUN,,noun_phrase,graycliff cigars,Graycliff Zigarren,s983708-en-p0004,confirmation
+s1095881,SCONJ,SCONJ,,function_word,how,Wie,s1095881-en-p0001,confirmation
+s1045072,NOUN,DET NOUN,,noun_phrase,the age,das alter,s1045072-en-p0004,exploration
+s935358,SCONJ,SCONJ,,function_word,when,wann,s935358-en-p0001,exploration
+s1060868,ADJ,ADJ,,content_word,average,durchschnittliche,s1060868-en-p0003,exploration
+s1091513,NOUN,NOUN,,noun_phrase,population,Bevölkerung,s1091513-en-p0001,exploration
+s404202,VERB,VERB,,verb_phrase,iodine,Jod,s404202-en-p0004,exploration
+s1092978,ADP,ADP,,function_word,of,von,s1092978-en-p0002,exploration
+s905766,NOUN,PRON NOUN NOUN,,noun_phrase,what time zone,welcher Zeitzone,s905766-en-p0002,exploration
+s1090170,ADP,ADP,,function_word,for,für,s1090170-en-p0002,exploration
+s817309,NOUN,NOUN,,content_word,difference,Unterschied,s817309-en-p0005,confirmation
+s839128,PRON,PRON,,noun_phrase,what,Was,s839128-en-p0001,exploration
+s51090,ADP,ADP,,function_word,of,von,s51090-en-p0002,confirmation
+s1082242,NOUN,PRON NOUN,,noun_phrase,what enzyme,Welches Enzym,s1082242-en-p0002,confirmation
+s1102088,VERB,VERB,,verb_phrase,failed,gescheiterte,s1102088-en-p0007,confirmation
+s34015,ADP,ADP,,function_word,of,für,s34015-en-p0004,confirmation
+s1097438,ADJ,ADJ,,content_word,many,viele,s1097438-en-p0003,exploration
+s1085936,NOUN,PRON NOUN,,noun_phrase,what city,Welche Stadt,s1085936-en-p0002,development
+s458235,VERB,VERB,,verb_phrase,boxing,Boxen,s458235-en-p0005,exploration
+s762059,AUX,AUX,,function_word,is,ist,s762059-en-p0002,confirmation
+s661076,NOUN,NOUN,,content_word,foods,Lebensmittel,s661076-en-p0003,exploration
+s1002584,VERB,VERB,,verb_phrase,released,veröffentlicht,s1002584-en-p0008,exploration
+s1100226,AUX,AUX,,function_word,is,ist,s1100226-en-p0003,confirmation
+s1086174,VERB,VERB,,content_word,causes,verursacht,s1086174-en-p0002,confirmation
+s25534,NOUN,PRON NOUN NOUN,,noun_phrase,your ear congestion,Ihre Ohrenverstopfung,s25534-en-p0007,exploration
+s1086022,ADP,ADP,,function_word,in,im,s1086022-en-p0006,exploration
+s1093255,NOUN,NOUN,,content_word,population,bevölkerung,s1093255-en-p0006,development
+s1058604,NOUN,NOUN,,content_word,chromium,chrom,s1058604-en-p0003,exploration
+s191792,NOUN,ADJ NOUN,,noun_phrase,homozygous recessive,homozygot-rezessiven,s191792-en-p0004,development
+s774087,NOUN,NOUN NOUN,,noun_phrase,msrra exemption,msrra-Befreiung,s774087-en-p0004,exploration
+s1092551,ADP,ADP,,function_word,in,im,s1092551-en-p0005,confirmation
+s870875,NOUN,NOUN,,content_word,coyote,kojote,s870875-en-p0007,exploration
+s703765,ADJ,ADJ,,content_word,topographical,topografische,s703765-en-p0005,confirmation
+s1035379,NOUN,DET NOUN,,noun_phrase,the nationality,die nationalität,s1035379-en-p0004,exploration
+s711811,NOUN,DET NOUN,,noun_phrase,an anoscopy,eine Anoskopie,s711811-en-p0004,confirmation
+s1036380,NOUN,DET NOUN,,noun_phrase,a tariff,ein Zoll,s1036380-en-p0010,development
+s824542,NOUN,DET NOUN,,noun_phrase,a bus,ein bus,s824542-en-p0008,confirmation
+s924895,VERB,VERB,,content_word,means,bedeutet,s924895-en-p0004,exploration
+s738162,NOUN,NOUN,,noun_phrase,fever,fieber,s738162-en-p0005,exploration
+s407102,ADJ,ADJ,,content_word,same,gleiche,s407102-en-p0004,exploration
+s422268,NOUN,NOUN,,noun_phrase,cotton,Baumwolle,s422268-en-p0005,confirmation
+s408696,NOUN,NOUN,,content_word,real,echt,s408696-en-p0006,confirmation
+s1098787,NOUN,PROPN NOUN,,noun_phrase,hpv vaccine,HPV-Impfung,s1098787-en-p0007,exploration
+s395786,VERB,VERB,,content_word,means,bedeutet,s395786-en-p0005,development
+s783963,VERB,VERB,,content_word,used,verwendet,s783963-en-p0006,confirmation
+s485287,NOUN,NOUN,,content_word,cost,Kosten,s485287-en-p0004,development
+s541274,NOUN,NOUN,,content_word,boy,Junge,s541274-en-p0007,confirmation
+s831052,NOUN,NOUN,,content_word,meaning,Bedeutung,s831052-en-p0005,development
+s808200,AUX,AUX,,function_word,is,ist,s808200-en-p0002,exploration
+s828596,NOUN,NOUN,,content_word,lithosphere,Lithosphäre,s828596-en-p0005,exploration
+s265960,SCONJ,SCONJ,,function_word,how,wie,s265960-en-p0001,confirmation
+s57258,VERB,VERB,,verb_phrase,burning,brennendes,s57258-en-p0001,confirmation
+s497360,ADJ,ADJ,NORP,named_entity,siamese,siamesische,s497360-en-p0001,exploration
+s495018,ADJ,ADJ,,content_word,serious,schwere,s495018-en-p0001,development
+s413079,AUX,AUX,,function_word,is,wird,s413079-en-p0001,confirmation
+s520627,VERB,VERB,,verb_phrase,integrated,integrierte,s520627-en-p0004,exploration
+s303777,ADJ,ADJ,,content_word,much,viel,s303777-en-p0003,exploration
+s855546,AUX,AUX,,function_word,is,ist,s855546-en-p0002,exploration
+s1089691,ADJ,ADJ,NORP,named_entity,swedish,schwedisch,s1089691-en-p0006,exploration
+s715508,ADJ,ADJ,,content_word,integrated,integriertes,s715508-en-p0005,exploration
+s991383,SCONJ,SCONJ,,function_word,where,Wo,s991383-en-p0001,exploration
+s1043702,PRON,PRON,,noun_phrase,who,Wer,s1043702-en-p0001,confirmation
+s558046,AUX,AUX,,function_word,are,sind,s558046-en-p0002,exploration
+s1086266,VERB,VERB,,verb_phrase,burning,brennendes,s1086266-en-p0005,exploration
+s277556,ADJ,ADJ,,content_word,many,viele,s277556-en-p0003,exploration
+s645343,VERB,VERB,,verb_phrase,pending,ausstehende,s645343-en-p0003,exploration
+s1096887,SCONJ,SCONJ,,function_word,how,Wie,s1096887-en-p0001,exploration
+s277737,ADJ,ADJ,,content_word,many,viele,s277737-en-p0003,exploration
+s1092120,NOUN,NOUN,,noun_phrase,number,Anzahl,s1092120-en-p0001,confirmation
+s1033398,AUX,AUX,,function_word,is,ist,s1033398-en-p0002,confirmation
+s298565,ADJ,ADJ,,content_word,many,viel,s298565-en-p0003,development
+s334754,AUX,AUX,,function_word,is,ist,s334754-en-p0003,confirmation
+s961048,VERB,VERB,,verb_phrase,known,bekannte,s961048-en-p0006,exploration
+s91790,NOUN,NOUN,,content_word,pork,Schweinefleisch,s91790-en-p0004,development
+s1066043,PRON,PRON,,noun_phrase,we,wir,s1066043-en-p0003,development
+s1098846,VERB,VERB,,verb_phrase,used,verwendet,s1098846-en-p0006,exploration
+s506438,NOUN,NOUN,,noun_phrase,signs,Anzeichen,s506438-en-p0003,confirmation
+s496175,AUX,AUX,,function_word,should,sollte,s496175-en-p0001,confirmation
+s1010537,VERB,VERB,,verb_phrase,drying,trocknen,s1010537-en-p0007,confirmation
+s1031456,PRON,PRON,,noun_phrase,who,wem,s1031456-en-p0001,development
+s212477,SCONJ,SCONJ,,function_word,how,wie,s212477-en-p0001,exploration
+s1080970,PRON,PRON,,function_word,what,Welche,s1080970-en-p0001,confirmation
+s36473,ADJ,ADJ,,content_word,average,durchschnittliche,s36473-en-p0001,exploration
+s1101466,NOUN,NOUN,,noun_phrase,difference,Unterschied,s1101466-en-p0001,exploration
+s610132,PRON,PRON,,function_word,what,Welcher,s610132-en-p0001,exploration
+s1096527,ADJ,ADJ,,content_word,many,viele,s1096527-en-p0003,exploration
+s156566,NOUN,NOUN,,noun_phrase,guys,Jungs,s156566-en-p0002,exploration
+s517245,NOUN,NOUN,,content_word,meaning,Bedeutung,s517245-en-p0003,confirmation
+s850361,AUX,AUX,,function_word,is,ist,s850361-en-p0002,confirmation
+s96250,ADJ,ADJ,,content_word,complex,komplexe,s96250-en-p0001,exploration
+s776517,ADJ,ADJ,,content_word,new,neue,s776517-en-p0003,exploration
+s1022782,NOUN,NOUN,,content_word,percentage,Prozentsatz,s1022782-en-p0003,development
+s176015,ADP,ADP,,function_word,to,nach,s176015-en-p0006,development
+s515813,NOUN,NOUN,,content_word,effects,Wirkung,s515813-en-p0003,confirmation
+s136209,ADP,ADP,,function_word,of,von,s136209-en-p0002,exploration
+s520816,ADP,ADP,,function_word,between,zwischen,s520816-en-p0004,exploration
+s987823,PRON,PRON,,noun_phrase,who,wer,s987823-en-p0001,exploration
+s45590,ADP,ADP,,function_word,of,des,s45590-en-p0004,confirmation
+s908069,VERB,VERB,,content_word,take,nehmen,s908069-en-p0003,exploration
+s1093462,ADP,ADP,,function_word,of,von,s1093462-en-p0004,development
+s188908,NOUN,NOUN,,noun_phrase,foods,Lebensmittel,s188908-en-p0001,exploration
+s987309,ADP,ADP,,function_word,of,von,s987309-en-p0002,confirmation
+s1059820,NOUN,NOUN,,content_word,number,Anzahl,s1059820-en-p0003,confirmation
+s1090029,ADP,ADP,,function_word,per,pro,s1090029-en-p0006,exploration
+s1092996,ADP,ADP,,function_word,in,im,s1092996-en-p0004,exploration
+s511367,ADP,ADP,,function_word,for,für,s511367-en-p0004,confirmation
+s1022124,NOUN,NOUN,,content_word,processes,Prozesse,s1022124-en-p0003,confirmation
+s178612,ADP,ADP,,function_word,on,auf,s178612-en-p0004,exploration
+s872632,NOUN,NOUN,,content_word,language,sprache,s872632-en-p0003,exploration
+s153048,CCONJ,CCONJ,,function_word,and,und,s153048-en-p0004,exploration
+s1063974,ADJ,ADJ,,content_word,alloy,legierung,s1063974-en-p0003,development
+s515317,NOUN,NOUN,,noun_phrase,sustainability,Nachhaltigkeit,s515317-en-p0005,exploration
+s212251,VERB,VERB,,content_word,grown,angebaut,s212251-en-p0004,confirmation
+s84106,ADJ,ADJ,,content_word,dense,dichten,s84106-en-p0005,confirmation
+s998834,NOUN,NOUN,,content_word,mountain,berg,s998834-en-p0005,exploration
+s780850,NOUN,NOUN,,noun_phrase,oxycodone,Oxycodon,s780850-en-p0003,confirmation
+s1058515,ADJ,ADJ,,content_word,cladribine,Cladribin,s1058515-en-p0003,development
+s742022,PRON,PRON,,noun_phrase,dysgraphia,Dysgraphie,s742022-en-p0003,development
+s307005,NOUN,NOUN,,noun_phrase,psychiatrists,Psychiater,s307005-en-p0004,exploration
+s508855,VERB,VERB,,content_word,teething,Zahnens,s508855-en-p0003,exploration
+s1054707,NOUN,NOUN,,noun_phrase,chemistry,Chemie,s1054707-en-p0005,development
+s415500,NOUN,NOUN,,content_word,barbiturate,Barbiturat,s415500-en-p0007,exploration
+s153739,NOUN,NOUN,,noun_phrase,earth,Erde,s153739-en-p0005,exploration
+s1051475,NOUN,NOUN,,content_word,paychecks,Gehaltsschecks,s1051475-en-p0009,development
+s576452,NOUN,NOUN,,content_word,ways,Arten,s576452-en-p0005,exploration
+s1102240,NOUN,NOUN,,noun_phrase,savior,Retter,s1102240-en-p0003,exploration
+s1099700,NOUN,NOUN,,content_word,mitosis,Mitose,s1099700-en-p0005,development
+s332797,NOUN,NOUN,,noun_phrase,children,kinder,s332797-en-p0006,exploration
+s996272,VERB,VERB,,content_word,born,geboren,s996272-en-p0006,exploration
+s511101,NOUN,NOUN,,noun_phrase,kids,Kinder,s511101-en-p0005,exploration
+s868184,VERB,VERB,,content_word,avoid,vermeiden,s868184-en-p0007,development
+s1100937,PRON,PRON,,noun_phrase,it,es,s1100937-en-p0006,exploration
+s533398,PROPN,PROPN,,content_word,beret,Barett,s533398-en-p0005,confirmation
+s1010057,NOUN,NOUN,,noun_phrase,championship,meisterschaft,s1010057-en-p0006,exploration
+s203274,NOUN,NOUN,,content_word,president,Präsident,s203274-en-p0005,exploration
+s1098355,NOUN,NOUN,,noun_phrase,freezer,Gefrierschrank,s1098355-en-p0007,exploration
+s1016281,VERB,VERB,,content_word,live,leben,s1016281-en-p0008,confirmation
+s82842,VERB,VERB,,content_word,meaning,Bedeutung,s82842-en-p0005,exploration
+s742988,ADJ,ADJ,,content_word,good,gut,s742988-en-p0006,exploration
+s167436,NOUN,NOUN,,content_word,powers,kräfte,s167436-en-p0007,confirmation
+s619805,NOUN,NOUN,,content_word,winners,Gewinner,s619805-en-p0008,development
+s390484,VERB,VERB,,content_word,used,verwendet,s390484-en-p0006,confirmation
+s958142,VERB,VERB,,content_word,released,veröffentlicht,s958142-en-p0007,exploration
+s430142,NOUN,NOUN,,content_word,metal,Metall,s430142-en-p0006,exploration
+s1084713,ADJ,ADJ,,content_word,rich,reiche,s1084713-en-p0003,exploration
+s778857,ADJ,ADJ,,content_word,ocular,okuläre,s778857-en-p0003,confirmation
+s786375,NOUN,ADJ NOUN,,noun_phrase,preoperative clearance,präoperative Clearance,s786375-en-p0004,exploration
+s792187,AUX,AUX,,function_word,is,ist,s792187-en-p0002,exploration
+s878959,VERB,PRON NOUN VERB,,verb_phrase,what moon phases,Welche Mondphasen,s878959-en-p0002,confirmation
+s180592,PROPN,PROPN,NORP,named_entity,english,Englisch,s180592-en-p0001,exploration
+s568703,NOUN,DET NOUN NOUN NOUN,,noun_phrase,the delta comfort seats,die Delta-Komfortsitze,s568703-en-p0004,exploration
+s1033007,AUX,AUX,,function_word,is,ist,s1033007-en-p0002,exploration
+s1015556,VERB,VERB,,verb_phrase,following,folgenden,s1015556-en-p0005,exploration
+s1022762,NOUN,NOUN,,content_word,vitamins,Vitamine,s1022762-en-p0003,development
+s989042,NOUN,DET NOUN,,noun_phrase,the author,der autor,s989042-en-p0004,development
+s654633,ADJ,ADJ,,content_word,vaginal,vaginaler,s654633-en-p0004,exploration
+s1055889,NOUN,NOUN NOUN,,noun_phrase,endocrinology clinic,endokrinologische klinik,s1055889-en-p0004,development
+s888911,DET,DET,,function_word,what,Welches,s888911-en-p0001,exploration
+s539957,AUX,AUX,,function_word,was,war,s539957-en-p0001,development
+s1087185,NOUN,DET NOUN,,noun_phrase,the advantage,die Vorteile,s1087185-en-p0004,confirmation
+s1082779,DET,DET,,function_word,the,das,s1082779-en-p0003,exploration
+s1101503,VERB,VERB,,verb_phrase,taste,Geschmack,s1101503-en-p0005,development
+s852037,NOUN,NOUN,,content_word,type,Art,s852037-en-p0005,confirmation
+s952378,NOUN,DET ADJ NOUN,,noun_phrase,the best time,die beste zeit,s952378-en-p0004,exploration
+s226509,SCONJ,SCONJ,,function_word,how,Wie,s226509-en-p0001,development
+s887392,NOUN,PRON NOUN,,noun_phrase,what plants,welche Pflanzen,s887392-en-p0002,confirmation
+s1095641,NOUN,SCONJ ADJ NOUN,,noun_phrase,how much money,wie viel geld,s1095641-en-p0002,development
+s1071198,AUX,AUX,,function_word,is,ist,s1071198-en-p0002,development
+s282397,NOUN,SCONJ ADJ NOUN,,noun_phrase,how many digits,wie viele Stellen,s282397-en-p0002,exploration
+s968560,SCONJ,SCONJ,,function_word,where,wo,s968560-en-p0001,confirmation
+s611271,NOUN,NOUN,,content_word,county,​​kreis,s611271-en-p0003,exploration
+s682365,AUX,AUX,,function_word,is,ist,s682365-en-p0002,confirmation
+s1096533,ADJ,ADJ,,content_word,average,durchschnittlicher,s1096533-en-p0001,exploration
+s814699,NOUN,DET NOUN,,noun_phrase,the definition,die Definition,s814699-en-p0004,exploration
+s139090,ADP,ADP,,function_word,of,von,s139090-en-p0002,confirmation
+s232703,ADV,ADV,,content_word,far,weit,s232703-en-p0002,confirmation
+s559507,NOUN,ADJ NOUN NOUN,,noun_phrase,good leadership skills,gute Führungsqualitäten,s559507-en-p0004,exploration
+s635497,SCONJ,SCONJ,,function_word,after,nach,s635497-en-p0005,exploration
+s1086224,VERB,VERB,,content_word,causes,verursacht,s1086224-en-p0002,exploration
+s436091,NOUN,ADJ NOUN,,noun_phrase,largest cathedral,größte Kathedrale,s436091-en-p0002,exploration
+s133977,ADP,ADP,,function_word,of,von,s133977-en-p0002,exploration
+s1086241,ADP,ADP,,function_word,on,auf,s1086241-en-p0006,exploration
+s931726,NOUN,NOUN,,content_word,difference,Unterschied,s931726-en-p0005,development
+s680951,NOUN,DET ADJ NOUN,,noun_phrase,a descendant selector,ein Nachkommenselektor,s680951-en-p0004,development
+s1097093,ADP,ADP,,function_word,per,pro,s1097093-en-p0005,development
+s281270,ADJ,ADJ,,content_word,many,viele,s281270-en-p0003,exploration
+s608323,NOUN,PRON NOUN,,noun_phrase,what county,welchem ​​Landkreis,s608323-en-p0002,confirmation
+s1035719,ADP,ADP,,function_word,of,von,s1035719-en-p0004,confirmation
+s820027,NOUN,DET NOUN NOUN,,noun_phrase,the electron donor,der Elektronendonor,s820027-en-p0004,exploration
+s458064,ADV,ADV,,content_word,most,meisten,s458064-en-p0001,confirmation
+s408419,ADV,ADV,,content_word,disorderly,ordnungswidriges,s408419-en-p0003,exploration
+s14947,PROPN,PROPN PROPN,,noun_phrase,airport code,Flughafencode,s14947-en-p0002,exploration
+s1010048,NOUN,NOUN,,content_word,years,Jahren,s1010048-en-p0002,confirmation
+s913579,NOUN,DET NOUN,,noun_phrase,what type,Welche Art,s913579-en-p0002,exploration
+s825954,NOUN,NOUN,,content_word,indication,Indikation,s825954-en-p0005,confirmation
+s178468,NOUN,DET ADJ NOUN,,noun_phrase,the circulatory system,das Kreislaufsystem,s178468-en-p0008,exploration
+s1092858,ADJ,ADJ,,content_word,medical,medizinische,s1092858-en-p0001,development
+s1024034,NOUN,DET NOUN,,noun_phrase,the bantu,die bantu,s1024034-en-p0004,exploration
+s186727,NOUN,NOUN,,content_word,season,Staffel,s186727-en-p0003,development
+s201366,NOUN,DET NOUN NOUN,,noun_phrase,the hotstepper song,der Hotstepper-Song,s201366-en-p0005,development
+s321363,ADJ,ADJ,,content_word,much,viel,s321363-en-p0002,exploration
+s874914,NOUN,DET NOUN,,noun_phrase,a drink,einen Drink,s874914-en-p0004,exploration
+s587674,VERB,VERB,,content_word,causes,verursacht,s587674-en-p0003,exploration
+s405310,NOUN,DET ADJ NOUN,,noun_phrase,a primary cancer,ein primärer Krebs,s405310-en-p0008,exploration
+s508104,NOUN,NOUN NOUN,,noun_phrase,liver distress,Leberbeschwerden,s508104-en-p0004,confirmation
+s212303,NOUN,NOUN,,content_word,days,tage,s212303-en-p0003,exploration
+s1082384,ADJ,ADJ,,content_word,white,weiße,s1082384-en-p0003,confirmation
+s1062784,NOUN,DET ADJ NOUN,,noun_phrase,an insta pot,ein Insta-Pot,s1062784-en-p0004,exploration
+s36965,ADJ,ADJ,,content_word,average,durchschnittliches,s36965-en-p0001,exploration
+s73257,NOUN,ADJ NOUN,,noun_phrase,low sodium,niedrigem Natriumgehalt,s73257-en-p0007,confirmation
+s186390,VERB,VERB,,content_word,fenugreek,Bockshornklee,s186390-en-p0001,exploration
+s81075,NOUN,DET NOUN,,noun_phrase,a color,einer farbe,s81075-en-p0007,confirmation
+s1031502,NOUN,NOUN,,content_word,temperature,Temperatur,s1031502-en-p0005,exploration
+s156688,NOUN,DET NOUN,,noun_phrase,the membrane,die Membran,s156688-en-p0006,exploration
+s1070361,NOUN,NOUN,,content_word,government,Regierung,s1070361-en-p0003,exploration
+s26334,NOUN,PRON NOUN,,noun_phrase,your age,dein alter,s26334-en-p0006,exploration
+s588122,VERB,VERB,,content_word,causes,verursacht,s588122-en-p0002,confirmation
+s329901,ADJ,ADJ,,content_word,much,viel,s329901-en-p0003,confirmation
+s1094141,NOUN,DET NOUN,,noun_phrase,the liver,der Leber,s1094141-en-p0007,exploration
+s1095085,ADJ,ADJ,,content_word,productive,ertragreich,s1095085-en-p0002,confirmation
+s792977,PRON,PRON,,noun_phrase,what,was,s792977-en-p0001,development
+s467274,VERB,VERB,,content_word,elbow,Ellenbogen,s467274-en-p0004,confirmation
+s450681,NOUN,NOUN,,noun_phrase,disease,Krankheit,s450681-en-p0002,exploration
+s1058141,VERB,VERB,,content_word,conjugated,konjugiert,s1058141-en-p0004,development
+s22882,ADJ,ADJ,,content_word,contagious,ansteckend,s22882-en-p0003,exploration
+s1091473,NOUN,NOUN,,noun_phrase,population,Bevölkerung,s1091473-en-p0001,development
+s1002148,VERB,VERB,,content_word,begin,beginnen,s1002148-en-p0005,confirmation
+s680250,PRON,PRON,,noun_phrase,what,was,s680250-en-p0001,confirmation
+s1086354,PRON,PRON,,noun_phrase,what,Was,s1086354-en-p0001,exploration
+s1050695,PROPN,PROPN,,content_word,motor,motorische,s1050695-en-p0003,development
+s1084624,PRON,PRON,,noun_phrase,what,was,s1084624-en-p0001,confirmation
+s615383,NOUN,NOUN,,content_word,agency,Auskunftei,s615383-en-p0005,exploration
+s72613,NOUN,NOUN,,noun_phrase,prednisone,Prednison,s72613-en-p0003,exploration
+s448745,NOUN,NOUN,,content_word,name,Namens,s448745-en-p0003,confirmation
+s1083401,PRON,PRON,,noun_phrase,what,was,s1083401-en-p0001,confirmation
+s448630,NOUN,NOUN,,content_word,name,Namens,s448630-en-p0003,development
+s588627,PRON,PRON,,noun_phrase,what,was,s588627-en-p0001,development
+s1099855,NOUN,NOUN,,content_word,population,Bevölkerung,s1099855-en-p0004,exploration
+s589777,PRON,PRON,,noun_phrase,what,was,s589777-en-p0001,confirmation
+s994830,VERB,VERB,,content_word,contain,enthalten,s994830-en-p0003,exploration
+s244821,NOUN,NOUN,,noun_phrase,dogs,hunde,s244821-en-p0004,development
+s155041,VERB,VERB,,content_word,contain,enthalten,s155041-en-p0004,exploration
+s1000030,NOUN,NOUN,,noun_phrase,formation,Bildung,s1000030-en-p0006,development
+s313262,NOUN,NOUN,,noun_phrase,braces,eine zahnspange,s313262-en-p0004,development
+s694560,ADJ,ADJ,,content_word,ancient,antiken,s694560-en-p0007,development
+s132639,NOUN,NOUN,,noun_phrase,attorney,Anwalt,s132639-en-p0003,confirmation
+s1101661,ADJ,ADJ,,content_word,average,Durchschnittliche,s1101661-en-p0004,exploration
+s992363,NOUN,NOUN,,noun_phrase,quakers,Quäker,s992363-en-p0003,development
+s917825,NOUN,NOUN,,content_word,crime,Verbrechen,s917825-en-p0009,exploration
+s171370,NOUN,NOUN,,noun_phrase,calories,kalorien,s171370-en-p0005,exploration
+s420980,ADJ,ADJ,,content_word,hereditary,erblich,s420980-en-p0006,exploration
+s868953,NOUN,NOUN,,content_word,thumb,daumen,s868953-en-p0009,confirmation
+s490903,ADJ,ADJ,,content_word,tall,groß,s490903-en-p0005,development
+s1090961,NOUN,NOUN,,content_word,price,Preis,s1090961-en-p0007,exploration
+s1083341,VERB,VERB,,content_word,mean,bedeutet,s1083341-en-p0006,exploration
+s746065,VERB,VERB,,content_word,used,verwendet,s746065-en-p0005,confirmation
+s1006459,NOUN,NOUN,,content_word,state,staat,s1006459-en-p0007,exploration
+s156251,NOUN,NOUN,,content_word,feathers,Federn,s156251-en-p0007,confirmation
+s1096463,ADJ,ADJ,,content_word,many,viele,s1096463-en-p0003,exploration
+s593792,NOUN,PRON NOUN,,noun_phrase,your baby,Ihrem Baby,s593792-en-p0004,exploration
+s1096493,SCONJ,SCONJ,,function_word,how,Wie,s1096493-en-p0001,confirmation
+s417404,VERB,PROPN PROPN VERB,,verb_phrase,marlo thomas died,marlo thomas gestorben,s417404-en-p0004,exploration
+s1101806,ADJ,ADJ,,content_word,essential,ätherisches,s1101806-en-p0002,development
+s91722,NOUN,NOUN NOUN,,noun_phrase,child support,Kindesunterhalt,s91722-en-p0002,exploration
+s1065494,AUX,AUX,,function_word,is,ist,s1065494-en-p0002,exploration
+s323592,VERB,NOUN VERB PROPN,,verb_phrase,unemployment benefits massachusetts,arbeitslosengeld massachusetts,s323592-en-p0005,exploration
+s547139,ADJ,ADJ,DATE,named_entity,weekly,wöchentlicher,s547139-en-p0001,exploration
+s1046750,VERB,VERB,,content_word,played,gespielt,s1046750-en-p0003,development
+s480932,ADP,ADP,,function_word,of,von,s480932-en-p0002,development
+s872655,PROPN,PROPN,GPE,named_entity,jamaica,Jamaika,s872655-en-p0005,confirmation
+s1095631,ADJ,ADJ,,content_word,much,viel,s1095631-en-p0003,exploration
+s994918,NOUN,DET PROPN NOUN,,noun_phrase,the caymen islands,die caymeninseln,s994918-en-p0004,confirmation
+s70787,VERB,VERB,,verb_phrase,lice,Läuse,s70787-en-p0002,development
+s270520,ADJ,ADJ,,content_word,long,lange,s270520-en-p0002,development
+s1051571,PROPN,PROPN PROPN PROPN,,noun_phrase,marilyn manson music,Marilyn Manson Musik,s1051571-en-p0005,exploration
+s992340,AUX,AUX,,function_word,is,ist,s992340-en-p0002,exploration
+s574051,VERB,VERB,,verb_phrase,subordinating,untergeordneten,s574051-en-p0005,confirmation
+s1003875,PROPN,PROPN,,content_word,mediterranean,mediterrane,s1003875-en-p0005,exploration
+s1019724,NOUN,PRON NOUN,,noun_phrase,what stores,Welche Geschäfte,s1019724-en-p0002,development
+s1096257,SCONJ,SCONJ,,function_word,how,Wie,s1096257-en-p0001,development
+s976941,NOUN,ADJ ADJ NOUN,,noun_phrase,ansilvund burial chambers,ansilvund begräbniskammern,s976941-en-p0004,confirmation
+s149221,ADP,ADP,,function_word,between,zwischen,s149221-en-p0002,exploration
+s1001454,ADJ,ADJ,,content_word,synaptic,synaptische,s1001454-en-p0004,confirmation
+s839528,NOUN,DET NOUN,,noun_phrase,the plural,der Plural,s839528-en-p0004,development
+s1042626,AUX,AUX,,function_word,is,ist,s1042626-en-p0002,development
+s329369,ADJ,ADJ,,content_word,much,viel,s329369-en-p0002,exploration
+s568526,NOUN,DET NOUN NOUN,,noun_phrase,the core measures,die Kernmaßnahmen,s568526-en-p0004,exploration
+s1101674,ADP,ADP,,function_word,of,an,s1101674-en-p0002,confirmation
+s954711,VERB,VERB,,verb_phrase,sutures,nähte,s954711-en-p0004,development
+s300246,ADJ,ADJ,,content_word,many,viele,s300246-en-p0003,exploration
+s729173,NOUN,ADJ NOUN,,noun_phrase,cerebral cavernoma,zerebrales kavernom,s729173-en-p0004,confirmation
+s77323,AUX,AUX,,function_word,can,Kannst,s77323-en-p0001,exploration
+s896479,DET,DET,,function_word,what,Welches,s896479-en-p0001,development
+s1056482,ADJ,ADJ,,content_word,last,letzte,s1056482-en-p0005,confirmation
+s985304,NOUN,ADJ NOUN,,noun_phrase,whole foods,Vollwertkost,s985304-en-p0002,exploration
+s1056159,AUX,AUX,,function_word,is,ist,s1056159-en-p0002,confirmation
+s1094693,VERB,VERB,,verb_phrase,signed,signiert,s1094693-en-p0005,exploration
+s389385,NOUN,ADJ NOUN,,noun_phrase,human symptoms,menschliche Symptome,s389385-en-p0002,confirmation
+s869035,NOUN,NOUN,,content_word,kind,Art,s869035-en-p0003,confirmation
+s741970,NOUN,ADJ NOUN,,noun_phrase,dynamic resolution,dynamische Auflösung,s741970-en-p0004,exploration
+s399364,AUX,AUX,,function_word,is,ist,s399364-en-p0001,exploration
+s1020376,NOUN,NOUN,,content_word,size,Größe,s1020376-en-p0003,confirmation
+s1005500,NOUN,DET NOUN,,noun_phrase,the organs,die Organe,s1005500-en-p0004,exploration
+s1049200,VERB,VERB,,content_word,recorded,aufgenommen,s1049200-en-p0003,confirmation
+s1095437,NOUN,SCONJ ADJ NOUN,,noun_phrase,how much time,wie viel Zeit,s1095437-en-p0002,exploration
+s904727,NOUN,DET NOUN,,noun_phrase,what time,Wann,s904727-en-p0002,exploration
+s988742,AUX,AUX,,function_word,is,ist,s988742-en-p0002,exploration
+s1047662,ADJ,ADJ,,content_word,psychic,psychische,s1047662-en-p0003,development
+s1028098,NOUN,DET NOUN,,noun_phrase,what islands,Welche Inseln,s1028098-en-p0002,exploration
+s344400,SCONJ,SCONJ,,function_word,how,wie,s344400-en-p0001,development
+s887395,NOUN,NOUN,,content_word,plants,Pflanzen,s887395-en-p0003,confirmation
+s348994,NOUN,DET NOUN,,noun_phrase,the color,die Farbe,s348994-en-p0005,development
+s68095,AUX,AUX,,function_word,can,können,s68095-en-p0001,exploration
+s540456,VERB,VERB,,content_word,based,basierend,s540456-en-p0003,confirmation
+s997122,NOUN,DET ADJ NOUN,,noun_phrase,the purple wall,die lila wand,s997122-en-p0004,confirmation
+s660479,PRON,PRON,,function_word,what,Welche,s660479-en-p0001,exploration
+s691507,NOUN,DET ADJ NOUN,,noun_phrase,a montadale sheep,ein Montadale-Schaf,s691507-en-p0004,exploration
+s172787,DET,DET,,function_word,the,der,s172787-en-p0002,confirmation
+s658667,NOUN,NOUN,,content_word,exercises,Übungen,s658667-en-p0003,exploration
+s995526,SCONJ,SCONJ,,function_word,where,wo,s995526-en-p0001,confirmation
+s36025,ADJ,ADJ,,content_word,average,durchschnittliche,s36025-en-p0001,exploration
+s766238,NOUN,PROPN NOUN,,noun_phrase,lisa nationality,lisa nationalität,s766238-en-p0004,exploration
+s1087042,AUX,AUX,,function_word,are,sind,s1087042-en-p0002,exploration
+s240584,ADV,ADV,,content_word,long,lange,s240584-en-p0002,confirmation
+s1054339,NOUN,NOUN NOUN,,noun_phrase,growth objective,Wachstumsziel,s1054339-en-p0004,development
+s1051372,ADP,ADP,,function_word,for,für,s1051372-en-p0002,development
+s401287,NOUN,NOUN,,content_word,prescription,Rezept,s401287-en-p0005,exploration
+s995787,ADP,ADP,,function_word,in,auf,s995787-en-p0007,exploration
+s1009668,NOUN,NOUN,,content_word,folate,Folat,s1009668-en-p0003,exploration
+s574002,NOUN,DET NOUN NOUN,,noun_phrase,the stress hormones,die Stresshormone,s574002-en-p0004,exploration
+s1051808,AUX,AUX,,function_word,is,ist,s1051808-en-p0002,development
+s596130,NOUN,NOUN,,content_word,city,Stadt,s596130-en-p0003,confirmation
+s1062744,NOUN,DET NOUN CCONJ NOUN NOUN,,noun_phrase,an irr or hurdle rate,eine Irr- oder Hurdle-Rate,s1062744-en-p0004,development
+s771694,AUX,AUX,,function_word,is,ist,s771694-en-p0002,development
+s394095,NOUN,DET NOUN,,noun_phrase,what environment,welcher Umgebung,s394095-en-p0003,exploration
+s153981,ADP,ADP,,function_word,to,nach,s153981-en-p0004,confirmation
+s613852,NOUN,NOUN,,content_word,county,​​Landkreis,s613852-en-p0003,exploration
+s1003319,NOUN,DET ADJ NOUN,,noun_phrase,the natural radioactivity,die natürliche Radioaktivität,s1003319-en-p0004,exploration
+s1063607,SCONJ,SCONJ,,function_word,how,wie,s1063607-en-p0005,exploration
+s985461,VERB,VERB,,content_word,wrote,geschrieben,s985461-en-p0002,confirmation
+s1073801,NOUN,DET NOUN,,noun_phrase,a example,ein Beispiel,s1073801-en-p0004,development
+s1046952,ADP,ADP,,function_word,on,im,s1046952-en-p0004,exploration
+s202954,ADJ,ADJ,,content_word,highest,höchstes,s202954-en-p0001,exploration
+s580450,NOUN,PRON NOUN,,noun_phrase,what cable,Welches Kabel,s580450-en-p0002,exploration
+s735384,ADP,ADP,,function_word,for,für,s735384-en-p0004,confirmation
+s576195,ADJ,ADJ,,content_word,trigonometric,trigonometrische,s576195-en-p0003,exploration
+s449442,NOUN,DET ADJ NOUN NOUN,,noun_phrase,the indian name parth,des indischen Namens parth,s449442-en-p0004,confirmation
+s1092952,ADP,ADP,,function_word,of,von,s1092952-en-p0002,development
+s260762,ADV,ADV,,content_word,long,lange,s260762-en-p0002,exploration
+s105709,NOUN,PROPN NOUN,,noun_phrase,nbcot exam,nbcot-Prüfung,s105709-en-p0004,exploration
+s584569,VERB,VERB,,content_word,causes,verursacht,s584569-en-p0002,confirmation
+s289812,NOUN,DET NOUN NOUN,,noun_phrase,a nickel coin,eine nickelmünze,s289812-en-p0006,exploration
+s536654,ADJ,ADJ,,content_word,vestibular,vestibuläre,s536654-en-p0001,confirmation
+s991064,PROPN,PROPN PROPN,,noun_phrase,provo river,provo fluss,s991064-en-p0004,development
+s1037341,ADP,ADP,,function_word,of,von,s1037341-en-p0004,confirmation
+s202081,ADJ,ADJ,,content_word,highest,höchste,s202081-en-p0001,exploration
+s1059698,NOUN,ADJ NOUN,,noun_phrase,dental implants,Zahnimplantaten,s1059698-en-p0006,confirmation
+s341736,ADJ,ADJ,,content_word,tall,groß,s341736-en-p0002,exploration
+s555850,NOUN,NOUN NOUN,,noun_phrase,broker services,Maklerdienste,s555850-en-p0004,exploration
+s1060881,ADJ,ADJ,,content_word,average,durchschnittliche,s1060881-en-p0003,development
+s814282,NOUN,DET NOUN,,noun_phrase,the ddc,die ddc,s814282-en-p0004,development
+s244092,ADV,ADV,,content_word,long,lange,s244092-en-p0002,exploration
+s342450,NOUN,NOUN NOUN,,noun_phrase,incorporation costs,Gründungskosten,s342450-en-p0006,exploration
+s116455,NOUN,NOUN,,content_word,listening,Zuhören,s116455-en-p0003,confirmation
+s694063,NOUN,DET ADJ NOUN,,noun_phrase,a pda device,ein PDA-Gerät,s694063-en-p0004,exploration
+s1093556,ADJ,ADJ,,content_word,largest,größte,s1093556-en-p0001,exploration
+s1051279,NOUN,NOUN NOUN,,noun_phrase,medjool dates,Medjool-Datteln,s1051279-en-p0004,development
+s985275,ADJ,ADJ,,content_word,bacterial,bakterielle,s985275-en-p0003,confirmation
+s117113,NOUN,ADJ NOUN,,noun_phrase,civil war,Bürgerkriegs,s117113-en-p0008,confirmation
+s212634,ADJ,ADJ,,content_word,deep,tief,s212634-en-p0002,exploration
+s164912,NOUN,NOUN NOUN,,noun_phrase,hair color,Haarfarbe,s164912-en-p0006,exploration
+s616415,NOUN,NOUN,,content_word,date,​​datum,s616415-en-p0003,exploration
+s166625,PROPN,PROPN PROPN,,noun_phrase,leaky gut,undichter Darm,s166625-en-p0006,exploration
+s1025270,NOUN,NOUN,,content_word,mammals,säugetiere,s1025270-en-p0004,development
+s171691,NOUN,DET NOUN,,noun_phrase,a capsule,eine Kapsel,s171691-en-p0007,confirmation
+s542431,VERB,VERB,,content_word,stop,stoppen,s542431-en-p0003,confirmation
+s590945,PRON,PRON,,noun_phrase,what,Was,s590945-en-p0001,exploration
+s1094275,NOUN,NOUN,,content_word,boulder,Felsbrocken,s1094275-en-p0004,confirmation
+s990938,PRON,PRON,,noun_phrase,who,wer,s990938-en-p0001,exploration
+s624143,PRON,PRON,,noun_phrase,what,Was,s624143-en-p0001,confirmation
+s648119,PRON,PRON,,noun_phrase,what,was,s648119-en-p0001,confirmation
+s196963,NOUN,NOUN,,content_word,meaning,Bedeutung,s196963-en-p0004,development
+s556217,NOUN,NOUN,,noun_phrase,causes,Ursachen,s556217-en-p0003,confirmation
+s822649,PRON,PRON,,noun_phrase,what,Welche,s822649-en-p0001,exploration
+s1059646,VERB,VERB,,content_word,come,kommt,s1059646-en-p0004,confirmation
+s636949,PRON,PRON,,noun_phrase,what,was,s636949-en-p0001,exploration
+s365044,ADJ,ADJ,,content_word,calculated,berechnetes,s365044-en-p0006,exploration
+s591898,PRON,PRON,,noun_phrase,what,was,s591898-en-p0001,exploration
+s1051339,ADJ,ADJ,,content_word,medical,medizinisches,s1051339-en-p0003,confirmation
+s698828,PRON,PRON,,noun_phrase,what,was,s698828-en-p0001,exploration
+s1057476,PRON,PRON,,noun_phrase,who,Wer,s1057476-en-p0001,exploration
+s1051902,NOUN,NOUN,,noun_phrase,lips,lippen,s1051902-en-p0003,development
+s999791,NOUN,NOUN,,noun_phrase,tulips,tulpen,s999791-en-p0004,development
+s1035278,ADJ,ADJ,,content_word,new,neue,s1035278-en-p0005,confirmation
+s772864,NOUN,NOUN,,noun_phrase,orthopedics,orthopädie,s772864-en-p0005,exploration
+s417902,NOUN,NOUN,,content_word,part,Teil,s417902-en-p0006,exploration
+s406718,NOUN,NOUN,,noun_phrase,cats,Katzen,s406718-en-p0006,confirmation
+s1100106,NOUN,NOUN,,content_word,parents,Eltern,s1100106-en-p0005,development
+s426504,ADJ,ADJ,,content_word,stronger,stärker,s426504-en-p0004,confirmation
+s1057334,NOUN,NOUN,,content_word,custom,kundenspezifische,s1057334-en-p0003,development
+s225499,ADV,ADV,,content_word,internally,intern,s225499-en-p0006,confirmation
+s1083293,VERB,VERB,,content_word,do,macht,s1083293-en-p0006,development
+s633375,VERB,VERB,,content_word,mean,bedeutet,s633375-en-p0004,confirmation
+s646179,VERB,VERB,,content_word,mean,bedeutet,s646179-en-p0006,exploration
+s770233,ADJ,ADJ,,content_word,mechanical,mechanische,s770233-en-p0003,confirmation
+s1027812,NOUN,DET NOUN,,noun_phrase,what kind,Welche Art,s1027812-en-p0002,exploration
+s902855,DET,DET,,function_word,what,welche,s902855-en-p0001,exploration
+s1034136,NOUN,DET ADJ NOUN NOUN NOUN,,noun_phrase,the priceline customer service number,die Priceline-Kundendienstnummer,s1034136-en-p0004,exploration
+s1079340,ADP,ADP,,function_word,during,bei,s1079340-en-p0003,exploration
+s592192,VERB,VERB,,content_word,causes,verursacht,s592192-en-p0003,exploration
+s651187,NOUN,DET NOUN NOUN,,noun_phrase,the name brunhilde,der name brunhilde,s651187-en-p0004,exploration
+s1035228,AUX,AUX,,function_word,is,ist,s1035228-en-p0003,exploration
+s573899,NOUN,DET NOUN,,noun_phrase,the steelers,die Steelers,s573899-en-p0004,development
+s65038,AUX,AUX,,function_word,can,können,s65038-en-p0001,exploration
+s220151,NOUN,NOUN NOUN,,noun_phrase,river otters,Flussotter,s220151-en-p0004,exploration
+s1085586,PRON,PRON,,function_word,what,Welche,s1085586-en-p0001,exploration
+s1085197,VERB,VERB,,content_word,covers,bedeckt,s1085197-en-p0003,exploration
+s38098,NOUN,ADJ NOUN,,noun_phrase,average kwh,durchschnittliche kwh,s38098-en-p0002,confirmation
+s986791,AUX,AUX,,function_word,was,war,s986791-en-p0002,confirmation
+s108622,PROPN,PROPN,,content_word,cost,Kosten,s108622-en-p0001,confirmation
+s876924,VERB,VERB,,content_word,means,bedeutet,s876924-en-p0003,exploration
+s362845,NOUN,NOUN NOUN,,noun_phrase,student loans,Studiendarlehen,s362845-en-p0005,exploration
+s610425,NOUN,PRON NOUN,,noun_phrase,what county,welcher Grafschaft,s610425-en-p0002,exploration
+s1019200,PRON,PRON,,function_word,what,welche,s1019200-en-p0001,development
+s1093875,NOUN,DET NOUN,,noun_phrase,a place,einen Ort,s1093875-en-p0004,exploration
+s731736,AUX,AUX,,function_word,is,ist,s731736-en-p0002,exploration
+s564668,AUX,AUX,,function_word,are,sind,s564668-en-p0002,exploration
+s597384,NOUN,NOUN,,content_word,color,farbe,s597384-en-p0004,development
+s1081321,NOUN,NOUN NOUN,,noun_phrase,yeast symptoms,Hefesymptome,s1081321-en-p0002,exploration
+s1000000,SCONJ,SCONJ,,function_word,where,wo,s1000000-en-p0001,exploration
+s1046648,VERB,VERB,,content_word,played,spielte,s1046648-en-p0002,development
+s844390,NOUN,DET NOUN,,noun_phrase,the ring,der Ring,s844390-en-p0004,exploration
+s1017204,ADP,ADP,,function_word,with,mit,s1017204-en-p0004,exploration
+s1030271,NOUN,NOUN,,content_word,weather,wetter,s1030271-en-p0005,exploration
+s616447,NOUN,PRON NOUN,,noun_phrase,what dates,welche daten,s616447-en-p0002,confirmation
+s766804,NOUN,ADJ NOUN NOUN,,noun_phrase,long term effect,Langzeitwirkung,s766804-en-p0004,development
+s987230,VERB,VERB,,content_word,sings,singt,s987230-en-p0003,exploration
+s745746,AUX,AUX,,function_word,is,wird,s745746-en-p0002,exploration
+s538340,ADJ,ADJ,,content_word,voluntary,freiwillige,s538340-en-p0001,exploration
+s1011248,NOUN,DET NOUN,,noun_phrase,what wheel,Welches Rad,s1011248-en-p0002,exploration
+s24441,AUX,AUX,,function_word,are,sind,s24441-en-p0001,development
+s1099284,ADJ,ADJ,,content_word,scientific,wissenschaftliche,s1099284-en-p0005,exploration
+s1010700,NOUN,DET NOUN,,noun_phrase,which hotel,welches hotel,s1010700-en-p0002,exploration
+s403793,AUX,AUX,,function_word,is,ist,s403793-en-p0001,confirmation
+s1099653,ADJ,ADJ,,content_word,big,groß,s1099653-en-p0002,exploration
+s140367,NOUN,NOUN NOUN,,noun_phrase,degenerate matter,entartete Materie,s140367-en-p0002,exploration
+s277701,ADJ,ADJ,,content_word,many,viele,s277701-en-p0003,exploration
+s1063758,ADP,ADP,,function_word,in,im,s1063758-en-p0002,exploration
+s803599,NOUN,NOUN,,content_word,mascot,Maskottchen,s803599-en-p0005,confirmation
+s693447,NOUN,DET NOUN NOUN,,noun_phrase,a ozone alert,ein ozonalarm,s693447-en-p0004,exploration
+s134239,ADP,ADP,,function_word,of,des,s134239-en-p0002,confirmation
+s627085,ADP,ADP,,function_word,for,für,s627085-en-p0005,exploration
+s1097999,ADV,ADV,,content_word,long,lange,s1097999-en-p0002,confirmation
+s1008911,NOUN,DET NOUN NOUN,,noun_phrase,the name blackburn,der Name Blackburn,s1008911-en-p0008,development
+s1078752,ADP,ADP,,function_word,of,von,s1078752-en-p0004,exploration
+s678176,NOUN,NOUN,,content_word,colonel,oberst,s678176-en-p0005,development
+s995443,NOUN,DET PROPN NOUN,,noun_phrase,the enzyme lipase,das enzym lipase,s995443-en-p0004,exploration
+s634412,ADP,ADP,,function_word,in,bei,s634412-en-p0007,exploration
+s687632,AUX,AUX,,function_word,is,ist,s687632-en-p0002,confirmation
+s800243,AUX,AUX,,function_word,is,ist,s800243-en-p0002,exploration
+s1070452,NOUN,DET NOUN NOUN,,noun_phrase,a mimo receiver,ein Mimo-Empfänger,s1070452-en-p0004,exploration
+s148564,CCONJ,CCONJ,,function_word,and,und,s148564-en-p0004,confirmation
+s1090841,ADP,ADP,,function_word,of,von,s1090841-en-p0004,exploration
+s909273,NOUN,NOUN,,content_word,trees,Bäume,s909273-en-p0004,confirmation
+s1089688,ADJ,ADJ,,content_word,transformational,transformativen,s1089688-en-p0003,development
+s185299,ADJ,ADJ,,content_word,fastest,schnellster,s185299-en-p0001,confirmation
+s400692,ADJ,ADJ,,content_word,presynaptic,präsynaptisches,s400692-en-p0005,exploration
+s1081086,NOUN,NOUN,,content_word,food,Essen,s1081086-en-p0003,development
+s473935,ADJ,ADJ,,content_word,personal,persönlichem,s473935-en-p0001,development
+s884722,NOUN,NOUN,,content_word,part,Teil,s884722-en-p0003,confirmation
+s715588,NOUN,NOUN,,content_word,interlude,zwischenspiel,s715588-en-p0005,exploration
+s1101531,NOUN,NOUN,,content_word,goal,Ziel,s1101531-en-p0005,confirmation
+s73853,VERB,AUX VERB,,verb_phrase,can stdev,kann stdev,s73853-en-p0002,exploration
+s39360,ADJ,ADJ,,content_word,average,durchschnittliches,s39360-en-p0001,exploration
+s522953,VERB,VERB ADP ADJ NOUN,,verb_phrase,killed in civil war,im Bürgerkrieg getöteten,s522953-en-p0005,exploration
+s527769,VERB,VERB,,verb_phrase,flowering,blühenden,s527769-en-p0003,exploration
+s272815,VERB,VERB,,verb_phrase,boiled,gekochte,s272815-en-p0004,confirmation
+s1046463,AUX,AUX,,function_word,is,ist,s1046463-en-p0002,exploration
+s47741,VERB,VERB,,content_word,cost,Kosten,s47741-en-p0003,exploration
+s669800,NOUN,NOUN,,content_word,hours,Stunden,s669800-en-p0004,exploration
+s576601,ADJ,ADJ,,content_word,upright,aufrechte,s576601-en-p0003,exploration
+s1045203,NOUN,PROPN PROPN PROPN NOUN,,noun_phrase,cnn cable news network,cnn-kabelnachrichtennetzwerk,s1045203-en-p0004,development
+s754166,AUX,AUX,,function_word,is,ist,s754166-en-p0002,exploration
+s1064808,AUX,AUX,,function_word,is,ist,s1064808-en-p0002,development
+s696918,AUX,AUX,,function_word,is,ist,s696918-en-p0002,exploration
+s708438,AUX,AUX,,function_word,is,ist,s708438-en-p0002,confirmation
+s873886,NOUN,DET NOUN,,noun_phrase,what level,welchem ​​niveau,s873886-en-p0002,exploration
+s276329,ADJ,ADJ,,content_word,many,viele,s276329-en-p0003,confirmation
+s79698,NOUN,DET NOUN,,noun_phrase,the alcohol,den alkohol,s79698-en-p0005,exploration
+s1004167,NOUN,ADJ NOUN,,noun_phrase,dula birthday,dula geburtstag,s1004167-en-p0004,exploration
+s1059077,ADJ,ADJ,,content_word,composite,zusammengesetzte,s1059077-en-p0001,exploration
+s222954,NOUN,NOUN NOUN,,noun_phrase,pool water,Poolwasser,s222954-en-p0008,exploration
+s1086628,PRON,PRON,,noun_phrase,what,was,s1086628-en-p0001,confirmation
+s1042676,PRON,PRON,,noun_phrase,who,wer,s1042676-en-p0001,confirmation
+s1097508,ADJ,ADJ,,content_word,many,viele,s1097508-en-p0003,exploration
+s658498,PRON,PRON,,noun_phrase,what,welcher,s658498-en-p0001,exploration
+s1045229,PRON,PRON,,noun_phrase,what,was,s1045229-en-p0001,exploration
+s1060040,PRON,PRON,,noun_phrase,what,was,s1060040-en-p0001,exploration
+s275534,ADJ,ADJ,,content_word,many,viele,s275534-en-p0003,exploration
+s825147,PRON,PRON,,noun_phrase,what,Welches,s825147-en-p0001,confirmation
+s1088138,NOUN,NOUN,,noun_phrase,weather,wetter,s1088138-en-p0001,confirmation
+s755275,PRON,PRON,,noun_phrase,what,Was,s755275-en-p0001,development
+s989831,PRON,PRON,,noun_phrase,who,wer,s989831-en-p0001,development
+s295406,ADJ,ADJ,,content_word,many,viele,s295406-en-p0003,confirmation
+s1049791,PRON,PRON,,noun_phrase,what,was,s1049791-en-p0001,confirmation
+s1101761,NOUN,NOUN,,content_word,medication,Medikament,s1101761-en-p0005,development
+s990763,PRON,PRON,,noun_phrase,who,wer,s990763-en-p0001,confirmation
+s229325,NOUN,NOUN,,noun_phrase,employers,Arbeitgeber,s229325-en-p0003,exploration
+s833268,NOUN,NOUN,,content_word,cost,kosten,s833268-en-p0006,exploration
+s86094,NOUN,NOUN,,noun_phrase,drugs,Drogen,s86094-en-p0003,exploration
+s1089121,NOUN,NOUN,,noun_phrase,canadians,Kanadier,s1089121-en-p0006,development
+s243416,PRON,PRON,,noun_phrase,you,Sie,s243416-en-p0004,confirmation
+s181144,NOUN,NOUN,,content_word,price,Preis,s181144-en-p0004,exploration
+s575492,NOUN,NOUN,,content_word,uses,Verwendungen,s575492-en-p0005,confirmation
+s1027919,NOUN,NOUN,,content_word,idea,idee,s1027919-en-p0005,confirmation
+s1092263,NOUN,NOUN,,content_word,price,preis,s1092263-en-p0004,confirmation
+s1086565,ADJ,ADJ,,content_word,yellow,gelbe,s1086565-en-p0004,development
+s1051285,VERB,VERB,,content_word,used,angewendet,s1051285-en-p0006,exploration
+s224626,NOUN,NOUN,,content_word,treat,behandelt,s224626-en-p0006,development
+s717845,VERB,VERB,,content_word,doing,macht,s717845-en-p0006,confirmation
+s524116,ADV,ADV,,content_word,often,oft,s524116-en-p0006,confirmation

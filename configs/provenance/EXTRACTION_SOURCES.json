@@ -1,0 +1,72 @@
+[
+  {
+    "archive": "Phase2_RQ1_RQ2_Stages4_5_6_Combined_Drive.zip",
+    "member": "Phase2_RQ1_RQ2_Consolidated/01_Data/RQ1/rq1_results_with_contextual_subwords.csv",
+    "output": "rq1_with_subwords.csv",
+    "size": 3765599,
+    "sha256": "82377d328db6299be645a22037a814fcf332690792eb91665a2f8e1f5c5cc87d"
+  },
+  {
+    "archive": "Phase2_RQ1_RQ2_Stages4_5_6_Combined_Drive.zip",
+    "member": "Phase2_RQ1_RQ2_Consolidated/01_Data/RQ2/maxsim_trace.csv",
+    "output": "maxsim_trace.csv",
+    "size": 1735141,
+    "sha256": "8186b733539376104333a61de96389a8f9252073af18aa50dd7b0dc48fff3e1b"
+  },
+  {
+    "archive": "Phase2_RQ1_RQ2_Stages4_5_6_Combined_Drive.zip",
+    "member": "Phase2_RQ1_RQ2_Consolidated/01_Data/RQ2/rq2_case_selection.csv",
+    "output": "rq2_case_selection.csv",
+    "size": 40484,
+    "sha256": "d8e75d42c458aa0d7d12590de37da14ce85456af22a3207320e107b59edaa75d"
+  },
+  {
+    "archive": "Phase2_RQ1_RQ2_Stages4_5_6_Combined_Drive.zip",
+    "member": "Phase2_RQ1_RQ2_Consolidated/01_Data/RQ2/rq2_trace_fixed_document_margins_36.csv",
+    "output": "rq2_fixed_document_margins.csv",
+    "size": 13052,
+    "sha256": "84b84cb2d97dd45dc47d7e222fdf3c5301f0520a44f1ae62cd292d0c19f4fc95"
+  },
+  {
+    "archive": "Phase2_RQ1_RQ2_Stages4_5_6_Combined_Drive.zip",
+    "member": "Phase2_RQ1_RQ2_Consolidated/01_Data/RQ2/rq2_trace_score_reproduction_144.csv",
+    "output": "rq2_reproduction.csv",
+    "size": 20861,
+    "sha256": "0fd09f4b37c67f5cbce7c35d5c5a2d0651b2a3258ad2cda29943b760426d6943"
+  },
+  {
+    "archive": "Phase2_RQ1_RQ2_Stages4_5_6_Combined_Drive.zip",
+    "member": "Phase2_RQ1_RQ2_Consolidated/01_Data/Stage3_Reference/paired_metrics.csv",
+    "output": "paired_metrics.csv",
+    "size": 1679799,
+    "sha256": "53aad0bed6d387ccbad6077918bcdc5e021bc2981e881dd7b7057eb047d7c878"
+  },
+  {
+    "archive": "Phase3_G3_01_Qrel_Sensitivity_Starter.zip",
+    "member": "Phase3_Validation_Starter/02_Sensitivity/paired_metrics_three_scenarios.csv",
+    "output": "sensitivity_scenarios.csv",
+    "size": 3026296,
+    "sha256": "34ecf47267b59e255d5217e0d1dd3e93306b1b81eb713f4e596eef213611ce80"
+  },
+  {
+    "archive": "Phase3_G3_01_Qrel_Sensitivity_Starter.zip",
+    "member": "Phase3_Validation_Starter/03_Qrel_Review/review_blind_80.csv",
+    "output": "review_blind_80.csv",
+    "size": 36075,
+    "sha256": "9a79bf5b2dc1f5066bf0c8fe765f2b1d47310dc4b8d9c15c787c6d6cf1dface1"
+  },
+  {
+    "archive": "Phase3_G3_01_Qrel_Sensitivity_Starter.zip",
+    "member": "Phase3_Validation_Starter/02_Sensitivity/top1_unjudged_exposure.csv",
+    "output": "unjudged_top1.csv",
+    "size": 2062,
+    "sha256": "c32ece5d8fc02698f3eaf1b770e8c8c9cd21654a5c5561e9cbd92eab9db1e32b"
+  },
+  {
+    "archive": "Phase3_G3_01_Qrel_Sensitivity_Starter.zip",
+    "member": "Phase3_Validation_Starter/02_Sensitivity/sensitivity_summary.csv",
+    "output": "sensitivity_prior_summary.csv",
+    "size": 27583,
+    "sha256": "e56c8547975f82660f63392a42726262f8f76efb3b95464ba5626ba73949ac3e"
+  }
+]

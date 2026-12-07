@@ -1,0 +1,27 @@
+{
+  "total_reviewed": 152,
+  "distinct_seed_doc": 149,
+  "by_group_label": {
+    "G3_relevance_pilot|1": 21,
+    "G3_relevance_pilot|2": 47,
+    "G3_relevance_pilot|0": 10,
+    "G3_relevance_pilot|U": 2,
+    "RQ2_targeted|0": 18,
+    "RQ2_targeted|2": 38,
+    "RQ2_targeted|1": 14,
+    "RQ2_targeted|U": 2
+  },
+  "known_inherited_positive": 56,
+  "ai_inherited_conflicts": 7,
+  "conflicting_review_ids": [
+    "P3_QREL_073",
+    "P3_QREL_075",
+    "RQ2REV_007",
+    "RQ2REV_013",
+    "RQ2REV_033",
+    "RQ2REV_048",
+    "RQ2REV_062"
+  ],
+  "uncertain_or_partial_review_rows": 39,
+  "limitations": "single AI semantically judged each pair; no independent human consensus; no automatic relabeling of inherited qrels; no evaluation of unjudged as negative; small selected sample not representative"
+}

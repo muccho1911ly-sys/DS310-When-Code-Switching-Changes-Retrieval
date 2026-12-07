@@ -1,0 +1,163 @@
+﻿corpus,model,scenario,split,metric,n_pairs,mean_delta,ci95_lower,ci95_upper,n_positive_delta,n_negative_delta,n_zero_delta,note
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,all,delta_ndcg10,1041,-0.0005335674056241731,-0.005236734992302578,0.00419727833039987,61,71,909,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_ndcg10,728,-0.0022940925227820405,-0.007941509209064179,0.0033797087185255805,42,53,633,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,confirmation,delta_ndcg10,313,0.003561200279011378,-0.004707614540074329,0.012291133471309043,19,18,276,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top1_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,all,delta_ndcg10,1041,-0.03113800925746227,-0.03633054295610456,-0.02557693182386749,278,532,231,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_ndcg10,728,-0.03210823657746748,-0.03825677146484467,-0.025936493664519604,183,378,167,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,confirmation,delta_ndcg10,313,-0.028881378302306363,-0.03920481381868372,-0.019220887536309763,95,154,64,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,all_unjudged_pooled_top3_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,colbertv2,sparse_inherited,all,delta_ndcg10,1041,-0.10424294169883787,-0.12047468183358218,-0.08821352331371013,12,170,859,"Inherited sparse qrels, unverified"
+A,colbertv2,sparse_inherited,all,delta_rr10,1041,-0.1142323467971883,-0.13205193228428097,-0.0967923756918714,10,162,869,"Inherited sparse qrels, unverified"
+A,colbertv2,sparse_inherited,all,delta_hit10,1041,-0.06628242074927954,-0.08165225744476465,-0.05187319884726225,1,70,970,"Inherited sparse qrels, unverified"
+A,colbertv2,sparse_inherited,exploration_development,delta_ndcg10,728,-0.11230350774215789,-0.13297081905741825,-0.09136252355916373,8,122,598,"Inherited sparse qrels, unverified"
+A,colbertv2,sparse_inherited,exploration_development,delta_rr10,728,-0.12095979417407988,-0.1421505020277342,-0.09840899180184896,6,115,607,"Inherited sparse qrels, unverified"
+A,colbertv2,sparse_inherited,exploration_development,delta_hit10,728,-0.07692307692307693,-0.09618818681318682,-0.057692307692307696,1,57,670,"Inherited sparse qrels, unverified"
+A,colbertv2,sparse_inherited,confirmation,delta_ndcg10,313,-0.08549504368114784,-0.1133423642113926,-0.060933891535368476,4,48,261,"Inherited sparse qrels, unverified"
+A,colbertv2,sparse_inherited,confirmation,delta_rr10,313,-0.0985851209493382,-0.12968279324509357,-0.07001863684771034,4,47,262,"Inherited sparse qrels, unverified"
+A,colbertv2,sparse_inherited,confirmation,delta_hit10,313,-0.04153354632587859,-0.06389776357827476,-0.022364217252396165,0,13,300,"Inherited sparse qrels, unverified"
+A,colbertx,all_unjudged_pooled_top1_as_relevant,all,delta_ndcg10,1041,0.0012558972167446164,-0.0011823985607523411,0.0036494012557916826,37,33,971,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top1_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top1_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_ndcg10,728,0.00019939767560570604,-0.0027808832373956444,0.0030780954555004593,23,25,680,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top1_as_relevant,confirmation,delta_ndcg10,313,0.003713186884313711,-0.00044647542765857175,0.008395610067864556,14,8,291,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top1_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top1_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,all,delta_ndcg10,1041,-0.0031918181055169605,-0.00640926673219869,-5.4147097606358e-05,284,299,458,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_ndcg10,728,-0.00350950814890076,-0.007012410474300991,0.00024002418367447776,199,215,314,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,confirmation,delta_ndcg10,313,-0.002452909634004481,-0.00879096273705992,0.00379951626575282,85,84,144,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,all_unjudged_pooled_top3_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,colbertx,sparse_inherited,all,delta_ndcg10,1041,-0.020144851203216102,-0.028204544176349614,-0.012486782928729534,15,44,982,"Inherited sparse qrels, unverified"
+A,colbertx,sparse_inherited,all,delta_rr10,1041,-0.022006465090038577,-0.030972736837290148,-0.013514935272860348,12,41,988,"Inherited sparse qrels, unverified"
+A,colbertx,sparse_inherited,all,delta_hit10,1041,-0.013448607108549471,-0.020172910662824207,-0.0067243035542747355,0,14,1027,"Inherited sparse qrels, unverified"
+A,colbertx,sparse_inherited,exploration_development,delta_ndcg10,728,-0.022407196097270505,-0.03338477085723734,-0.012630771589610198,10,33,685,"Inherited sparse qrels, unverified"
+A,colbertx,sparse_inherited,exploration_development,delta_rr10,728,-0.02404064189778475,-0.035564222483865336,-0.01310235151753009,7,31,690,"Inherited sparse qrels, unverified"
+A,colbertx,sparse_inherited,exploration_development,delta_hit10,728,-0.016483516483516484,-0.0260989010989011,-0.008241758241758242,0,12,716,"Inherited sparse qrels, unverified"
+A,colbertx,sparse_inherited,confirmation,delta_ndcg10,313,-0.01488291164132599,-0.02736259510831497,-0.004647790245337777,5,11,297,"Inherited sparse qrels, unverified"
+A,colbertx,sparse_inherited,confirmation,delta_rr10,313,-0.017275216795983567,-0.03178229119123688,-0.005058572949946752,5,10,298,"Inherited sparse qrels, unverified"
+A,colbertx,sparse_inherited,confirmation,delta_hit10,313,-0.006389776357827476,-0.01597444089456869,0.0,0,2,311,"Inherited sparse qrels, unverified"
+A,jina,all_unjudged_pooled_top1_as_relevant,all,delta_ndcg10,1041,0.004298905506013352,0.0017478914891284373,0.007038958225089809,54,28,959,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top1_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top1_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_ndcg10,728,0.005354558463933443,0.0018848193110268367,0.008836494874728802,40,21,667,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top1_as_relevant,confirmation,delta_ndcg10,313,0.0018435848882311604,-0.0024405856112591075,0.0063311464615895185,14,7,292,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top1_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top1_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,all,delta_ndcg10,1041,-0.006841895620575473,-0.010912353434877089,-0.002965310098126259,323,372,346,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_ndcg10,728,-0.00540107577637668,-0.010400145479175362,-0.0004264125294504046,236,260,232,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,confirmation,delta_ndcg10,313,-0.010193067654366915,-0.017350663339747125,-0.003242645854800898,87,112,114,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,jina,all_unjudged_pooled_top3_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+A,jina,sparse_inherited,all,delta_ndcg10,1041,-0.019234996143269106,-0.027012479713466254,-0.011789672212641758,7,40,994,"Inherited sparse qrels, unverified"
+A,jina,sparse_inherited,all,delta_rr10,1041,-0.02281345775582087,-0.03176261378710946,-0.0138793685101322,7,38,996,"Inherited sparse qrels, unverified"
+A,jina,sparse_inherited,all,delta_hit10,1041,-0.008645533141210375,-0.01440922190201729,-0.0038424591738712775,0,9,1032,"Inherited sparse qrels, unverified"
+A,jina,sparse_inherited,exploration_development,delta_ndcg10,728,-0.02055916317112247,-0.030229316598772107,-0.01214052204200065,5,30,693,"Inherited sparse qrels, unverified"
+A,jina,sparse_inherited,exploration_development,delta_rr10,728,-0.024838108320251174,-0.036088844191522765,-0.01481010433019362,5,29,694,"Inherited sparse qrels, unverified"
+A,jina,sparse_inherited,exploration_development,delta_hit10,728,-0.008241758241758242,-0.01510989010989011,-0.0027472527472527475,0,6,722,"Inherited sparse qrels, unverified"
+A,jina,sparse_inherited,confirmation,delta_ndcg10,313,-0.016155144397974386,-0.02953370653898857,-0.004970884691230482,2,10,301,"Inherited sparse qrels, unverified"
+A,jina,sparse_inherited,confirmation,delta_rr10,313,-0.01810436634717785,-0.03248136315228967,-0.005311501597444162,2,9,302,"Inherited sparse qrels, unverified"
+A,jina,sparse_inherited,confirmation,delta_hit10,313,-0.009584664536741214,-0.022364217252396165,0.0,0,3,310,"Inherited sparse qrels, unverified"
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,all,delta_ndcg10,1041,-0.007963806806134205,-0.01384724906484501,-0.002080060912835411,107,145,789,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_ndcg10,728,-0.014710079029183799,-0.02191882293856205,-0.007164129250200562,74,119,535,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,confirmation,delta_ndcg10,313,0.00772720334843482,-0.0021767668240515957,0.017488133050716618,33,26,254,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top1_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,all,delta_ndcg10,1041,-0.03499741510944669,-0.04053115037657189,-0.029429981514632508,257,531,253,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_ndcg10,728,-0.037514279351661746,-0.044187621521050366,-0.03103380869582011,171,372,185,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,confirmation,delta_ndcg10,313,-0.029143494443847458,-0.04021049697672437,-0.01844623001673467,86,159,68,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,all_unjudged_pooled_top3_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,colbertv2,sparse_inherited,all,delta_ndcg10,1041,-0.15204028411319243,-0.1709057739654565,-0.13374778441321106,30,288,723,"Inherited sparse qrels, unverified"
+B,colbertv2,sparse_inherited,all,delta_rr10,1041,-0.16457809188356742,-0.1851481805498376,-0.1444324081698001,28,275,738,"Inherited sparse qrels, unverified"
+B,colbertv2,sparse_inherited,all,delta_hit10,1041,-0.1037463976945245,-0.12202209414024975,-0.08645533141210375,0,108,933,"Inherited sparse qrels, unverified"
+B,colbertv2,sparse_inherited,exploration_development,delta_ndcg10,728,-0.16470820027509012,-0.1892167553790699,-0.14098308251189726,24,223,481,"Inherited sparse qrels, unverified"
+B,colbertv2,sparse_inherited,exploration_development,delta_rr10,728,-0.17461898220826794,-0.20102591357055644,-0.1494665342098378,23,210,495,"Inherited sparse qrels, unverified"
+B,colbertv2,sparse_inherited,exploration_development,delta_hit10,728,-0.12087912087912088,-0.14423076923076922,-0.09752747252747253,0,88,640,"Inherited sparse qrels, unverified"
+B,colbertv2,sparse_inherited,confirmation,delta_ndcg10,313,-0.12257624907849103,-0.15537486598203412,-0.09287899649090416,6,65,242,"Inherited sparse qrels, unverified"
+B,colbertv2,sparse_inherited,confirmation,delta_rr10,313,-0.1412242000101425,-0.1771285942492013,-0.10683690222627923,5,65,243,"Inherited sparse qrels, unverified"
+B,colbertv2,sparse_inherited,confirmation,delta_hit10,313,-0.06389776357827476,-0.0926517571884984,-0.038338658146964855,0,20,293,"Inherited sparse qrels, unverified"
+B,colbertx,all_unjudged_pooled_top1_as_relevant,all,delta_ndcg10,1041,-0.002100284152375231,-0.005495197411689562,0.0011049514084791208,66,88,887,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top1_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top1_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_ndcg10,728,-0.001515014515123972,-0.005523859598893224,0.0022051887270029213,54,66,608,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top1_as_relevant,confirmation,delta_ndcg10,313,-0.0034615502735219302,-0.009609656309512235,0.002764842139011845,12,22,279,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top1_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top1_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,all,delta_ndcg10,1041,-0.0011756566464407976,-0.004230164770187664,0.002089922359075345,270,263,508,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_ndcg10,728,-0.00043302421871721964,-0.004165758980865021,0.003377836900435137,184,183,361,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,confirmation,delta_ndcg10,313,-0.0029029295134783833,-0.009068950768749556,0.0030394080636815136,86,80,147,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,all_unjudged_pooled_top3_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,colbertx,sparse_inherited,all,delta_ndcg10,1041,-0.0321355331392783,-0.042252836183633354,-0.022625498164682716,42,105,894,"Inherited sparse qrels, unverified"
+B,colbertx,sparse_inherited,all,delta_rr10,1041,-0.035825595047497064,-0.04729813747465044,-0.024864932604485915,39,98,904,"Inherited sparse qrels, unverified"
+B,colbertx,sparse_inherited,all,delta_hit10,1041,-0.022094140249759846,-0.03170028818443804,-0.012487992315081652,2,25,1014,"Inherited sparse qrels, unverified"
+B,colbertx,sparse_inherited,exploration_development,delta_ndcg10,728,-0.03331909435024269,-0.046085328226497566,-0.02130506321037938,37,82,609,"Inherited sparse qrels, unverified"
+B,colbertx,sparse_inherited,exploration_development,delta_rr10,728,-0.037967687074829934,-0.05237198565323565,-0.024371797597244053,34,76,618,"Inherited sparse qrels, unverified"
+B,colbertx,sparse_inherited,exploration_development,delta_hit10,728,-0.02197802197802198,-0.034340659340659344,-0.01098901098901099,2,18,708,"Inherited sparse qrels, unverified"
+B,colbertx,sparse_inherited,confirmation,delta_ndcg10,313,-0.029382713453712548,-0.045975714284645856,-0.014482194479064054,5,23,285,"Inherited sparse qrels, unverified"
+B,colbertx,sparse_inherited,confirmation,delta_rr10,313,-0.030843349054211672,-0.04912964653379989,-0.014589925959734289,5,22,286,"Inherited sparse qrels, unverified"
+B,colbertx,sparse_inherited,confirmation,delta_hit10,313,-0.022364217252396165,-0.038338658146964855,-0.006389776357827476,0,7,306,"Inherited sparse qrels, unverified"
+B,jina,all_unjudged_pooled_top1_as_relevant,all,delta_ndcg10,1041,0.004087714034868926,0.00028279507002396456,0.008008170271769673,106,84,851,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top1_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top1_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_ndcg10,728,0.005717935801513553,0.0010398623141664803,0.010442446106632183,88,61,579,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top1_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top1_as_relevant,confirmation,delta_ndcg10,313,0.0002960161239510758,-0.005254798723109173,0.006275576670353258,18,23,272,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top1_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top1_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,all,delta_ndcg10,1041,0.001623007025160157,-0.002393429992304882,0.0059393347340879876,345,317,379,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,all,delta_rr10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,all,delta_hit10,1041,0.0,0.0,0.0,0,0,1041,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_ndcg10,728,0.00230934467764215,-0.002640277997915387,0.007117221113820917,239,214,275,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_rr10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,exploration_development,delta_hit10,728,0.0,0.0,0.0,0,0,728,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,confirmation,delta_ndcg10,313,2.6668970825043907e-05,-0.007814706492782698,0.007708175041371738,106,103,104,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,confirmation,delta_rr10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,jina,all_unjudged_pooled_top3_as_relevant,confirmation,delta_hit10,313,0.0,0.0,0.0,0,0,313,Hypothetical pooled relevance scenario; not human gold
+B,jina,sparse_inherited,all,delta_ndcg10,1041,-0.031071198173987614,-0.04036532841321076,-0.021878306455565513,37,100,904,"Inherited sparse qrels, unverified"
+B,jina,sparse_inherited,all,delta_rr10,1041,-0.034871841788268305,-0.04614490416723846,-0.024067145830474382,36,91,914,"Inherited sparse qrels, unverified"
+B,jina,sparse_inherited,all,delta_hit10,1041,-0.01536983669548511,-0.024015369836695485,-0.007684918347742555,2,18,1021,"Inherited sparse qrels, unverified"
+B,jina,sparse_inherited,exploration_development,delta_ndcg10,728,-0.0337065048971957,-0.04580077270650107,-0.021767133018726605,34,81,613,"Inherited sparse qrels, unverified"
+B,jina,sparse_inherited,exploration_development,delta_rr10,728,-0.037316849816849816,-0.05165009593581022,-0.023506576508808663,33,75,620,"Inherited sparse qrels, unverified"
+B,jina,sparse_inherited,exploration_development,delta_hit10,728,-0.017857142857142856,-0.028846153846153848,-0.008241758241758242,2,15,711,"Inherited sparse qrels, unverified"
+B,jina,sparse_inherited,confirmation,delta_ndcg10,313,-0.02494179467719692,-0.03981399533488156,-0.01241966437935186,3,19,291,"Inherited sparse qrels, unverified"
+B,jina,sparse_inherited,confirmation,delta_rr10,313,-0.029185049951823118,-0.04611621405750799,-0.014376457984684827,3,16,294,"Inherited sparse qrels, unverified"
+B,jina,sparse_inherited,confirmation,delta_hit10,313,-0.009584664536741214,-0.022364217252396165,0.0,0,3,310,"Inherited sparse qrels, unverified"

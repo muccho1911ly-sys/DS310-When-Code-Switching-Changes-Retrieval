@@ -1,0 +1,31 @@
+{
+  "expected_6246_rq1_rows": 6246,
+  "independent_seeds": 1041,
+  "sensitivity_scenario_rows": 18738,
+  "rq2_cases": 36,
+  "rq2_trace_rows": 4608,
+  "rq2_trace_groups": 144,
+  "rq2_reproduced": 144,
+  "rq2_reproduction_checks": 144,
+  "rq2_max_reconstruction_error": 0.0063285828652333,
+  "lexical_alignment_verified_groups": 0,
+  "human_adjudicated_rows": 0,
+  "relevance_labels_created_automatically": 0,
+  "statistical_tests_posthoc": true,
+  "confirmation_previously_examined": true,
+  "random_seed": 20261119,
+  "bootstrap_replicates": 3000,
+  "signflip_replicates": 6000,
+  "limitations": [
+    "Inherited qrels sparse and not independently semantically validated",
+    "Confirmation split already observed",
+    "Most token-to-vector mappings only tentative",
+    "Unjudged competitors not proven negative",
+    "No same-language paraphrase control results"
+  ],
+  "environment": {
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8"
+  },
+  "rq1_paired_metrics_max_delta_diff_vs_original": 0.0
+}

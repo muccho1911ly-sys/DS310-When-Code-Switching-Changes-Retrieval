@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "reference_scores": [
+    23.21484375,
+    21.47265625
+  ],
+  "our_T03_scores": [
+    23.203031539916992,
+    21.470914840698242
+  ],
+  "expected_official": [
+    23.2578,
+    21.5039
+  ],
+  "source": "https://huggingface.co/jinaai/jina-colbert-v2"
+}

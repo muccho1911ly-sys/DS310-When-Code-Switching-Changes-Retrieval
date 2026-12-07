@@ -1,0 +1,389 @@
+﻿candidate_id,phase,span_type,original_query,parallel_query,source_span,target_span,cs_query,disagreed_criteria
+cs_58d6513a4dfa4da0,Pilot,content_word,is the hawb the tracking number,ist das hawb die verfolgungsnummer,tracking,verfolgungsnummer,is the hawb the verfolgungsnummer number,Alignment
+cs_97b936c91a8cecc6,Pilot,verb_phrase,does schizophrenia cause hallucinations,Verursacht Schizophrenie Halluzinationen?,schizophrenia cause,Verursacht Schizophrenie,does Verursacht Schizophrenie hallucinations,Meaning; Same info need
+cs_e941bce773b7c59e,Pilot,named_entity,synonyms for earth day,Synonyme für Tag der Erde,earth day,Tag der Erde,synonyms for Tag der Erde,Naturalness
+cs_b60ec0e3cd3402bc,Pilot,content_word,what is docket management,Was ist Dokumentenverwaltung?,docket,Dokumentenverwaltung,what is Dokumentenverwaltung management,Meaning; Same info need
+cs_7dbd82a7e760a26a,Pilot,noun_phrase,where is sharing center,Wo ist das Sharing-Center?,center,Sharing-Center,where is sharing Sharing-Center,Meaning; Same info need
+cs_ac071ac44cc455ea,Pilot,verb_phrase,how much does a spectacled bear weigh,wie viel wiegt ein brillenbär,spectacled,brillenbär,how much does a brillenbär bear weigh,Meaning; Same info need
+cs_f7a9b71b76522002,Pilot,noun_phrase,aneca federal credit union routing number,Aneca Federal Credit Union Routing-Nummer,number,Routing-Nummer,aneca federal credit union routing Routing-Nummer,Alignment; Naturalness
+cs_57e1d6d0dc6367fe,Pilot,noun_phrase,how many players on a women's lacrosse team,wie viele Spielerinnen in einem Damen-Lacrosse-Team,a women's lacrosse team,einem Damen-Lacrosse-Team,how many players on einem Damen-Lacrosse-Team,Naturalness
+cs_d70a11b0b820cbad,Pilot,verb_phrase,daimyo word meaning,Daimyo-Wortbedeutung,meaning,Daimyo-Wortbedeutung,daimyo word Daimyo-Wortbedeutung,Meaning; Same info need
+cs_99292afa851972cc,Pilot,named_entity,health services administration salary,Gehalt als Verwaltungsangestellter im Gesundheitswesen,health services administration,Verwaltungsangestellter im Gesundheitswesen,Verwaltungsangestellter im Gesundheitswesen salary,Alignment; Meaning; Naturalness; Same info need
+cs_272dbbae65f5d07c,Pilot,verb_phrase,server virtualization defined,Servervirtualisierung definiert,server virtualization defined,Servervirtualisierung definiert,Servervirtualisierung definiert,Naturalness
+cs_c6460a869608f70e,Pilot,content_word,ron hiw net worth,Ron hiw Nettowert,worth,Nettowert,ron hiw net Nettowert,Alignment; Naturalness
+cs_20fa094f5a662d1f,Pilot,function_word,calories per brat,Kalorien pro Brat,per,pro,calories pro brat,Naturalness
+cs_ec127982aa858899,Pilot,verb_phrase,minimum age to play ncaa sports,Mindestalter um ncaa sports zu spielen,to play ncaa sports,ncaa sports zu spielen,minimum age ncaa sports zu spielen,Alignment
+cs_da5194a390c2c937,Pilot,content_word,synonym for the word evaluate,Synonym für das Wort bewerten,word,Wort,synonym for the Wort evaluate,Naturalness
+cs_0c0a699a5794b7d2,Pilot,noun_phrase,about how many fans does mexico soccer team,über wie viele Fans hat Mexiko Fußballmannschaft,how many fans,wie viele Fans,about wie viele Fans does mexico soccer team,Naturalness
+cs_abccb175ae0b5107,Pilot,function_word,biomedical scientist salary uk per hour,Gehalt als biomedizinischer Wissenschaftler pro Stunde,per,pro,biomedical scientist salary uk pro hour,Naturalness
+cs_5dfca74ea5e6ab93,Pilot,noun_phrase,where is lapham peak,wo ist der lapham gipfel?,lapham peak,lapham gipfel,where is lapham gipfel,Alignment; Meaning
+cs_857e93809639e67b,Pilot,noun_phrase,how much square footage per employee,wie viel Quadratmeter pro Mitarbeiter,employee,Mitarbeiter,how much square footage per Mitarbeiter,Naturalness
+cs_7de5e41a114f2015,Pilot,noun_phrase,fifth season vikings,Wikinger der fünften Staffel,fifth season vikings,Wikinger der fünften Staffel,Wikinger der fünften Staffel,Alignment; Meaning; Same info need
+cs_ad326310db327520,Pilot,noun_phrase,where is iron located in a plant body,wo befindet sich eisen in einem pflanzenkörper,a plant body,einem pflanzenkörper,where is iron located in einem pflanzenkörper,Naturalness
+cs_3d54aba509d5f22a,Pilot,verb_phrase,women benefits from taking dim,Frauen profitieren von der Einnahme von Dim,taking dim,Einnahme von Dim,women benefits from Einnahme von Dim,Naturalness
+cs_14d9cda493475a7b,Pilot,noun_phrase,what causes achy eyes,was verursacht schmerzende augen,achy eyes,schmerzende augen,what causes schmerzende augen,Naturalness
+cs_ab1cf072df7a3584,Pilot,verb_phrase,cost of getting a tattoo,Kosten für ein Tattoo,getting,für,cost of für a tattoo,Meaning; Same info need
+cs_a6c7777442fb8768,Pilot,content_word,what shows was sinbad on,"was zeigt, war sinbad on",shows,zeigt,what zeigt was sinbad on,Alignment; Meaning; Naturalness; Same info need
+cs_7936bc89a9c22a7f,Pilot,noun_phrase,deepest voice ever,tiefste Stimme aller Zeiten,deepest voice,tiefste Stimme,tiefste Stimme ever,Naturalness
+cs_47e8df8dfb0650f2,Pilot,named_entity,what county is rome city indiana in,in welchem ​​kreis liegt rome stadt indiana?,rome city,rome stadt,what county is rome stadt indiana in,Alignment; Meaning; Same info need
+cs_f0af8d379aff3322,Pilot,function_word,what part of the cell does glycolysis occur,In welchem ​​Teil der Zelle findet die Glykolyse statt?,what,welchem,welchem part of the cell does glycolysis occur,Alignment; Meaning; Naturalness; Same info need
+cs_7755ddfcbd17c10a,Pilot,noun_phrase,cost of slate,Kosten für Schiefer,slate,Schiefer,cost of Schiefer,Naturalness
+cs_0f4be4cd260d101e,Pilot,noun_phrase,what county is tinker afb located in,in welchem ​​bezirk liegt tinker afb?,what county,welchem ​​bezirk,welchem ​​bezirk is tinker afb located in,Alignment; Meaning; Naturalness; Same info need
+cs_6aa9aefa57a77bd1,Pilot,content_word,cost basis of a stock split,Kostenbasis eines Aktiensplits,cost,Kostenbasis,Kostenbasis basis of a stock split,Alignment
+cs_5894f8cc58558cf9,Pilot,noun_phrase,what county is vanderpool tx in,in welchem ​​bezirk liegt vanderpool tx?,what county,welchem ​​bezirk,welchem ​​bezirk is vanderpool tx in,Alignment; Meaning; Naturalness; Same info need
+cs_158d1cfbc1566c52,Main,verb_phrase,most charming kingdoms to visit,charmanteste Königreiche zu besuchen,to visit,zu besuchen,most charming kingdoms zu besuchen,Naturalness
+cs_0f145b2c16249a54,Main,content_word,quid pro quo definition in english,Quid-Pro-Quo-Definition auf Englisch,pro,Quid-Pro-Quo-Definition,quid Quid-Pro-Quo-Definition quo definition in english,Meaning; Same info need
+cs_975f5ee7d4038449,Main,named_entity,what does hispanic mean?,was bedeutet hispanisch?,hispanic,hispanisch,what does hispanisch mean?,Naturalness
+cs_4ec179ce0fc68324,Main,verb_phrase,is chatham ct incorporated,ist chatham ct eingetragen?,ct incorporated,ct eingetragen,is chatham ct eingetragen,Alignment
+cs_106231860907da66,Main,noun_phrase,is suffering from anxiety a mental illness,leidet unter Angst eine psychische Erkrankung,a mental illness,eine psychische Erkrankung,is suffering from anxiety eine psychische Erkrankung,Naturalness
+cs_2e706d7460163804,Main,content_word,what is a tag sale,Was ist ein Tag-Sale?,tag,Tag-Sale,what is a Tag-Sale sale,Meaning; Same info need
+cs_be6da7f945f347e1,Main,verb_phrase,felony aggravated battery definition,Verbrechen erschwerte Batteriedefinition,felony aggravated,Verbrechen erschwerte,Verbrechen erschwerte battery definition,Alignment; Meaning; Naturalness; Same info need
+cs_d8a370e48f03fa3c,Main,function_word,prodromal psychosis symptoms in adolescents,prodromale Psychosensymptome bei Jugendlichen,in,bei,prodromal psychosis symptoms bei adolescents,Naturalness
+cs_f51ab0e6b2625e26,Main,content_word,yeast symptoms std,Hefesymptome std,yeast,Hefesymptome,Hefesymptome symptoms std,Alignment; Naturalness
+cs_9e34dbc78b43d0df,Main,verb_phrase,netgear help desk number,Netgear Helpdesk-Nummer,help,Helpdesk-Nummer,netgear Helpdesk-Nummer desk number,Meaning; Same info need
+cs_b04408abae944f07,Main,noun_phrase,does quasi experimental use pretest and posttest,verwendet quasi experimentell Pretest und Posttest,experimental use,experimentell,does quasi experimentell pretest and posttest,Alignment; Meaning; Naturalness; Same info need
+cs_75a96cbe7831a32c,Main,content_word,why is the branch of astronomy important,Warum ist der Zweig der Astronomie wichtig,branch,Zweig,why is the Zweig of astronomy important,Naturalness
+cs_d76ef0f29fdabed5,Main,content_word,ariana net worth,ariana vermögen,worth,vermögen,ariana net vermögen,Alignment
+cs_d74028fcdf4800a0,Main,noun_phrase,what region was rome in,in welcher region lag rom,what region,welcher region,welcher region was rome in,Alignment; Naturalness
+cs_68d1bb4478ca1a77,Main,content_word,what is the opposite of benefit?,was ist das Gegenteil von Nutzen?,opposite,Gegenteil,what is the Gegenteil of benefit?,Naturalness
+cs_d71f753b9cdad26a,Main,noun_phrase,how do plasma membranes work,Wie funktionieren Plasmamembranen,plasma membranes,Plasmamembranen,how do Plasmamembranen work,Naturalness
+cs_f2d22ce146c18da4,Main,named_entity,how old is canada,wie alt ist kanada,canada,kanada,how old is kanada,Naturalness
+cs_cc61c8bb1cec4934,Main,content_word,what is the lemonade cleanse,was ist die limonade reinigen,lemonade,limonade,what is the limonade cleanse,Naturalness
+cs_cd2fd4c42743cbf6,Main,noun_phrase,where is uh moores school of music,wo ist uh moores musikschule,moores school,moores musikschule,where is uh moores musikschule of music,Alignment; Meaning; Naturalness; Same info need
+cs_bfa4e813b3597505,Main,noun_phrase,har-co credit union routing number,har-co Kreditgenossenschaftsleitzahl,number,Kreditgenossenschaftsleitzahl,har-co credit union routing Kreditgenossenschaftsleitzahl,Alignment; Naturalness
+cs_d74117a2ee5b5129,Main,verb_phrase,where is moravian falls,wo sind die mährischen wasserfälle,moravian falls,mährischen wasserfälle,where is mährischen wasserfälle,Alignment; Meaning; Same info need
+cs_1c5a9bb2725f6c34,Main,content_word,neg hx meaning,neg hx bedeutung,meaning,bedeutung,neg hx bedeutung,Naturalness
+cs_f18b0d5ff807bf81,Main,noun_phrase,weather in cleveland area,Wetter in der Gegend von Cleveland,cleveland area,Gegend von Cleveland,weather in Gegend von Cleveland,Naturalness
+cs_22e519d99f87f6a5,Main,noun_phrase,who wrote song killing the blues,"wer hat ein Lied geschrieben, das den Blues tötet?",the blues,den Blues,who wrote song killing den Blues,Alignment; Meaning; Naturalness
+cs_9ef608863ed6a96d,Main,verb_phrase,how to achieve sense of belonging,wie man ein Zugehörigkeitsgefühl erreicht,belonging,Zugehörigkeitsgefühl,how to achieve sense of Zugehörigkeitsgefühl,Alignment; Naturalness
+cs_2d447945f4ce82c9,Main,noun_phrase,wget http files,wget http-Dateien,http files,http-Dateien,wget http-Dateien,Naturalness
+cs_4d1daa8f2e190c69,Main,verb_phrase,is hocking college in ohio a technical school,ist hacking college in ohio eine technische schule,hocking,hacking,is hacking college in ohio a technical school,Naturalness
+cs_393b94778c2a1f45,Main,content_word,graveyard shift meaning,Friedhofsverschiebung bedeutung,meaning,bedeutung,graveyard shift bedeutung,Naturalness
+cs_a06e685239f20d0a,Main,noun_phrase,how do i find my Ip address,Wie finde ich meine IP-Adresse?,my Ip address,meine IP-Adresse,how do i find meine IP-Adresse,Naturalness
+cs_33c215df307a1809,Main,content_word,what is robert downey jr's net wo,was ist robert downey jr's net wo?,jr,jr's,what is robert downey jr's's net wo,Meaning; Same info need
+cs_31a1c142c2866270,Main,content_word,what is the voltage in israel,Wie hoch ist die Spannung in Israel?,voltage,Spannung,what is the Spannung in israel,Naturalness
+cs_bdbab4b56903bb39,Main,noun_phrase,benefits of nasal irrigation,Vorteile der Nasenspülung,nasal irrigation,Nasenspülung,benefits of Nasenspülung,Naturalness
+cs_a19e986dc6f3d871,Main,verb_phrase,in banking what is a consumer,Was ist ein Verbraucher im Bankwesen?,banking,Bankwesen,in Bankwesen what is a consumer,Naturalness
+cs_c7fd483293b57aa9,Main,content_word,average salary for public relations manager,Durchschnittsgehalt für PR-Manager,average,Durchschnittsgehalt,Durchschnittsgehalt salary for public relations manager,Alignment; Naturalness
+cs_c0f2f19aec3f0d84,Main,content_word,binding spell definition,Bindungszauberdefinition,definition,Bindungszauberdefinition,binding spell Bindungszauberdefinition,Meaning; Same info need
+cs_9d92aa6ca436ceba,Main,noun_phrase,how many movements in beethoven's moonlight sonata,wie viele sätze in beethovens mondscheinsonate,beethoven's moonlight sonata,beethovens mondscheinsonate,how many movements in beethovens mondscheinsonate,Naturalness
+cs_eddfe265636b6412,Main,content_word,tom scott honda nampa idaho phone number,Tom Scott Honda Nampa Idaho Telefonnummer,phone,Telefonnummer,tom scott honda nampa idaho Telefonnummer number,Alignment; Naturalness
+cs_6a6ad272aed9f675,Main,content_word,is pay equity unfair,Lohngerechtigkeit ist unfair,equity,Lohngerechtigkeit,is pay Lohngerechtigkeit unfair,Alignment; Naturalness
+cs_06dacac73991f513,Main,named_entity,who ran mexico for decades as a dictator?,wer hat Mexiko jahrzehntelang als Diktator geführt?,mexico,Mexiko,who ran Mexiko for decades as a dictator?,Naturalness
+cs_32d208c22d73dec1,Main,noun_phrase,where was president lincoln born,wo wurde präsident lincoln geboren,president lincoln,präsident lincoln,where was präsident lincoln born,Naturalness
+cs_f16f43c0cd5b1395,Main,content_word,diaphragm basic function,Membrangrundfunktion,basic,Membrangrundfunktion,diaphragm Membrangrundfunktion function,Meaning; Same info need
+cs_7c6e02e278a56899,Main,named_entity,resource bank routing number,Bankleitzahl der Ressourcenbank,resource bank,Bankleitzahl der Ressourcenbank,Bankleitzahl der Ressourcenbank routing number,Alignment; Meaning; Naturalness
+cs_73ddf4272fd4b64a,Main,content_word,where was paul newman born,wo wurde paul newman geboren,born,geboren,where was paul newman geboren,Naturalness
+cs_2791737832a97f4d,Main,verb_phrase,why do plant roots use active transport,Warum verwenden Pflanzenwurzeln aktiven Transport?,plant,Pflanzenwurzeln,why do Pflanzenwurzeln roots use active transport,Alignment; Naturalness
+cs_57a5dd5f1f9177fd,Main,verb_phrase,calories in serving of jelly,Kalorien in der Portion Gelee,serving of jelly,Portion Gelee,calories in Portion Gelee,Naturalness
+cs_02eaf1466b39a30e,Main,noun_phrase,what is the luling zip code,Wie lautet die Postleitzahl von Luling?,the luling zip code,die Postleitzahl von Luling,what is die Postleitzahl von Luling,Naturalness
+cs_6c934c3b65177ea5,Main,verb_phrase,can vigamox eye drops cause nausea,Können Vigamox-Augentropfen Übelkeit verursachen?,eye drops,Vigamox-Augentropfen,can vigamox Vigamox-Augentropfen cause nausea,Alignment; Naturalness
+cs_10067a97305153f5,Main,content_word,where is sodium chloride found in,wo kommt natriumchlorid vor in,found,vor,where is sodium chloride vor in,Same info need
+cs_92f6c0a92251d158,Main,noun_phrase,how to pronounce anise,wie man Anis ausspricht,anise,Anis,how to pronounce Anis,Meaning; Naturalness; Same info need
+cs_52d9058f5236f56f,Main,noun_phrase,how long does a mobile check hold,wie lange ist ein mobiler Scheck gültig,a mobile check,ein mobiler,how long does ein mobiler hold,Alignment; Meaning; Naturalness; Same info need
+cs_e06f87d9bf80d031,Main,noun_phrase,how does guaifenesin work in the body,Wie wirkt Guaifenesin im Körper?,the body,im Körper,how does guaifenesin work in im Körper,Alignment; Naturalness
+cs_bc763187c3987766,Main,content_word,tila-respa integrated disclosure definition,tila-respa integrierte Offenlegungsdefinition,respa,tila-respa,tila-tila-respa integrated disclosure definition,Alignment; Meaning; Naturalness
+cs_7e5c937c9b958894,Main,noun_phrase,average august temperatures in myrtle beach,durchschnittliche Augusttemperaturen in Myrtle Beach,average august temperatures,durchschnittliche Augusttemperaturen,durchschnittliche Augusttemperaturen in myrtle beach,Naturalness
+cs_b9988136e183addb,Main,noun_phrase,what is orthorexia,Was ist Orthorexie?,orthorexia,Orthorexie,what is Orthorexie,Naturalness
+cs_85a2a9620a68e075,Main,noun_phrase,what does sibs stand for,wofür steht sibs,what,wofür,wofür does sibs stand for,Alignment; Naturalness
+cs_7a45e832347c76fa,Main,named_entity,xfinity business customer service number,xfinity Business-Kundendienstnummer,xfinity business customer,xfinity Business-Kundendienstnummer,xfinity Business-Kundendienstnummer service number,Alignment; Naturalness
+cs_ee5d6b66e7e77e2d,Main,noun_phrase,what is bicarbonate in a blood test,Was ist Bicarbonat in einem Bluttest?,a blood test,einem Bluttest,what is bicarbonate in einem Bluttest,Naturalness
+cs_68035fe98a8aab53,Main,verb_phrase,how soon to plant after using roundup,wie schnell nach der Verwendung von Roundup gepflanzt werden?,using roundup,Verwendung von Roundup,how soon to plant after Verwendung von Roundup,Naturalness
+cs_0dbc5128a1131156,Main,function_word,land clearing average cost per acre,Durchschnittliche Kosten für die Landrodung pro Acre,per,pro,land clearing average cost pro acre,Naturalness
+cs_f15f4c6b88b779c4,Main,noun_phrase,social security disability benefits and va benefits,Invaliditätsleistungen der sozialen Sicherheit und VA-Leistungen,va benefits,VA-Leistungen,social security disability benefits and VA-Leistungen,Naturalness
+cs_95855c174319b5b9,Main,content_word,when stimulus generalization occurs,wenn Reizgeneralisierung auftritt,occurs,auftritt,when stimulus generalization auftritt,Naturalness
+cs_ce0c36e1c90a4652,Main,noun_phrase,did obama appoint any supreme court judges,Hat Obama irgendwelche Richter am Obersten Gerichtshof ernannt?,any supreme court judges,irgendwelche Richter am Obersten Gerichtshof,did obama appoint irgendwelche Richter am Obersten Gerichtshof,Naturalness
+cs_4f2465434e4c8299,Main,content_word,is mo the north,ist Mo der Norden,north,Norden,is mo the Norden,Naturalness
+cs_6b5ba6a4d330b0cc,Main,function_word,molar mass of phenol,Molmasse von Phenol,of,von,molar mass von phenol,Naturalness
+cs_b4f0417a404c36a6,Main,noun_phrase,what causes crossed eyes,was verursacht gekreuzte augen,crossed eyes,gekreuzte augen,what causes gekreuzte augen,Naturalness
+cs_47273b042ab9f946,Main,noun_phrase,is maia campbell really on drugs,ist maia campbell wirklich auf drogen,drugs,drogen,is maia campbell really on drogen,Naturalness
+cs_1d2403d557c8384f,Main,named_entity,why was napalm used in the vietnam war,Warum wurde Napalm im Vietnamkrieg verwendet?,the vietnam war,Vietnamkrieg,why was napalm used in Vietnamkrieg,Naturalness
+cs_fbad437e8c532bb2,Main,noun_phrase,what kind of specialist is a colorectal surgeon,was für ein facharzt ist ein kolorektalchirurg,a colorectal surgeon,ein kolorektalchirurg,what kind of specialist is ein kolorektalchirurg,Naturalness
+cs_2f16ab0235f38c9a,Main,noun_phrase,how long should i slow cook ribs,wie lange soll ich rippchen langsam garen?,cook ribs,rippchen,how long should i slow rippchen,Alignment; Meaning; Naturalness; Same info need
+cs_fde853b2bb5dc23b,Main,noun_phrase,largest hailstone ever recorded in the world,größter je gemessener Hagelkorn der Welt,the world,der Welt,largest hailstone ever recorded in der Welt,Naturalness
+cs_f85a08abcebb2450,Main,function_word,"what causes bloating ,high blood pressure, and constipation","Was verursacht Blähungen, Bluthochdruck und Verstopfung?",and,und,"what causes bloating ,high blood pressure, und constipation",Naturalness
+cs_03d78f52d8873244,Main,verb_phrase,name meaning paige,Name bedeutet paige,meaning paige,bedeutet paige,name bedeutet paige,Naturalness
+cs_a1acb454c1ef1e49,Main,function_word,what's the difference between jambalaya and paella,Was ist der Unterschied zwischen Jambalaya und Paella?,'s,ist,whatist the difference between jambalaya and paella,Naturalness
+cs_e926d5782ef074e3,Main,content_word,what is a thoracentesis,was ist eine thorakozentese,thoracentesis,thorakozentese,what is a thorakozentese,Naturalness
+cs_f1fe885af8b36b89,Main,named_entity,what carnival ships have havana,welche karnevalsschiffe haben havanna,havana,havanna,what carnival ships have havanna,Naturalness
+cs_67a5575164c1a8c4,Main,function_word,difference between watt and hertz,Unterschied zwischen Watt und Hertz,and,und,difference between watt und hertz,Naturalness
+cs_34706add1e9984ef,Main,noun_phrase,what does teas test,was testet tees,teas,tees,what does tees test,Alignment; Meaning; Same info need
+cs_81f5c812675c90c7,Main,verb_phrase,difference between hid & led bulbs,Unterschied zwischen versteckten und LED-Lampen,led,LED-Lampen,difference between hid & LED-Lampen bulbs,Alignment; Naturalness
+cs_f3edf46cf6d03120,Main,verb_phrase,when is e filing available,wann ist die e-einreichung verfügbar,e filing,e-einreichung,when is e-einreichung available,Naturalness
+cs_f0befe3a9053edf1,Main,content_word,what college did elon musk go to,Welches College hat Elon Musk besucht?,go,besucht,what college did elon musk besucht to,Alignment; Naturalness
+cs_3b7d36115159727e,Main,noun_phrase,statute of limitations definition,Verjährungsdefinition,statute,Verjährungsdefinition,Verjährungsdefinition of limitations definition,Alignment; Meaning; Naturalness; Same info need
+cs_d45218877a41bb1e,Main,content_word,what does a common cold remedies do,Was bewirkt ein Erkältungsmittel?,remedies,Erkältungsmittel,what does a common cold Erkältungsmittel do,Alignment; Naturalness
+cs_afa75fe81d971db4,Main,noun_phrase,what time do the american stock markets open,wann öffnen die amerikanischen börsen?,the american stock markets,die amerikanischen börsen,what time do die amerikanischen börsen open,Naturalness
+cs_59bd00ef28a48f45,Main,content_word,tobira stock price,tobira aktienkurs,price,aktienkurs,tobira stock aktienkurs,Alignment; Naturalness
+cs_d4be9be2c3b38ff0,Main,content_word,what is the meaning of service tenure,Was bedeutet Dienstzeit?,service,Dienstzeit,what is the meaning of Dienstzeit tenure,Alignment; Naturalness
+cs_01a0c58646cf095a,Main,function_word,who wrote just one look at you,wer hat nur einen Blick auf dich geschrieben,at,auf,who wrote just one look auf you,Alignment
+cs_9bbc9c199ae0f045,Main,verb_phrase,google family security credit union routing number,Google Family Security Credit Union Routing-Nummer,routing number,Routing-Nummer,google family security credit union Routing-Nummer,Naturalness
+cs_29ce2588c3a1188c,Main,noun_phrase,definition of marginal propensity to save,Definition der marginalen Sparneigung,marginal propensity,marginalen Sparneigung,definition of marginalen Sparneigung to save,Alignment; Naturalness
+cs_81ec9243ed6a624f,Main,content_word,what is a muscle infection called,wie nennt man eine muskelinfektion,muscle,muskelinfektion,what is a muskelinfektion infection called,Meaning; Same info need
+cs_5ff10529a28b7121,Main,noun_phrase,what does sweeping mean in pregnancy,was bedeutet fegen in der schwangerschaft,pregnancy,schwangerschaft,what does sweeping mean in schwangerschaft,Naturalness
+cs_3f5038b851cd7035,Main,verb_phrase,is ssdi income taxed,wird ssdi einkommen besteuert,taxed,besteuert,is ssdi income besteuert,Naturalness
+cs_db17ce0d70a6ab9a,Main,function_word,meaning of porting,Bedeutung von portieren,of,von,meaning von porting,Naturalness
+cs_336262c1a8420e27,Main,content_word,phone number for groupone healthsource,Telefonnummer für groupone healthsource,phone,Telefonnummer,Telefonnummer number for groupone healthsource,Alignment; Naturalness
+cs_ac8566c3b29fbbeb,Main,verb_phrase,what year did kodak black started rapping,in welchem ​​jahr hat kodak black angefangen zu rappen?,rapping,rappen,what year did kodak black started rappen,Naturalness
+cs_b6c31a076677c55b,Main,content_word,cox business omaha phone number,cox business omaha telefonnummer,number,telefonnummer,cox business omaha phone telefonnummer,Alignment; Naturalness
+cs_6d90775968e7cad2,Main,content_word,core tenets of the constitution,Kernsätze der Verfassung,constitution,Verfassung,core tenets of the Verfassung,Naturalness
+cs_f5f2139c33de873e,Main,content_word,can thermostat readings be adjusted,können die Thermostatwerte angepasst werden,adjusted,angepasst werden,can thermostat readings be angepasst werden,Alignment; Naturalness
+cs_aa8011b049a2a856,Main,noun_phrase,what is animsition,was ist animation,animsition,animation,what is animation,Alignment; Meaning; Same info need
+cs_fe27b26a471f8b95,Main,function_word,pregnancy symptoms by day,Schwangerschaftssymptome bei Tag,by,bei,pregnancy symptoms bei day,Alignment; Meaning; Same info need
+cs_eb206df6ca1d2edb,Main,named_entity,amount of mucus produced each day,"Menge an Schleim, die jeden Tag produziert wird",each day,jeden Tag,amount of mucus produced jeden Tag,Naturalness
+cs_ec26c1aaef67bcaa,Main,verb_phrase,ghost meaning urban,Geist bedeutet städtisch,meaning urban,bedeutet städtisch,ghost bedeutet städtisch,Alignment; Meaning; Naturalness; Same info need
+cs_436fe267472a3713,Main,noun_phrase,how many cups is two tablespoons,wie viele Tassen sind zwei Esslöffel,how many cups,wie viele Tassen,wie viele Tassen is two tablespoons,Naturalness
+cs_8bd75ffe6caff839,Main,content_word,blue sky charge controller price,Preis des blauen Himmels-Ladereglers,blue,blauen,blauen sky charge controller price,Alignment; Meaning
+cs_9fc1410a19cbcd75,Main,named_entity,"weather in playa del carmen, quintana roo mexico","Wetter in Playa del Carmen, Quintana Roo Mexiko",mexico,Mexiko,"weather in playa del carmen, quintana roo Mexiko",Naturalness
+cs_eebc774a0e129241,Main,named_entity,jamaica how many sq miles,jamaika wie viele qkm,jamaica,jamaika,jamaika how many sq miles,Naturalness
+cs_03e20aab0fb117ae,Main,content_word,md health connection contact number,Kontaktnummer der md-Gesundheitsverbindung,md,md-Gesundheitsverbindung,md-Gesundheitsverbindung health connection contact number,Alignment; Meaning; Naturalness
+cs_5bf4903fe3a233e7,Main,named_entity,united home life insurance phone number,Telefonnummer der vereinigten Hausratlebensversicherung,united home life insurance phone,Telefonnummer der vereinigten Hausratlebensversicherung,Telefonnummer der vereinigten Hausratlebensversicherung number,Alignment; Meaning; Naturalness; Same info need
+cs_dd97f7b6fa1489b2,Main,noun_phrase,where is alepotrypa cave,Wo ist die Alepotrypa-Höhle?,alepotrypa,Alepotrypa-Höhle,where is Alepotrypa-Höhle cave,Alignment; Naturalness
+cs_d7c33f4cac470e9b,Main,noun_phrase,history of boxing in the usa,Geschichte des Boxens in den USA,the usa,den USA,history of boxing in den USA,Naturalness
+cs_0f7301c867c1a481,Main,named_entity,what character did michael b. jordan in creed,welchen charakter hat michael b. Jordanien im Glauben,michael b. jordan,michael b. Jordanien,what character did michael b. Jordanien in creed,Same info need
+cs_32c2a6c2cab61983,Main,verb_phrase,what causes well water to smell,wodurch brunnenwasser riecht,water to smell,brunnenwasser riecht,what causes well brunnenwasser riecht,Alignment; Naturalness
+cs_0cf76d2acbfbb98f,Main,noun_phrase,what is decon on nfl uniforms,was ist decon auf nfl uniformen?,nfl uniforms,nfl uniformen,what is decon on nfl uniformen,Naturalness
+cs_a891b33493fb231e,Main,verb_phrase,what causes boiling point to increase,Was verursacht eine Erhöhung des Siedepunkts?,to increase,Erhöhung des Siedepunkts,what causes boiling point Erhöhung des Siedepunkts,Alignment; Naturalness
+cs_8d81f615d5ee6e5a,Main,verb_phrase,how much is sprint restocking fee,Wie hoch ist die Gebühr für die Aufstockung des Sprints?,restocking,Aufstockung,how much is sprint Aufstockung fee,Alignment; Meaning; Same info need
+cs_7feae27729cce48b,Main,noun_phrase,what is codonopsis,Was ist Kodonopsis?,codonopsis,Kodonopsis,what is Kodonopsis,Naturalness
+cs_1f2443f4b07f2ff4,Main,content_word,tabs3 phone number,tabs3 telefonnummer,number,telefonnummer,tabs3 phone telefonnummer,Alignment; Naturalness
+cs_abe6888a2375748d,Main,named_entity,alabama central credit union routing number,Leitnummer der zentralen Kreditgenossenschaft in Alabama,alabama central credit union,zentralen Kreditgenossenschaft,zentralen Kreditgenossenschaft routing number,Alignment; Meaning; Naturalness; Same info need
+cs_54a899723cc794c8,Main,content_word,what is the lcd math,Was ist die LCD-Mathematik?,math,LCD-Mathematik,what is the lcd LCD-Mathematik,Alignment; Naturalness
+cs_2363ca9234f5aae9,Main,verb_phrase,price to send certified mail,Preis für den Versand von zertifizierter Post,certified,zertifizierter,price to send zertifizierter mail,Alignment
+cs_54482b1d8557291d,Main,verb_phrase,calories in canned black beans,Kalorien in schwarzen Bohnen in Dosen,canned,Dosen,calories in Dosen black beans,Alignment; Naturalness
+cs_dcdbecb87dcb16c7,Main,verb_phrase,do atoms make up dna,Bilden Atome DNA?,do atoms make up dna,Bilden Atome DNA,Bilden Atome DNA,Naturalness
+cs_dfa6fcc7ba2a21cd,Main,noun_phrase,how long does tramadol stay in the urine,Wie lange bleibt Tramadol im Urin?,the urine,im Urin,how long does tramadol stay in im Urin,Alignment; Naturalness
+cs_817cabdde3544407,Main,function_word,did mayweather get arrested?,wurde mayweather festgenommen?,get,festgenommen,did mayweather festgenommen arrested?,Alignment; Naturalness
+cs_77ca2e3bf8c35262,Main,content_word,when was richard nixon become president,wann wurde richard nixon präsident,become,präsident,when was richard nixon präsident president,Meaning; Same info need
+cs_df99b2a623736337,Main,noun_phrase,what is the average teenage arm span,Was ist die durchschnittliche Armspanne von Teenagern?,the average teenage arm span,die durchschnittliche Armspanne von Teenagern,what is die durchschnittliche Armspanne von Teenagern,Naturalness
+cs_ad6bc340191f036a,Main,named_entity,famous people who was born on pi day,"berühmte Leute, die am Pi-Tag geboren wurden",pi day,Pi-Tag,famous people who was born on Pi-Tag,Naturalness
+cs_d17ab2bba64323bc,Main,noun_phrase,how long did the revolutionary war take place,wie lange hat der revolutionäre krieg gedauert,place,gedauert,how long did the revolutionary war take gedauert,Meaning; Same info need
+cs_aec60d45944ec0ca,Main,noun_phrase,difference between diverticulitis and diverticulosis,Unterschied zwischen Divertikulitis und Divertikulose,diverticulitis,Divertikulitis,difference between Divertikulitis and diverticulosis,Naturalness
+cs_09506c0d871360e3,Main,noun_phrase,definition of morse mood,Definition von Morsestimmung,mood,Morsestimmung,definition of morse Morsestimmung,Meaning; Same info need
+cs_e838d6fa762d3203,Main,content_word,who were the founder of ibm,wer waren die begründer von ibm,founder,begründer,who were the begründer of ibm,Naturalness
+cs_28400d502c5b8116,Main,named_entity,what year was the rapid city flood,in welchem ​​Jahr war die schnelle Stadtflut,what year,welchem ​​Jahr,welchem ​​Jahr was the rapid city flood,Alignment; Naturalness
+cs_1d5a9a9b310cd5b5,Main,noun_phrase,what normal blood pressure by age,was normaler blutdruck nach alter,age,alter,what normal blood pressure by alter,Naturalness
+cs_71469a3f42f5a57a,Main,verb_phrase,what is risk management? give example,Was ist Risikomanagement? ein Beispiel geben,give example,ein Beispiel,what is risk management? ein Beispiel,Alignment
+cs_5b3b3854c5d5bfca,Main,verb_phrase,meaning of solute,Bedeutung von gelöst,solute,gelöst,meaning of gelöst,Alignment; Meaning; Same info need
+cs_0c1f4bf0c07375ca,Main,noun_phrase,meaning of historical method,Bedeutung der historischen Methode,historical method,historischen Methode,meaning of historischen Methode,Naturalness
+cs_4d9088703a222f05,Main,noun_phrase,do clouds form in the vab,bilden sich wolken im vab,the vab,im vab,do clouds form in im vab,Alignment; Naturalness
+cs_6a7e8ea56cec9e94,Main,verb_phrase,define memorandum of understanding,Absichtserklärung definieren,understanding,Absichtserklärung,define memorandum of Absichtserklärung,Alignment; Naturalness
+cs_5f82ec78bcfc4452,Main,verb_phrase,what mlb team play in in,Welches mlb-Team spielt in?,what mlb,Welches mlb-Team,Welches mlb-Team team play in in,Alignment; Naturalness
+cs_fd70f971c8ee1186,Main,content_word,dogs that are good with kids,"Hunde, die gut mit Kindern umgehen",good,gut,dogs that are gut with kids,Naturalness
+cs_67c1963ca39db93b,Main,named_entity,definition of western european time zone,Definition der westeuropäischen Zeitzone,western european,westeuropäischen,definition of westeuropäischen time zone,Naturalness
+cs_5ffd491f025ca38b,Main,function_word,population of little falls nj,Bevölkerung von kleinen Wasserfällen nj,of,von,population von little falls nj,Naturalness
+cs_a2249396bb0e2508,Main,noun_phrase,how much do target cashiers make,Wie viel verdienen Zielkassierer?,cashiers,Zielkassierer,how much do target Zielkassierer make,Same info need
+cs_e3e01f7aafd67cd8,Main,noun_phrase,where is overhaulin located,wo befindet sich die überholung,overhaulin,überholung,where is überholung located,Alignment; Meaning; Same info need
+cs_0af4de3e7e4d12d4,Main,verb_phrase,automated cells & equipment,automatisierte Zellen & Ausrüstung,automated,automatisierte,automatisierte cells & equipment,Naturalness
+cs_def50b4e22128b6a,Main,noun_phrase,where was salem's lot filmed,wo wurde Salems Los gedreht,salem's lot,Salems Los,where was Salems Los filmed,Alignment; Meaning; Same info need
+cs_4ed94216abf124a4,Main,noun_phrase,how long do i grill salmon in foil?,Wie lange grille ich Lachs in Folie?,salmon,Lachs,how long do i grill Lachs in foil?,Naturalness
+cs_21ac3caf8ad3d661,Main,function_word,types of pin,Arten von Stiften,of,von,types von pin,Naturalness
+cs_c68c83daf226a189,Main,noun_phrase,what is ems technology,was ist ems-technologie,ems,ems-technologie,what is ems-technologie technology,Alignment; Naturalness
+cs_da35878c02578fa9,Main,noun_phrase,when will social security cost of living increase,Wann werden die Lebenshaltungskosten der Sozialversicherung steigen?,living increase,Lebenshaltungskosten der Sozialversicherung steigen,when will social security cost of Lebenshaltungskosten der Sozialversicherung steigen,Alignment; Meaning; Naturalness; Same info need
+cs_e662f42ba0905a74,Main,content_word,what does an audiologist do job description,was macht ein audiologe berufsbeschreibung,audiologist,audiologe,what does an audiologe do job description,Naturalness
+cs_a90f3127fa9b338e,Main,content_word,eye rhyme literary definition,Auge Reim literarische Definition,rhyme,Reim,eye Reim literary definition,Naturalness
+cs_3c0cf7e3121e3d99,Main,function_word,age requirements for name change,Altersvoraussetzungen für die Namensänderung,for,für,age requirements für name change,Naturalness
+cs_fdc9928ebd20963b,Main,content_word,what did the treaty of versailles lead to,zu was führte der vertrag von versailles,lead,führte,what did the treaty of versailles führte to,Alignment; Naturalness
+cs_008d12361fecd10a,Main,noun_phrase,how long to bake baked potato?,wie lange gebackene kartoffeln?,baked potato,gebackene kartoffeln,how long to bake gebackene kartoffeln?,Naturalness
+cs_c22a699872628159,Main,verb_phrase,what application on imac to play wmv,welche anwendung auf imac um wmv zu spielen?,to play wmv,wmv zu spielen,what application on imac wmv zu spielen,Alignment
+cs_633ff22891e8edea,Main,content_word,average temperatures des moines iowa,Durchschnittstemperaturen des moines iowa,average,Durchschnittstemperaturen,Durchschnittstemperaturen temperatures des moines iowa,Alignment; Naturalness
+cs_79e97a6bed706862,Main,content_word,what is enteritis symptoms,Was sind Enteritis-Symptome?,enteritis,Enteritis-Symptome,what is Enteritis-Symptome symptoms,Alignment; Naturalness
+cs_75e463ae7adfeac2,Main,noun_phrase,what sickness has headache and nausea symptoms,welche krankheit hat kopfschmerzen und übelkeitssymptome,headache and nausea symptoms,krankheit hat kopfschmerzen und übelkeitssymptome,what sickness has krankheit hat kopfschmerzen und übelkeitssymptome,Meaning; Same info need
+cs_83c32687d8c8b07b,Main,verb_phrase,what is the best shovel to dig palms,"Was ist die beste Schaufel, um Palmen zu graben?",to dig palms,Palmen zu graben,what is the best shovel Palmen zu graben,Alignment
+cs_968ffc6a32029779,Main,named_entity,is betadine and iodine the same,ist Betadin und Jod dasselbe,betadine,Betadin,is Betadin and iodine the same,Naturalness
+cs_7788294eb5324b46,Main,content_word,most scenic spots in london,Die schönsten Orte in London,scenic,schönsten,most schönsten spots in london,Alignment; Naturalness
+cs_b9b2034470e458dc,Main,content_word,what is a lantern fish,Was ist ein Laternenfisch?,lantern,Laternenfisch,what is a Laternenfisch fish,Alignment
+cs_650f30232384b0a0,Main,function_word,definition for daring,Definition für wagemutig,for,für,definition für daring,Naturalness
+cs_32b74e9d1f9e47c1,Main,content_word,where is the frost tower,wo ist der frostturm,frost,frostturm,where is the frostturm tower,Alignment; Meaning
+cs_46b3ede1fb991438,Main,noun_phrase,temperature sensors - analog output,Temperatursensoren - Analogausgang,sensors,Temperatursensoren,temperature Temperatursensoren - analog output,Alignment; Naturalness
+cs_7dbdfa7d7cbe62c2,Main,function_word,when did vhs tape come out,wann kam vhs tape raus,out,raus,when did vhs tape come raus,Naturalness
+cs_d0cb1a4b51bbd4d3,Main,function_word,is mp3obsession safe and legal,ist mp3obsession sicher und legal,is,ist,ist mp3obsession safe and legal,Naturalness
+cs_6bdc4db57a38ef44,Main,content_word,is skin cancer genetic,ist Hautkrebs genetisch bedingt,genetic,genetisch,is skin cancer genetisch,Naturalness
+cs_21a770b43c172fa0,Main,named_entity,what is january's birthstone color,was ist die geburtssteinfarbe im januar?,january,januar,what is januar's birthstone color,Naturalness
+cs_309bddf33f999d63,Main,noun_phrase,what are atlas cedars,Was sind Atlas-Zedern?,atlas cedars,Atlas-Zedern,what are Atlas-Zedern,Naturalness
+cs_65c3595d36390bcf,Main,noun_phrase,crate engine how heavy,Kistenmotor wie schwer,crate engine,Kistenmotor,Kistenmotor how heavy,Alignment; Meaning; Naturalness; Same info need
+cs_d3d70d5d82452861,Main,noun_phrase,weather in fort lauderdale today,Wetter in Fort Lauderdale heute,weather,Wetter,Wetter in fort lauderdale today,Naturalness
+cs_e6a2df573bf7c5ee,Main,content_word,what is the meaning of cross breeding,was bedeutet kreuzung,meaning,bedeutet,what is the bedeutet of cross breeding,Alignment; Naturalness
+cs_5ac17b4b58d962ad,Main,content_word,do you have to collect copays,musst du copays einsammeln?,collect,einsammeln,do you have to einsammeln copays,Naturalness
+cs_51de0b549b29d866,Main,noun_phrase,what conglomeration means?,was bedeutet Konglomerat?,what conglomeration,was bedeutet Konglomerat,was bedeutet Konglomerat means?,Alignment; Naturalness
+cs_1f3d9328d0a3b133,Main,named_entity,does forskolin diet work,Funktioniert die Forskolin-Diät?,forskolin diet,Forskolin-Diät,does Forskolin-Diät work,Naturalness
+cs_cb2f27c6cda52db7,Main,noun_phrase,what are the differences with winter and summer,was sind die unterschiede zu winter und sommer,the differences,die unterschiede,what are die unterschiede with winter and summer,Naturalness
+cs_8966bae9b0e26887,Main,named_entity,what is pinipig in english,was heißt pinipig auf englisch,english,englisch,what is pinipig in englisch,Naturalness
+cs_704237985b37546c,Main,content_word,what is aircraft ram air,was ist flugzeug ram air,aircraft,flugzeug,what is flugzeug ram air,Naturalness
+cs_b50a94108ca34da8,Main,verb_phrase,cannot print to adobe pdf printer,kann nicht auf adobe pdf-drucker drucken,to adobe pdf printer,auf adobe pdf-drucker,cannot print auf adobe pdf-drucker,Naturalness
+cs_a890c7258c23092c,Main,noun_phrase,definition of a surge,Definition eines Anstiegs,a surge,Anstiegs,definition of Anstiegs,Alignment
+cs_084814110b99f654,Main,content_word,can caffeine cause tooth decay,kann Koffein Karies verursachen,cause,verursachen,can caffeine verursachen tooth decay,Naturalness
+cs_5db3676107d1d99b,Main,noun_phrase,cincinnati baseball teams,Cincinnati Baseballteams,cincinnati baseball teams,Baseballteams,Baseballteams,Alignment; Meaning; Naturalness; Same info need
+cs_706f422fb944d2bf,Main,noun_phrase,what is gomorrah,was ist gomorra,gomorrah,gomorra,what is gomorra,Naturalness
+cs_e2c72558f8ebf05a,Main,verb_phrase,how much earnings required to file taxes,"wie viel Einkommen ist erforderlich, um Steuern zu erheben?",to file taxes,Steuern zu erheben,how much earnings required Steuern zu erheben,Alignment; Meaning; Same info need
+cs_cd0b95e4cc956452,Main,named_entity,hudson ohio population,Hudson Ohio Bevölkerung,hudson ohio population,Ohio Bevölkerung,Ohio Bevölkerung,Alignment; Meaning; Naturalness; Same info need
+cs_5e15f00c3fb5d5a1,Main,named_entity,who is christopher columbus define,wer ist christoph kolumbus definieren,christopher columbus,christoph kolumbus,who is christoph kolumbus define,Naturalness
+cs_0a1c20f8642df26b,Main,function_word,most accurate weather app for iphone,genaueste Wetter-App für iPhone,for,für,most accurate weather app für iphone,Naturalness
+cs_213143110ba269ce,Main,noun_phrase,cto systems meaning,cto systeme bedeutung,cto systems,cto systeme,cto systeme meaning,Naturalness
+cs_b55f5ae80a4b71a4,Main,noun_phrase,minecraft how to make a powered rail,"minecraft, wie man eine angetriebene schiene herstellt",a powered rail,eine angetriebene schiene,minecraft how to make eine angetriebene schiene,Naturalness
+cs_90f22802ce3f475c,Main,verb_phrase,average time to sit on the toilet,durchschnittliche Zeit zum Sitzen auf der Toilette,to sit on the toilet,zum Sitzen auf der Toilette,average time zum Sitzen auf der Toilette,Naturalness
+cs_a74b30d1e9c9fcb3,Main,verb_phrase,can you freeze buttercream frosting,Kann man Buttercreme-Frosting einfrieren?,can you freeze buttercream frosting,Kann man Buttercreme-Frosting einfrieren,Kann man Buttercreme-Frosting einfrieren,Naturalness
+cs_4c329c2281624e90,Main,content_word,what are calling cards?,was sind Visitenkarten?,calling,Visitenkarten,what are Visitenkarten cards?,Alignment; Meaning; Naturalness; Same info need
+cs_1fe6db677e69b802,Main,content_word,canopius us insurance inc phone number,canopius us versicherung inc telefonnummer,insurance,versicherung,canopius us versicherung inc phone number,Alignment; Meaning; Naturalness
+cs_210a19c15cf082c3,Main,verb_phrase,ultra processed definition,ultraverarbeitete Definition,processed,ultraverarbeitete,ultra ultraverarbeitete definition,Alignment
+cs_068f7057d389ec0b,Main,named_entity,what year did the korean war happen,In welchem ​​Jahr fand der Koreakrieg statt?,the korean war,der Koreakrieg,what year did der Koreakrieg happen,Naturalness
+cs_276ef8198de14b53,Main,verb_phrase,how does genome editing work,Wie funktioniert Genome Editing,how does genome editing work,Wie funktioniert Genome Editing,Wie funktioniert Genome Editing,Naturalness
+cs_436f914d60b7729a,Main,content_word,what is a koalas environment,Was ist eine Koala-Umgebung?,koalas,Koala-Umgebung,what is a Koala-Umgebung environment,Meaning; Same info need
+cs_6a806f70cbd70816,Main,function_word,what determines preheat temperature,was bestimmt die Vorheiztemperatur,determines,bestimmt die,what bestimmt die preheat temperature,Alignment; Naturalness
+cs_4c5a0cf9b6fe191a,Main,named_entity,how many medical schools in south korea,wie viele medizinische schulen in südkorea,south korea,südkorea,how many medical schools in südkorea,Naturalness
+cs_e771c6ee8fa9c947,Main,noun_phrase,what is the shape of the eclipse,Welche Form hat die Sonnenfinsternis?,the eclipse,die Sonnenfinsternis,what is the shape of die Sonnenfinsternis,Alignment; Meaning; Naturalness; Same info need
+cs_e069136a7fbece8c,Main,noun_phrase,how much can a hoverboard cost,wie viel darf ein hoverboard kosten,a hoverboard cost,ein hoverboard kosten,how much can ein hoverboard kosten,Naturalness
+cs_c6f690d267894962,Main,noun_phrase,what is a gsep,was ist ein gsep,a gsep,ein gsep,what is ein gsep,Naturalness
+cs_f0c47521f6443924,Main,verb_phrase,foods to help lower cholesterol naturally,"Lebensmittel, die auf natürliche Weise helfen, den Cholesterinspiegel zu senken",lower cholesterol,den Cholesterinspiegel,foods to help den Cholesterinspiegel naturally,Alignment; Meaning; Naturalness; Same info need
+cs_f29026455d12a25c,Main,noun_phrase,how many dead in broward county shooting?,Wie viele Tote bei Schießereien in Broward County?,broward county shooting,Broward County,how many dead in Broward County?,Alignment; Meaning; Naturalness; Same info need
+cs_fddabdf7339b1904,Main,content_word,imitrex tablets cost,Kosten für Imitrex-Tabletten,cost,Kosten,imitrex tablets Kosten,Naturalness
+cs_88c6c320448aecc0,Main,noun_phrase,is it okay to defrag a raid 5,"Ist es in Ordnung, einen Raid zu defragmentieren 5",a raid,einen Raid,is it okay to defrag einen Raid 5,Naturalness
+cs_46bf20705ad0769c,Main,content_word,where is diethanolamine found,wo kommt diethanolamin vor,found,vor,where is diethanolamine vor,Same info need
+cs_1c1b724bc463e633,Main,function_word,what time is it in ohio,wie spät ist es in ohio,what,wie,wie time is it in ohio,Alignment; Meaning; Naturalness; Same info need
+cs_216ca54f24a35efc,Main,function_word,average cost of stomach staple,durchschnittliche Kosten für Magenklammer,of,für,average cost für stomach staple,Naturalness
+cs_a02ea9956014b005,Main,noun_phrase,virginia corporate income tax due date,Fälligkeitsdatum der Körperschaftsteuer in Virginia,due date,Fälligkeitsdatum der Körperschaftsteuer in,virginia corporate income tax Fälligkeitsdatum der Körperschaftsteuer in,Alignment; Meaning; Naturalness; Same info need
+cs_5d4e29e857782f43,Main,named_entity,how many doctors are in the us,wie viele ärzte gibt es in den usa,us,usa,how many doctors are in the usa,Naturalness
+cs_759ef3da3b9bab50,Main,noun_phrase,how to make dd mango pineapple ice tea,Wie man Dd Mango Ananas Eistee macht,dd mango pineapple ice tea,Dd Mango Ananas Eistee,how to make Dd Mango Ananas Eistee,Naturalness
+cs_ded35430dc4854e8,Main,noun_phrase,what is the most protected crop in japan?,Was ist die am besten geschützte Pflanze in Japan?,the most protected crop,die am besten geschützte Pflanze,what is die am besten geschützte Pflanze in japan?,Alignment; Naturalness
+cs_c375add4a00b9eaf,Main,noun_phrase,the meaning of repeating decimals,die Bedeutung von wiederholten Dezimalzahlen,the meaning,die Bedeutung,die Bedeutung of repeating decimals,Naturalness
+cs_52177c52fe998983,Main,verb_phrase,why actuator is used,warum wird ein antrieb verwendet,why actuator is used,warum wird ein antrieb verwendet,warum wird ein antrieb verwendet,Naturalness
+cs_845a0c9040f37d0f,Main,content_word,Ludacris Net Worth,Ludacris Vermögen,Worth,Vermögen,Ludacris Net Vermögen,Alignment
+cs_e5cd8c0829edf30d,Main,noun_phrase,what is the treatment of throat voice box?,Was ist die Behandlung von Kehlkopf-Voice-Box?,throat voice box,Kehlkopf-Voice-Box,what is the treatment of Kehlkopf-Voice-Box?,Naturalness
+cs_6abde754a5ffac9b,Main,noun_phrase,response when parents bring baby home,"Reaktion, wenn Eltern ihr Baby nach Hause bringen",baby home,Baby nach Hause,response when parents bring Baby nach Hause,Alignment; Meaning; Naturalness; Same info need
+cs_96cadee6ae89ce1c,Main,verb_phrase,what is the age for joining aarp,"Was ist das Alter, um bei aarp beizutreten?",joining aarp,bei aarp,what is the age for bei aarp,Alignment; Meaning; Naturalness; Same info need
+cs_d5889d72a7fffccb,Main,named_entity,"what county is corinth, maine in","Welche Grafschaft ist Korinth, Maine in?",corinth,Korinth,"what county is Korinth, maine in",Alignment; Meaning; Naturalness
+cs_8ead91c4276de5c4,Main,named_entity,where is don knotts from,woher ist Don Knots?,don knotts,Don Knots,where is Don Knots from,Alignment; Meaning; Naturalness
+cs_dcf39584b16e99c2,Main,function_word,hydrocodone price per pill,Hydrocodon-Preis pro Pille,per,pro,hydrocodone price pro pill,Naturalness
+cs_6c29642ca9bdd6f4,Main,content_word,when did the movie troll come out,wann kam der filmtroll raus,movie,filmtroll,when did the filmtroll troll come out,Alignment; Meaning; Naturalness; Same info need
+cs_16e9981421c154f0,Main,verb_phrase,is lenovo better than hp,ist lenovo besser als hp,than hp,als hp,is lenovo better als hp,Naturalness
+cs_21f51d821bc9d65a,Main,noun_phrase,where is crystal colorado,wo ist kristall colorado,crystal colorado,kristall colorado,where is kristall colorado,Alignment; Meaning; Same info need
+cs_4ff4be81839932df,Main,verb_phrase,what prevents wound healing,was verhindert die wundheilung,what prevents,was verhindert die,was verhindert die wound healing,Alignment; Naturalness
+cs_5df9b0dbaa5b753e,Main,noun_phrase,page number format word,Seitenzahlenformat-Wort,page number format word,Seitenzahlenformat-Wort,Seitenzahlenformat-Wort,Alignment; Meaning; Naturalness; Same info need
+cs_3e753ad84ed7e79e,Main,content_word,hazel haskett in real life,Haselnuss-Haskett im wirklichen Leben,haskett,Haselnuss-Haskett,hazel Haselnuss-Haskett in real life,Alignment; Meaning; Naturalness; Same info need
+cs_c8033fa35c9fe342,Main,noun_phrase,does cream of chicken soup have gluten,Hat Hühnercremesuppe Gluten?,chicken soup,Hühnercremesuppe,does cream of Hühnercremesuppe have gluten,Alignment; Naturalness
+cs_7370600d96ca5956,Main,named_entity,who sings arabian nights aladdin,wer singt arabische nächte aladdin,arabian nights,arabische nächte,who sings arabische nächte aladdin,Naturalness
+cs_2a12f8b506414a7b,Main,named_entity,how long is the chinese wall,wie lang ist die chinesische mauer,the chinese wall,die chinesische mauer,how long is die chinesische mauer,Naturalness
+cs_040d2bed613718c9,Main,noun_phrase,was there a true bagger vance,Gab es eine echte Bagger-Vance?,a true bagger vance,eine echte Bagger-Vance,was there eine echte Bagger-Vance,Naturalness
+cs_dba27f25969053a3,Main,noun_phrase,is potter county under a burn ban,Ist Potter County unter einem Verbrennungsverbot?,a burn ban,einem Verbrennungsverbot,is potter county under einem Verbrennungsverbot,Naturalness
+cs_1b52a514a924de74,Main,content_word,which planet is colder saturn or neptune,welcher Planet ist kälter Saturn oder Neptun,colder,kälter,which planet is kälter saturn or neptune,Naturalness
+cs_73201a828bcae64c,Main,noun_phrase,is staging environment qa?,ist die Staging-Umgebung qa?,environment,Staging-Umgebung,is staging Staging-Umgebung qa?,Meaning; Same info need
+cs_2e84aaf94bc93e92,Main,verb_phrase,does eating a meal affect blood pressure,Beeinflusst das Essen einer Mahlzeit den Blutdruck?,does eating a meal,Beeinflusst das Essen einer Mahlzeit,Beeinflusst das Essen einer Mahlzeit affect blood pressure,Alignment; Naturalness
+cs_699e42664601efba,Main,named_entity,is the sheboygan clinic open,ist die Sheboygan-Klinik geöffnet,the sheboygan clinic,die Sheboygan-Klinik,is die Sheboygan-Klinik open,Naturalness
+cs_aac6218942d929ac,Main,verb_phrase,what is ied,was ist ied,what is ied,was ist ied,was ist ied,Naturalness
+cs_23b48d655053aceb,Main,function_word,what genre of music did johnny cash sing?,Welches Musikgenre hat Johnny Cash gesungen?,did,hat,what genre of music hat johnny cash sing?,Alignment; Naturalness
+cs_d0324730b64a0c14,Main,noun_phrase,tim chapman net worth,Tim Chapman Nettovermögen,net,Nettovermögen,tim chapman Nettovermögen worth,Alignment
+cs_69bcc1d705cbec43,Main,noun_phrase,what is mepap certification,Was ist eine Mepap-Zertifizierung?,mepap certification,Mepap-Zertifizierung,what is Mepap-Zertifizierung,Naturalness
+cs_93ea82a38a0b7557,Main,noun_phrase,what is a good facial cleanser,Was ist ein guter Gesichtsreiniger?,a good facial cleanser,ein guter Gesichtsreiniger,what is ein guter Gesichtsreiniger,Naturalness
+cs_68deffc52d8397e0,Main,content_word,requirements to get a home loan,Voraussetzungen für einen Wohnungsbaukredit,home,Wohnungsbaukredit,requirements to get a Wohnungsbaukredit loan,Alignment; Naturalness
+cs_68333e52c0c36e12,Main,noun_phrase,meaning of yay,Bedeutung von ja,yay,ja,meaning of ja,Naturalness
+cs_e2227a37c477238d,Main,content_word,what is a unit step response,Was ist eine Einheitssprungantwort?,unit,Einheitssprungantwort,what is a Einheitssprungantwort step response,Meaning; Same info need
+cs_437f62d251b5ec98,Main,verb_phrase,how similar is spanish to portuguese,wie ähnlich ist spanisch dem portugiesischen,to portuguese,dem portugiesischen,how similar is spanish dem portugiesischen,Naturalness
+cs_229f1f4ba954c84b,Main,noun_phrase,definition of curfew,Definition von Ausgangssperre,curfew,Ausgangssperre,definition of Ausgangssperre,Naturalness
+cs_752a91ab87759a4c,Main,noun_phrase,technology working group definition,Definition der Technologie-Arbeitsgruppe,technology working group definition,Definition der Technologie-Arbeitsgruppe,Definition der Technologie-Arbeitsgruppe,Naturalness
+cs_9a1f9a86969db127,Main,noun_phrase,how much to have your house reshingled,"wie viel kostet es, dein haus neu schindeln zu lassen?",your house,dein haus neu,how much to have dein haus neu reshingled,Meaning; Naturalness; Same info need
+cs_fd75c8adc875df4b,Main,named_entity,how many tablespoons in one fourth cup?,wie viele Esslöffel in einer vierten Tasse?,one fourth cup,einer vierten Tasse,how many tablespoons in einer vierten Tasse?,Alignment; Meaning; Same info need
+cs_1fe42ae8ddecc7a3,Main,content_word,can dolphins smell,können delfine riechen?,smell,riechen,can dolphins riechen,Naturalness
+cs_3bd59629b9203374,Main,function_word,who planned caesar's death,wer plante den tod von caesar,'s,den,who planned caesarden death,Alignment; Meaning; Naturalness
+cs_a702f2d6a82ba2b6,Main,content_word,cost of cbs all access on roku,Kosten für cbs alle Zugriffe auf roku,access,Zugriffe,cost of cbs all Zugriffe on roku,Naturalness; Same info need
+cs_5a5efd8eaeb0d2c3,Main,function_word,diy stucco onto concrete block,DIY Stuck auf Betonblock,onto,auf,diy stucco auf concrete block,Naturalness
+cs_9e4724d7ca5f1f07,Main,named_entity,protein diet definition,Definition der Proteindiät,protein diet,Proteindiät,Proteindiät definition,Naturalness
+cs_5e1cf18290db9c59,Main,named_entity,apria healthcare npi number,Apria Healthcare npi-Nummer,apria healthcare npi,Apria Healthcare npi-Nummer,Apria Healthcare npi-Nummer number,Alignment; Naturalness
+cs_bcb59accc29efb62,Main,function_word,difference between mozzarella and cheddar,Unterschied zwischen Mozzarella und Cheddar,and,und,difference between mozzarella und cheddar,Naturalness
+cs_3312d013f333c484,Main,named_entity,Bethel University was founded in what year,In welchem ​​Jahr wurde die Bethel University gegründet?,what year,welchem ​​Jahr,Bethel University was founded in welchem ​​Jahr,Alignment; Naturalness
+cs_f15a8a1cc41657bb,Main,content_word,what are broker services,Was sind Maklerdienste?,broker,Maklerdienste,what are Maklerdienste services,Alignment; Naturalness
+cs_b05b53743eb2a6a4,Main,verb_phrase,what type of areas do rattlesnakes live in,In welchen Gegenden leben Klapperschlangen?,live in,In welchen Gegenden leben,what type of areas do rattlesnakes In welchen Gegenden leben,Alignment; Meaning; Naturalness; Same info need
+cs_3a3bb494ffdaa8e4,Main,content_word,what is dolly parton's skin secret,Was ist das Hautgeheimnis von Dolly Parton?,skin,Hautgeheimnis,what is dolly parton's Hautgeheimnis secret,Meaning; Same info need
+cs_2d2aab6c9248d60e,Main,function_word,what do demographers study and predict,was studieren und prognostizieren demographen?,and,und,what do demographers study und predict,Naturalness
+cs_cfb975ae18775c56,Main,noun_phrase,smoking teeth oral cancer,Rauchen Zähne Mundkrebs,teeth oral cancer,Mundkrebs,smoking Mundkrebs,Alignment; Meaning; Naturalness; Same info need
+cs_23cb74de76f1d38f,Main,named_entity,"who unified italy mazzini,garibaldi or cavour","wer vereinte italien mazzini, garibaldi oder cavour",italy,italien,"who unified italien mazzini,garibaldi or cavour",Naturalness
+cs_657d098d7a41cab9,Main,noun_phrase,what is methylphenidate generic for,wofür ist methylphenidat generisch?,what,wofür,wofür is methylphenidate generic for,Alignment; Naturalness
+cs_aed84dead3e8b0a1,Main,content_word,different kinds of spruce trees,verschiedene Fichtenarten,spruce,Fichtenarten,different kinds of Fichtenarten trees,Alignment; Naturalness
+cs_4ff70f813dc0932e,Main,function_word,where in philadelphia did kevin hart grow up,wo in philadelphia ist kevin hart aufgewachsen,did,ist,where in philadelphia ist kevin hart grow up,Alignment; Naturalness
+cs_6babd038cab74c04,Main,function_word,cures that work for mites on dogs homemade,"Heilmittel, die gegen Milben bei Hunden wirken hausgemacht",for,gegen,cures that work gegen mites on dogs homemade,Naturalness
+cs_69d1d7d8a6b2e818,Main,content_word,what does the root word tele mean,was bedeutet das wurzelwort tele?,root,wurzelwort,what does the wurzelwort word tele mean,Alignment; Naturalness
+cs_fc66c8331c418618,Main,verb_phrase,leading causes of death in united states,Haupttodesursachen in den Vereinigten Staaten,leading,Haupttodesursachen,Haupttodesursachen causes of death in united states,Alignment; Naturalness
+cs_f37b46e87768740d,Main,noun_phrase,what year declaration of independence,in welchem ​​Jahr Unabhängigkeitserklärung,independence,Unabhängigkeitserklärung,what year declaration of Unabhängigkeitserklärung,Alignment; Naturalness
+cs_3d866426fda3ab53,Main,named_entity,what is the annual fee for spirit,Wie hoch ist die Jahresgebühr für Spirit,annual,Jahresgebühr,what is the Jahresgebühr fee for spirit,Meaning; Same info need
+cs_6d98f2f751160754,Main,function_word,current price of soybeans,aktueller Preis für Sojabohnen,of,für,current price für soybeans,Naturalness
+cs_e1af466e11ce92ef,Main,content_word,calories in ham sandwich,Kalorien in Schinkensandwich,sandwich,Schinkensandwich,calories in ham Schinkensandwich,Alignment; Naturalness
+cs_2be2a09dedd665f7,Main,function_word,productive efficiency occurs when price,"Produktiveffizienz tritt ein, wenn Preis",when,wenn,productive efficiency occurs wenn price,Naturalness
+cs_c2ffdebe58a24d61,Main,verb_phrase,different art tools to create a painting,"verschiedene Kunstwerkzeuge, um ein Gemälde zu erstellen",to create a painting,ein Gemälde zu erstellen,different art tools ein Gemälde zu erstellen,Alignment
+cs_0ae0acb90b959014,Main,content_word,welding job companies in houston,Schweißjobfirmen in Houston,companies,Schweißjobfirmen,welding job Schweißjobfirmen in houston,Meaning; Same info need
+cs_04eda793b3a923a7,Main,content_word,what is radiofrequency ablation?,Was ist Radiofrequenzablation?,radiofrequency,Radiofrequenzablation,what is Radiofrequenzablation ablation?,Alignment; Naturalness
+cs_c4ee8dc932a0f4b7,Main,noun_phrase,is an american staffordshire a pitbull,ist ein amerikanischer Staffordshire ein Pitbull,an american staffordshire,ein amerikanischer Staffordshire,is ein amerikanischer Staffordshire a pitbull,Naturalness
+cs_52d8f769fd572533,Main,verb_phrase,why does yahoo keep freezing,warum friert yahoo immer wieder ein?,freezing,friert,why does yahoo keep friert,Alignment; Naturalness
+cs_a176dfe6a4548e2e,Main,function_word,what is java for,wofür ist Java?,for,wofür,what is java wofür,Alignment; Naturalness
+cs_5301b1b49278294b,Main,noun_phrase,maluma height and weight,maluma größe und gewicht,maluma height,maluma größe,maluma größe and weight,Naturalness
+cs_7ced0424774e21cf,Main,named_entity,what actress died yesterday?,Welche Schauspielerin ist gestern gestorben?,yesterday,gestern,what actress died gestern?,Naturalness
+cs_17d2fb3921a214b6,Main,function_word,"distance in miles pittsburgh, pa to new york","Entfernung in Meilen Pittsburgh, pa nach New York",to,nach,"distance in miles pittsburgh, pa nach new york",Naturalness
+cs_f529b4fe2cd1c674,Main,function_word,what do wolves and dogs have in common,Was haben Wölfe und Hunde gemeinsam,and,und,what do wolves und dogs have in common,Naturalness
+cs_b7a8373fd40b9bce,Main,verb_phrase,when is the real id required to fly,"wann ist der echte ausweis erforderlich, um zu fliegen?",to fly,zu fliegen,when is the real id required zu fliegen,Naturalness
+cs_4b69c3fc0081b36b,Main,noun_phrase,does risperidone cause weight gain,Verursacht Risperidon Gewichtszunahme?,weight gain,Gewichtszunahme,does risperidone cause Gewichtszunahme,Naturalness
+cs_e942f80575cd7061,Main,content_word,where is nym in nym's stronghold,Wo ist Nym in Nyms Festung?,stronghold,Festung,where is nym in nym's Festung,Alignment; Meaning; Naturalness
+cs_b2bc99a3faaa6174,Main,named_entity,oh how tall is mount kenya.,"Oh, wie hoch ist Mount Kenia.",mount kenya,Mount Kenia,oh how tall is Mount Kenia.,Naturalness
+cs_34f05e6a56cb7726,Main,noun_phrase,how much does right at home pay,wie viel zahlt man direkt zu hause,home pay,direkt zu hause,how much does right at direkt zu hause,Alignment; Meaning; Naturalness; Same info need
+cs_ba657c58abd515ac,Main,noun_phrase,convert wh to joules,rechne wh in joule um,joules,joule,convert wh to joule,Naturalness
+cs_4a1a557b46fcb2ff,Main,function_word,valve of hasner,ventil von hasner,of,von,valve von hasner,Naturalness
+cs_d7b2f168bbc1cae6,Main,noun_phrase,weather in anacortes wa,wetter in anacortes wa,weather,wetter,wetter in anacortes wa,Naturalness
+cs_796432267c35edb8,Main,content_word,what is the purpose of a grand jury,Was ist der Zweck einer Grand Jury?,purpose,Zweck,what is the Zweck of a grand jury,Naturalness
+cs_fafe75c48b8ea07f,Main,noun_phrase,windstream troubleshooting phone number,Telefonnummer zur Fehlerbehebung bei Windstrom,phone number,Telefonnummer,windstream troubleshooting Telefonnummer,Naturalness
+cs_fb1d1f89c4937386,Main,noun_phrase,calculate days past ovulation,Tage nach dem Eisprung berechnen,days,Tage,calculate Tage past ovulation,Naturalness
+cs_8c3eb44ea10c93b9,Main,named_entity,vietnamese a happy new year,Vietnamesisch ein frohes neues Jahr,new year,neues Jahr,vietnamese a happy neues Jahr,Naturalness
+cs_4b9a95b1df0435a2,Main,verb_phrase,does reverse osmosis remove chloramines?,Entfernt Umkehrosmose Chloramine?,remove chloramines,Entfernt Umkehrosmose Chloramine,does reverse osmosis Entfernt Umkehrosmose Chloramine?,Alignment; Meaning; Naturalness; Same info need
+cs_73c12057a5d99b39,Main,noun_phrase,is asperger's under a new dsm,ist Asperger unter einem neuen dsm,a new dsm,einem neuen dsm,is asperger's under einem neuen dsm,Naturalness
+cs_9786ab69d25168c4,Main,noun_phrase,amount of fluoride recommended aap,empfohlene Fluoridmenge aap,fluoride,Fluoridmenge,amount of Fluoridmenge recommended aap,Alignment; Naturalness
+cs_0e28974938e70657,Main,content_word,what are the weight an ankole cattle,Was wiegt ein Ankole-Rind?,ankole,Ankole-Rind,what are the weight an Ankole-Rind cattle,Alignment; Naturalness
+cs_07dfc8447d82a21a,Main,noun_phrase,where is metro ny distribution center,wo ist metro ny vertriebszentrum,distribution,vertriebszentrum,where is metro ny vertriebszentrum center,Meaning; Same info need
+cs_62a3cc958e51558b,Main,named_entity,how many miles between mobile and destin beach,wie viele Meilen zwischen Handy und Zielstrand,destin beach,Zielstrand,how many miles between mobile and Zielstrand,Naturalness; Same info need
+cs_ec30e140b382025c,Main,content_word,business identification number bin,Geschäftsidentifikationsnummer bin,number,Geschäftsidentifikationsnummer,business identification Geschäftsidentifikationsnummer bin,Alignment; Naturalness
+cs_5807001471220d4f,Main,content_word,which is the original delmonico's,das ist das original delmonico's,delmonico,delmonico's,which is the original delmonico's's,Meaning; Same info need
+cs_0d81d8e876efca29,Main,noun_phrase,what is a character attribute,was ist ein charakterattribut,a character attribute,ein charakterattribut,what is ein charakterattribut,Naturalness
+cs_5a588b6e0a812b0d,Main,verb_phrase,can birth control cause hormonal imbalance,Kann die Geburtenkontrolle ein hormonelles Ungleichgewicht verursachen?,birth control,Geburtenkontrolle,can Geburtenkontrolle cause hormonal imbalance,Naturalness
+cs_f0549aa2fc1dfe72,Main,verb_phrase,coloring pages numbers,Malvorlagen Zahlen,coloring,Malvorlagen,Malvorlagen pages numbers,Alignment; Naturalness
+cs_07c3a239e6f4a533,Main,verb_phrase,dcu routing number',DCU-Routing-Nummer',routing number,DCU-Routing-Nummer,dcu DCU-Routing-Nummer',Alignment; Naturalness
+cs_0e047e9ea5f4eb42,Main,function_word,average loan payment for car,durchschnittliche Kreditzahlung für Auto,for,für,average loan payment für car,Naturalness
+cs_f312aa7c8528af6c,Main,verb_phrase,how to grind valve seats,wie man Ventilsitze schleift,valve,Ventilsitze,how to grind Ventilsitze seats,Alignment; Naturalness
+cs_34333509725aebe4,Main,noun_phrase,how to merge 2 excel files,So führen Sie 2 Excel-Dateien zusammen,2 excel files,2 Excel-Dateien,how to merge 2 Excel-Dateien,Naturalness
+cs_84c030bdeabc83d7,Main,content_word,what is a tsp?,was ist ein TL?,tsp,TL,what is a TL?,Naturalness
+cs_2696e641b9d37d5e,Main,noun_phrase,tire wear patterns and causes,Reifenverschleißmuster und Ursachen,tire,Reifenverschleißmuster,Reifenverschleißmuster wear patterns and causes,Alignment; Naturalness
+cs_7e8e1e0186357f45,Main,noun_phrase,job applicant definition,Bewerberdefinition,job applicant definition,Bewerberdefinition,Bewerberdefinition,Naturalness
+cs_b1991be9dcbb8941,Main,content_word,does crestor cause a cough,verursacht Crestor Husten?,cough,Husten,does crestor cause a Husten,Naturalness
+cs_5248b388f769c26c,Main,named_entity,cinnamon honey and lemon benefits,Vorteile von Zimthonig und Zitrone,cinnamon honey,Zimthonig und Zitrone,Zimthonig und Zitrone and lemon benefits,Meaning; Same info need
+cs_48267cbfa1bbfa8b,Main,function_word,house is settling and outside wall is cracked,Haus setzt sich ab und Außenwand ist gerissen,and,und,house is settling und outside wall is cracked,Naturalness
+cs_3554dd6ac6a83cfa,Main,noun_phrase,is milk ok for cats,ist milch ok für katzen,cats,katzen,is milk ok for katzen,Naturalness
+cs_335026a3fc34031d,Main,verb_phrase,how many humans have tigers killed?,Wie viele Menschen haben Tiger getötet?,killed,getötet,how many humans have tigers getötet?,Naturalness
+cs_0e3ab2401f4bb5ff,Main,function_word,definition of ally,Definition von Verbündeter,of,von,definition von ally,Naturalness
+cs_0f01e4bd2c920459,Main,function_word,what does monkey mean in china,Was bedeutet Affe in China?,does,bedeutet,what bedeutet monkey mean in china,Meaning; Same info need
+cs_e86ff717192518d1,Main,content_word,dental assistant salary course cost,Gehaltskurs für Zahnarzthelferin,dental,Zahnarzthelferin,Zahnarzthelferin assistant salary course cost,Meaning; Same info need
+cs_2f440973a9636066,Main,content_word,what is bmc neuroscience,was ist bmc neurowissenschaft?,neuroscience,neurowissenschaft,what is bmc neurowissenschaft,Naturalness
+cs_48b6da7d98c54fdd,Main,content_word,how many khz are in a mhz,wieviel khz hat ein mhz,many,wieviel,how wieviel khz are in a mhz,Alignment; Naturalness
+cs_4d9c769fa9766f84,Main,named_entity,what voltage is used in switzerland,welche spannung wird in der schweiz verwendet,switzerland,schweiz,what voltage is used in schweiz,Naturalness
+cs_34e833b96df33eb7,Main,content_word,what is a mortgage derivative security,Was ist ein Hypothekenderivat?,mortgage,Hypothekenderivat,what is a Hypothekenderivat derivative security,Alignment; Naturalness
+cs_3410eee0bec47cef,Main,content_word,what do cpa's earn,was verdienen cpas,earn,verdienen,what do cpa's verdienen,Naturalness
+cs_46b770f3b68b6824,Main,noun_phrase,definition of routine foot care,Definition von Routine-Fußpflege,routine foot care,Routine-Fußpflege,definition of Routine-Fußpflege,Naturalness
+cs_44e5387af27d9eac,Main,noun_phrase,what is technology world,was ist technologiewelt,technology world,technologiewelt,what is technologiewelt,Naturalness
+cs_ee9664acfc949fa6,Main,named_entity,who was the commanding general in north africa,wer war der kommandierende general in nordafrika?,north africa,nordafrika,who was the commanding general in nordafrika,Naturalness
+cs_cc32845f016b26f9,Main,content_word,what is a dapple dog,Was ist ein Apfelschimmel?,dapple,Apfelschimmel,what is a Apfelschimmel dog,Alignment; Meaning; Naturalness; Same info need
+cs_c5e88276a28f0180,Main,named_entity,types of java fonts,Arten von Java-Schriftarten,java fonts,Java-Schriftarten,types of Java-Schriftarten,Naturalness
+cs_6fb7fa841d501d52,Main,verb_phrase,wind direction and speed definition,Windrichtungs- und Geschwindigkeitsdefinition,speed definition,Geschwindigkeitsdefinition,wind direction and Geschwindigkeitsdefinition,Naturalness
+cs_8953a9ece83524bd,Main,noun_phrase,how to reach jamnagar to somnath temple,Wie erreicht man Jamnagar zum Somnath-Tempel?,temple,Somnath-Tempel,how to reach jamnagar to somnath Somnath-Tempel,Alignment; Naturalness
+cs_1908f41933a5456c,Main,noun_phrase,vermont casting group phone number,Telefonnummer der Castinggruppe in Vermont,group phone number,Telefonnummer der Castinggruppe,vermont casting Telefonnummer der Castinggruppe,Alignment; Naturalness
+cs_39e4e56e2eb0775a,Main,content_word,what form of currency does belize,Welche Währungsform hat Belize?,form,Währungsform,what Währungsform of currency does belize,Alignment; Naturalness
+cs_89aea2fcc48e33c4,Main,noun_phrase,types racing go kart,Typen Rennen Go-Kart,types,Typen,Typen racing go kart,Naturalness
+cs_70f3397a24663044,Main,verb_phrase,detox bath ingredients epsom salt,Entgiftungsbad Zutaten Bittersalz,detox bath ingredients epsom salt,Entgiftungsbad Zutaten Bittersalz,Entgiftungsbad Zutaten Bittersalz,Naturalness
+cs_d8cafe350e32fe41,Main,noun_phrase,kyna name meaning,kyna name bedeutung,meaning,bedeutung,kyna name bedeutung,Naturalness
+cs_48f0f46a6e0b0bf4,Main,verb_phrase,when was the broken road written,wann wurde die kaputte straße geschrieben,written,geschrieben,when was the broken road geschrieben,Naturalness
+cs_920846c8786ea5ff,Main,function_word,taxes what does donation go under,Steuern unter was geht eine Spende?,under,unter,taxes what does donation go unter,Naturalness
+cs_8f12af8e288bd653,Main,noun_phrase,mouth sores from dental work,wunden im mund von zahnarbeiten,mouth sores,wunden,wunden from dental work,Alignment; Meaning; Same info need
+cs_a43b90ee0e2b5970,Main,content_word,when was tom sawyer written,wann wurde tom sahyer geschrieben,sawyer,sahyer,when was tom sahyer written,Alignment; Meaning; Same info need
+cs_20b8aba74a4c4bbc,Main,noun_phrase,how is gold used in science,Wie wird Gold in der Wissenschaft verwendet?,science,Wissenschaft,how is gold used in Wissenschaft,Naturalness
+cs_a950b0c2a6a0d0c8,Main,verb_phrase,what is surety bond and how it works,Was ist eine Bürgschaft und wie funktioniert sie?,how it works,wie funktioniert sie,what is surety bond and wie funktioniert sie,Naturalness
+cs_3e02511628d8297c,Main,verb_phrase,where is tri state college located,Wo befindet sich das Tri State College?,located,sich,where is tri state college sich,Alignment; Meaning; Naturalness; Same info need
+cs_73918f574829b9ea,Main,content_word,who is nicole kidman's husband,wer ist nicole kidmans ehemann,kidman,kidmans,who is nicole kidmans's husband,Alignment; Naturalness
+cs_413fc338d81e36c7,Main,noun_phrase,what age does your wisdom teeth come in,in welchem ​​alter haben deine weisheitszähne,what age,welchem ​​alter,welchem ​​alter does your wisdom teeth come in,Alignment; Naturalness
+cs_d7ea78db646793c2,Main,verb_phrase,definition of taking minutes,Definition von Protokoll nehmen,taking minutes,Protokoll,definition of Protokoll,Alignment; Meaning; Naturalness; Same info need
+cs_b9b1854d0dacdb7e,Main,noun_phrase,rent in amsterdam prices,mieten in amsterdam preise,amsterdam prices,amsterdam preise,rent in amsterdam preise,Naturalness
+cs_b682561649f3d620,Main,content_word,what is rotator cuff tendonitis,Was ist eine Sehnenentzündung der Rotatorenmanschette?,rotator,Rotatorenmanschette,what is Rotatorenmanschette cuff tendonitis,Alignment; Naturalness
+cs_4c1af3c8a10962db,Main,verb_phrase,is dylan o'brien related to adam brody,ist dylan o'brien verwandt mit adam brody,related to adam brody,verwandt mit adam brody,is dylan o'brien verwandt mit adam brody,Naturalness
+cs_5c11711a720e6a24,Main,noun_phrase,centra credit union routing number,Centra Credit Union Routing-Nummer,number,Routing-Nummer,centra credit union routing Routing-Nummer,Alignment; Naturalness
+cs_7f9a65557174e31e,Main,content_word,what county is polson montana in?,in welchem ​​bezirk liegt polson montana?,county,​​bezirk,what ​​bezirk is polson montana in?,Alignment

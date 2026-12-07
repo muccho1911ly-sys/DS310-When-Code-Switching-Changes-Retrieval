@@ -1,0 +1,8 @@
+{
+  "python": "3.13.18",
+  "spacy": "3.8.18",
+  "en_pipeline": "3.8.0",
+  "de_pipeline": "3.8.0",
+  "selected_n_seeds": 0,
+  "align_n_seeds": 0
+}

@@ -1,0 +1,18 @@
+﻿metric,value,provenance
+Generated candidates,15386,GĐ2 cs_candidates.csv
+Unique semantic seeds in generated pool,5283,GĐ2 cs_candidates.csv
+Human-annotated GĐ2 cases,500,GĐ2 consensus + adjudication queue
+Round04–Round08 individually logged reviews,742,Five review CSV files
+Round03 reviewed cases (reported only),120,User-provided transcript; no per-candidate log
+Distinct candidate IDs observable in any source,1430,"Union of GĐ2 500, R4–R8 review logs, 1049 accepted; minimum"
+Total accepted after 49 reserve added,1049,1049 cumulative + reserve
+Human three-annotator exact consensus cases,102,GĐ2 gold_subset_consensus.csv
+User-reviewed without 3-human consensus evidence,947,Verification registry
+Naturalness=2,983,1049 accepted
+Naturalness=3,66,1049 accepted
+"Full-query replacements, outside main scope",8,Exact span covers entire original query
+Eligible local replacements,1041,1049 minus 8
+Inherited positive qrel rows,1123,H02 qrels.csv
+Seed IDs with all qrels found in both corpora,1049,H02 document IDs EN and DE
+Manually reverified passage-level qrels,0,No adjudication source supplied
+Manually validated hard negatives,0,No hard-negative annotation supplied

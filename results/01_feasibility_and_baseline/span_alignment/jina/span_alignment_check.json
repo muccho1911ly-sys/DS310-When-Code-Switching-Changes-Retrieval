@@ -1,0 +1,31 @@
+{
+  "model": "Jina-ColBERT-v2",
+  "checkpoint": "jinaai/jina-colbert-v2",
+  "status": "PASS",
+  "query": "what are the symptoms of a Herzinfarkt",
+  "document": "Typische Symptome eines Herzinfarkts sind Brustschmerzen und Atemnot.",
+  "span": "Herzinfarkt",
+  "char_start": 27,
+  "char_end": 38,
+  "span_tokens": [
+    "▁Herz",
+    "infarkt"
+  ],
+  "encoder_token_positions": [
+    8,
+    9
+  ],
+  "scoring_vector_indices": [
+    8,
+    9
+  ],
+  "span_vector_count": 2,
+  "total_scoring_vectors": 32,
+  "span_contribution": 1.5383538007736206,
+  "rest_contribution": 19.71107518672943,
+  "maxsim_manual": 21.24942970275879,
+  "maxsim_native": 21.24942970275879,
+  "maxsim_abs_error": 0.0,
+  "mode": "maxsim",
+  "note": "PASS trên mẫu; expansion được tính ở phần rest, không quy cho span"
+}

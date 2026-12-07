@@ -1,0 +1,6 @@
+{
+  "query": "what are the symptoms of a Herzinfarkt",
+  "span": "Herzinfarkt",
+  "document": "Typische Symptome eines Herzinfarkts sind Brustschmerzen und Atemnot.",
+  "checkpoint": "hltcoe/plaidx-large-neuclir-mtd-mix-entries-mt5xxl-engeng"
+}

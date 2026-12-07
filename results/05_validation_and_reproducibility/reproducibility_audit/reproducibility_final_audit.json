@@ -1,0 +1,87 @@
+{
+  "created_utc": "2026-11-19T20:28:24.678265+00:00",
+  "status": "INCOMPLETE_RESEARCH_VALIDATION",
+  "source": "frozen Stage3 rankings and Stage5 actual embeddings",
+  "AI_labels_not_human_adjudication": true,
+  "four_workstreams": {
+    "qrels": {
+      "status": "COMPLETE_AI_TARGETED_SENSITIVITY",
+      "not_human_gold": true,
+      "not_full_relevance_pool": true
+    },
+    "A_jina": {
+      "status": "COMPLETE_GPU_SETTING",
+      "n_paraphrase_seeds": 96,
+      "n_repro_checks": 30,
+      "exact_top10_repro_rate": 1.0,
+      "repro_score_max_abs_diff": 4.999982650133461e-10,
+      "human_semantic_approval_required": false,
+      "paraphrase_source": "single_AI_semantic_proposals_NOT_human_verified"
+    },
+    "A_colbertv2": {
+      "status": "COMPLETE_GPU_SETTING",
+      "n_paraphrase_seeds": 96,
+      "n_repro_checks": 30,
+      "exact_top10_repro_rate": 1.0,
+      "repro_score_max_abs_diff": 3.815085937830531e-06,
+      "human_semantic_approval_required": false,
+      "paraphrase_source": "single_AI_semantic_proposals_NOT_human_verified"
+    },
+    "A_colbertx": {
+      "status": "COMPLETE_GPU_SETTING",
+      "n_paraphrase_seeds": 96,
+      "n_repro_checks": 30,
+      "exact_top10_repro_rate": 0.8333333333333334,
+      "repro_score_max_abs_diff": 0.053129195797851025,
+      "human_semantic_approval_required": false,
+      "paraphrase_source": "single_AI_semantic_proposals_NOT_human_verified"
+    },
+    "B_jina": {
+      "status": "COMPLETE_GPU_SETTING",
+      "n_paraphrase_seeds": 96,
+      "n_repro_checks": 30,
+      "exact_top10_repro_rate": 1.0,
+      "repro_score_max_abs_diff": 4.999982650133461e-10,
+      "human_semantic_approval_required": false,
+      "paraphrase_source": "single_AI_semantic_proposals_NOT_human_verified"
+    },
+    "B_colbertv2": {
+      "status": "COMPLETE_GPU_SETTING",
+      "n_paraphrase_seeds": 96,
+      "n_repro_checks": 30,
+      "exact_top10_repro_rate": 1.0,
+      "repro_score_max_abs_diff": 3.815150389385735e-06,
+      "human_semantic_approval_required": false,
+      "paraphrase_source": "single_AI_semantic_proposals_NOT_human_verified"
+    },
+    "B_colbertx": {
+      "status": "COMPLETE_GPU_SETTING",
+      "n_paraphrase_seeds": 96,
+      "n_repro_checks": 30,
+      "exact_top10_repro_rate": 0.9333333333333333,
+      "repro_score_max_abs_diff": 0.023380279552736027,
+      "human_semantic_approval_required": false,
+      "paraphrase_source": "single_AI_semantic_proposals_NOT_human_verified"
+    },
+    "english_paraphrase": {
+      "n_gpu_settings_complete": 6,
+      "expected_settings": 6,
+      "input_control_status": "single AI proposal; 4 unsure excluded; no human approval"
+    },
+    "reproducibility": {
+      "n_gpu_settings_complete": 6,
+      "status": "FRESH_PROCESS_SAME_IMPLEMENTATION_NOT_FULL_INDEPENDENT_REPRO",
+      "note": "A new Kaggle GPU session plus checkpoint revision pin and a second independent implementation are needed for strict independent reproducibility."
+    },
+    "maxsim_alignment": {
+      "models_with_native_token_capture": 3,
+      "case_audit_rows": 36,
+      "fully_verified_token_vector_cases": 0,
+      "status": "NATIVE_ID_DIAGNOSTICS_CANDIDATE_ONLY; no automatic lexical-vector verification"
+    }
+  },
+  "technical_automation_completed": true,
+  "research_gold_adjudication_complete": false,
+  "verified_token_alignment_complete": false,
+  "research_validation_complete": false
+}

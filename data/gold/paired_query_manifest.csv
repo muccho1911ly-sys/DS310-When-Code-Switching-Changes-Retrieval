@@ -1,0 +1,1042 @@
+﻿seed_id,pair_id,data_split,query_id_en,query_id_cs,original_query,cs_query,span_type,switch_position,source_n_words,naturalness,three_human_consensus,qrels_semantically_verified
+s1017529,cs_3a31c362468adfe8,exploration,s1017529-en,s1017529-en-cs,what to do for a sore wrist,what to do bei a sore wrist,function_word,middle,1,2,Yes,No
+s509907,cs_e941bce773b7c59e,exploration,s509907-en,s509907-en-cs,synonyms for earth day,synonyms for Tag der Erde,named_entity,middle,2,3,Not evidenced,No
+s1084086,cs_36449a2f3755e778,exploration,s1084086-en,s1084086-en-cs,cause of the bipolar disorder,cause of the bipolaren disorder,content_word,middle,1,2,Yes,No
+s837467,cs_da6076b5a908e6ac,exploration,s837467-en,s837467-en-cs,what is the oldest constitutional republic,what is the älteste constitutional republic,content_word,start,1,2,Yes,No
+s293421,cs_57e1d6d0dc6367fe,exploration,s293421-en,s293421-en-cs,how many players on a women's lacrosse team,how many players on einem Damen-Lacrosse-Team,noun_phrase,middle,5,2,Not evidenced,No
+s839488,cs_c301a8bb1634c206,exploration,s839488-en,s839488-en-cs,what is the plural of kohlrabies,Was is the plural of kohlrabies,noun_phrase,start,1,2,Yes,No
+s1082893,cs_ea0b71973c1a3be6,confirmation,s1082893-en,s1082893-en-cs,what does svi stand for on p&l,what does svi stand for auf p&l,function_word,end,1,2,Yes,No
+s61277,cs_20fa094f5a662d1f,exploration,s61277-en,s61277-en-cs,calories per brat,calories pro brat,function_word,middle,1,2,Not evidenced,No
+s626701,cs_13b30a5613d04179,exploration,s626701-en,s626701-en-cs,what do you mean by crude,what do you mean mit crude,function_word,end,1,2,Yes,No
+s454258,cs_ec127982aa858899,development,s454258-en,s454258-en-cs,minimum age to play ncaa sports,minimum age ncaa sports zu spielen,verb_phrase,middle,4,2,Not evidenced,No
+s509730,cs_da5194a390c2c937,confirmation,s509730-en,s509730-en-cs,synonym for the word evaluate,synonym for the Wort evaluate,content_word,middle,1,2,Not evidenced,No
+s891082,cs_68c0d10b002a9062,exploration,s891082-en,s891082-en-cs,what removes plaque from arteries,was removes plaque from arteries,noun_phrase,start,1,2,Yes,No
+s1088254,cs_953a8fd61d2394ad,development,s1088254-en,s1088254-en-cs,weather in santo domingo in feb,weather in santo domingo im feb,function_word,end,1,2,Yes,No
+s53991,cs_abccb175ae0b5107,exploration,s53991-en,s53991-en-cs,biomedical scientist salary uk per hour,biomedical scientist salary uk pro hour,function_word,end,1,2,Not evidenced,No
+s1095377,cs_4d8f24f9d4219078,confirmation,s1095377-en,s1095377-en-cs,how much waste does the average american make,how viel waste does the average american make,content_word,start,1,2,Yes,No
+s1003213,cs_57221a0d1ff52c5c,exploration,s1003213-en,s1003213-en-cs,when wa american blues originated,when wa amerikanische blues originated,named_entity,start,1,2,Yes,No
+s328072,cs_857e93809639e67b,confirmation,s328072-en,s328072-en-cs,how much square footage per employee,how much square footage per Mitarbeiter,noun_phrase,end,1,2,Not evidenced,No
+s998802,cs_ad326310db327520,confirmation,s998802-en,s998802-en-cs,where is iron located in a plant body,where is iron located in einem pflanzenkörper,noun_phrase,end,3,2,Not evidenced,No
+s1078920,cs_3d54aba509d5f22a,development,s1078920-en,s1078920-en-cs,women benefits from taking dim,women benefits from Einnahme von Dim,verb_phrase,middle,2,2,Not evidenced,No
+s1087238,cs_416fa588374f136c,development,s1087238-en,s1087238-en-cs,what are some tissues found in the skin,what are some tissues findet man in der Haut,verb_phrase,middle,4,2,Yes,No
+s1087675,cs_3c8e23e318a79061,exploration,s1087675-en,s1087675-en-cs,what are deposit solutions banking,what sind deposit solutions banking,function_word,start,1,2,Yes,No
+s585165,cs_14d9cda493475a7b,confirmation,s585165-en,s585165-en-cs,what causes achy eyes,what causes schmerzende augen,noun_phrase,middle,2,3,Not evidenced,No
+s999385,cs_a1cac8d1d6ca0b75,confirmation,s999385-en,s999385-en-cs,where is cabo de hornos?,Wo is cabo de hornos?,function_word,start,1,2,Yes,No
+s244808,cs_de62c9db2cfe8084,exploration,s244808-en,s244808-en-cs,how long do dissolvable stitches take,how lange do dissolvable stitches take,content_word,start,1,2,Yes,No
+s959228,cs_73ffc77c2b6ff81b,exploration,s959228-en,s959228-en-cs,when was outlet founded thurman,when was outlet gegründet thurman,named_entity,middle,2,2,Yes,No
+s116517,cs_7936bc89a9c22a7f,development,s116517-en,s116517-en-cs,deepest voice ever,tiefste Stimme ever,noun_phrase,start,2,2,Not evidenced,No
+s637208,cs_ed18f9a45adbb51c,exploration,s637208-en,s637208-en-cs,what does excel isna mean,what does excel isna bedeutet,content_word,end,1,2,Yes,No
+s993320,cs_4c806b20818b333f,exploration,s993320-en,s993320-en-cs,which quarks have a positive charge,which quarks haben a positive charge,content_word,middle,1,2,Yes,No
+s107077,cs_7755ddfcbd17c10a,exploration,s107077-en,s107077-en-cs,cost of slate,cost of Schiefer,noun_phrase,middle,1,3,Not evidenced,No
+s456551,cs_158d1cfbc1566c52,exploration,s456551-en,s456551-en-cs,most charming kingdoms to visit,most charming kingdoms zu besuchen,verb_phrase,end,2,2,Not evidenced,No
+s1083690,cs_975f5ee7d4038449,exploration,s1083690-en,s1083690-en-cs,what does hispanic mean?,what does hispanisch mean?,named_entity,middle,1,3,Not evidenced,No
+s544974,cs_e12eed50d96791b9,exploration,s544974-en,s544974-en-cs,weather in malaga spain in april,weather in malaga spain im april,function_word,end,1,2,Yes,No
+s424898,cs_106231860907da66,confirmation,s424898-en,s424898-en-cs,is suffering from anxiety a mental illness,is suffering from anxiety eine psychische Erkrankung,noun_phrase,middle,3,2,Not evidenced,No
+s482412,cs_d8a370e48f03fa3c,exploration,s482412-en,s482412-en-cs,prodromal psychosis symptoms in adolescents,prodromal psychosis symptoms bei adolescents,function_word,end,1,2,Not evidenced,No
+s1100051,cs_d119f3bce2459c46,exploration,s1100051-en,s1100051-en-cs,health effects of styrofoam cups,gesundheitliche effects of styrofoam cups,content_word,start,1,2,Yes,No
+s1102028,cs_75a96cbe7831a32c,confirmation,s1102028-en,s1102028-en-cs,why is the branch of astronomy important,why is the Zweig of astronomy important,content_word,start,1,2,Not evidenced,No
+s890890,cs_d74028fcdf4800a0,exploration,s890890-en,s890890-en-cs,what region was rome in,welcher region was rome in,noun_phrase,start,2,2,Not evidenced,No
+s837681,cs_68d1bb4478ca1a77,development,s837681-en,s837681-en-cs,what is the opposite of benefit?,what is the Gegenteil of benefit?,content_word,middle,1,2,Not evidenced,No
+s1099391,cs_d71f753b9cdad26a,development,s1099391-en,s1099391-en-cs,how do plasma membranes work,how do Plasmamembranen work,noun_phrase,start,2,3,Not evidenced,No
+s334558,cs_f2d22ce146c18da4,exploration,s334558-en,s334558-en-cs,how old is canada,how old is kanada,named_entity,middle,1,3,Not evidenced,No
+s1037662,cs_cc61c8bb1cec4934,confirmation,s1037662-en,s1037662-en-cs,what is the lemonade cleanse,what is the limonade cleanse,content_word,middle,1,2,Not evidenced,No
+s1095982,cs_c6c34c36548b6e5b,development,s1095982-en,s1095982-en-cs,how much fat is in broccoli,how viel fat is in broccoli,content_word,start,1,2,Yes,No
+s1086296,cs_4d28759eb55a45c3,development,s1086296-en,s1086296-en-cs,what cars does ford build,Welche cars does ford build,function_word,start,1,2,Yes,No
+s1085456,cs_dba48b129f5f0efc,confirmation,s1085456-en,s1085456-en-cs,what county is los lunas,Welche county is los lunas,function_word,start,1,2,Yes,No
+s1092258,cs_1c5a9bb2725f6c34,development,s1092258-en,s1092258-en-cs,neg hx meaning,neg hx bedeutung,content_word,middle,1,3,Not evidenced,No
+s543813,cs_f18b0d5ff807bf81,exploration,s543813-en,s543813-en-cs,weather in cleveland area,weather in Gegend von Cleveland,noun_phrase,middle,2,2,Not evidenced,No
+s1094959,cs_9ef608863ed6a96d,exploration,s1094959-en,s1094959-en-cs,how to achieve sense of belonging,how to achieve sense of Zugehörigkeitsgefühl,verb_phrase,end,1,2,Not evidenced,No
+s548673,cs_2d447945f4ce82c9,exploration,s548673-en,s548673-en-cs,wget http files,wget http-Dateien,noun_phrase,start,2,2,Not evidenced,No
+s196720,cs_393b94778c2a1f45,exploration,s196720-en,s196720-en-cs,graveyard shift meaning,graveyard shift bedeutung,content_word,end,1,3,Not evidenced,No
+s1090043,cs_bd6dd537d71f611c,confirmation,s1090043-en,s1090043-en-cs,temperature in april in bali,temperature in april auf bali,function_word,end,1,2,Yes,No
+s259128,cs_41cc99f4da1f1653,exploration,s259128-en,s259128-en-cs,how long does oxy last,how lange does oxy last,content_word,start,1,2,Yes,No
+s218000,cs_a06e685239f20d0a,development,s218000-en,s218000-en-cs,how do i find my Ip address,how do i find meine IP-Adresse,noun_phrase,middle,3,2,Not evidenced,No
+s1027650,cs_126e8b14c0beabed,exploration,s1027650-en,s1027650-en-cs,what kind of coding does abantecart use?,what kind of coding does abantecart verwendet?,content_word,end,1,2,Yes,No
+s1082653,cs_e7e09a2d6f252170,confirmation,s1082653-en,s1082653-en-cs,what does the rellis campus name mean,what does the rellis campus name bedeutet,content_word,end,1,2,Yes,No
+s860078,cs_b53ec6b1cb549b0b,development,s860078-en,s860078-en-cs,what is va home loan coe,was is va home loan coe,noun_phrase,start,1,2,Yes,No
+s853057,cs_31a1c142c2866270,confirmation,s853057-en,s853057-en-cs,what is the voltage in israel,what is the Spannung in israel,content_word,middle,1,2,Not evidenced,No
+s1092327,cs_bdbab4b56903bb39,confirmation,s1092327-en,s1092327-en-cs,benefits of nasal irrigation,benefits of Nasenspülung,noun_phrase,middle,2,3,Not evidenced,No
+s663950,cs_56aec5150c0355f1,development,s663950-en,s663950-en-cs,what gland secrete epinephrine,what gland sondert epinephrine,content_word,middle,1,2,Yes,No
+s1047592,cs_0b2001259b306bd1,exploration,s1047592-en,s1047592-en-cs,who plays archie's mom on riverdale,who plays archie's mom auf riverdale,function_word,middle,1,2,Yes,No
+s393268,cs_a19e986dc6f3d871,exploration,s393268-en,s393268-en-cs,in banking what is a consumer,in Bankwesen what is a consumer,verb_phrase,start,1,2,Not evidenced,No
+s290091,cs_9d92aa6ca436ceba,confirmation,s290091-en,s290091-en-cs,how many movements in beethoven's moonlight sonata,how many movements in beethovens mondscheinsonate,noun_phrase,middle,4,2,Not evidenced,No
+s987791,cs_06dacac73991f513,exploration,s987791-en,s987791-en-cs,who ran mexico for decades as a dictator?,who ran Mexiko for decades as a dictator?,named_entity,start,1,3,Not evidenced,No
+s1003210,cs_32d208c22d73dec1,confirmation,s1003210-en,s1003210-en-cs,where was president lincoln born,where was präsident lincoln born,noun_phrase,start,2,2,Not evidenced,No
+s1003114,cs_73ddf4272fd4b64a,development,s1003114-en,s1003114-en-cs,where was paul newman born,where was paul newman geboren,content_word,end,1,2,Not evidenced,No
+s1087581,cs_57a5dd5f1f9177fd,exploration,s1087581-en,s1087581-en-cs,calories in serving of jelly,calories in Portion Gelee,verb_phrase,middle,3,2,Not evidenced,No
+s829087,cs_02eaf1466b39a30e,development,s829087-en,s829087-en-cs,what is the luling zip code,what is die Postleitzahl von Luling,noun_phrase,start,4,2,Not evidenced,No
+s1094869,cs_92f6c0a92251d158,confirmation,s1094869-en,s1094869-en-cs,how to pronounce anise,how to pronounce Anis,noun_phrase,end,1,3,Not evidenced,No
+s338637,cs_d05a926b5569ccc6,exploration,s338637-en,s338637-en-cs,how secure is keepass,how secure ist keepass,function_word,middle,1,2,Yes,No
+s956624,cs_7adb418a8c7ba1a3,development,s956624-en,s956624-en-cs,when was alice walker born,when wurde alice walker born,function_word,start,1,2,Yes,No
+s1093540,cs_7dca00cd1e89439b,exploration,s1093540-en,s1093540-en-cs,largest state in usa new twenty,largest state in usa new zwanzig,named_entity,end,1,2,Yes,No
+s31222,cs_7e5c937c9b958894,development,s31222-en,s31222-en-cs,average august temperatures in myrtle beach,durchschnittliche Augusttemperaturen in myrtle beach,noun_phrase,start,3,2,Not evidenced,No
+s780336,cs_b9988136e183addb,exploration,s780336-en,s780336-en-cs,what is orthorexia,what is Orthorexie,noun_phrase,middle,1,3,Not evidenced,No
+s723781,cs_ee5d6b66e7e77e2d,confirmation,s723781-en,s723781-en-cs,what is bicarbonate in a blood test,what is bicarbonate in einem Bluttest,noun_phrase,middle,3,2,Not evidenced,No
+s339981,cs_68035fe98a8aab53,development,s339981-en,s339981-en-cs,how soon to plant after using roundup,how soon to plant after Verwendung von Roundup,verb_phrase,middle,2,2,Not evidenced,No
+s1093621,cs_0dbc5128a1131156,confirmation,s1093621-en,s1093621-en-cs,land clearing average cost per acre,land clearing average cost pro acre,function_word,end,1,2,Not evidenced,No
+s499818,cs_f15f4c6b88b779c4,confirmation,s499818-en,s499818-en-cs,social security disability benefits and va benefits,social security disability benefits and VA-Leistungen,noun_phrase,end,2,3,Not evidenced,No
+s1003351,cs_95855c174319b5b9,confirmation,s1003351-en,s1003351-en-cs,when stimulus generalization occurs,when stimulus generalization auftritt,content_word,end,1,2,Not evidenced,No
+s144682,cs_ce0c36e1c90a4652,exploration,s144682-en,s144682-en-cs,did obama appoint any supreme court judges,did obama appoint irgendwelche Richter am Obersten Gerichtshof,noun_phrase,middle,4,2,Not evidenced,No
+s455456,cs_6b5ba6a4d330b0cc,exploration,s455456-en,s455456-en-cs,molar mass of phenol,molar mass von phenol,function_word,middle,1,2,Not evidenced,No
+s417080,cs_47273b042ab9f946,development,s417080-en,s417080-en-cs,is maia campbell really on drugs,is maia campbell really on drogen,noun_phrase,end,1,2,Not evidenced,No
+s1075156,cs_1d2403d557c8384f,development,s1075156-en,s1075156-en-cs,why was napalm used in the vietnam war,why was napalm used in Vietnamkrieg,named_entity,middle,3,2,Not evidenced,No
+s870693,cs_fbad437e8c532bb2,exploration,s870693-en,s870693-en-cs,what kind of specialist is a colorectal surgeon,what kind of specialist is ein kolorektalchirurg,noun_phrase,middle,3,2,Not evidenced,No
+s436586,cs_fde853b2bb5dc23b,confirmation,s436586-en,s436586-en-cs,largest hailstone ever recorded in the world,largest hailstone ever recorded in der Welt,noun_phrase,end,2,2,Not evidenced,No
+s585806,cs_f85a08abcebb2450,confirmation,s585806-en,s585806-en-cs,"what causes bloating ,high blood pressure, and constipation","what causes bloating ,high blood pressure, und constipation",function_word,end,1,2,Not evidenced,No
+s703383,cs_e926d5782ef074e3,exploration,s703383-en,s703383-en-cs,what is a thoracentesis,what is a thorakozentese,content_word,middle,1,3,Not evidenced,No
+s149161,cs_67a5575164c1a8c4,exploration,s149161-en,s149161-en-cs,difference between watt and hertz,difference between watt und hertz,function_word,end,1,2,Not evidenced,No
+s950139,cs_f3edf46cf6d03120,exploration,s950139-en,s950139-en-cs,when is e filing available,when is e-einreichung available,verb_phrase,start,2,2,Not evidenced,No
+s1066966,cs_3be259e520524df8,exploration,s1066966-en,s1066966-en-cs,what is a studio room in assisted living,what is a studio room in Betreuten living,content_word,middle,1,2,Yes,No
+s904295,cs_afa75fe81d971db4,exploration,s904295-en,s904295-en-cs,what time do the american stock markets open,what time do die amerikanischen börsen open,noun_phrase,start,4,2,Not evidenced,No
+s156215,cs_1dea3d92ef9dcc64,exploration,s156215-en,s156215-en-cs,do expedia prices include tax,do expedia prices inklusive tax,content_word,middle,1,2,Yes,No
+s726076,cs_d52905433bb2c6a3,confirmation,s726076-en,s726076-en-cs,what is broth,what ist broth,function_word,middle,1,2,Yes,No
+s727551,cs_4d7bdc4102d6e863,exploration,s727551-en,s727551-en-cs,what is capital restructuring,what ist capital restructuring,function_word,start,1,2,Yes,No
+s1100229,cs_9bbc9c199ae0f045,exploration,s1100229-en,s1100229-en-cs,google family security credit union routing number,google family security credit union Routing-Nummer,verb_phrase,end,2,3,Not evidenced,No
+s648877,cs_5ff10529a28b7121,confirmation,s648877-en,s648877-en-cs,what does sweeping mean in pregnancy,what does sweeping mean in schwangerschaft,noun_phrase,end,1,2,Not evidenced,No
+s1034172,cs_38bf3b1d8eee88f2,exploration,s1034172-en,s1034172-en-cs,what is the president for?,what ist the president for?,function_word,start,1,2,Yes,No
+s424509,cs_3f5038b851cd7035,confirmation,s424509-en,s424509-en-cs,is ssdi income taxed,is ssdi income besteuert,verb_phrase,end,1,2,Not evidenced,No
+s1092984,cs_db17ce0d70a6ab9a,confirmation,s1092984-en,s1092984-en-cs,meaning of porting,meaning von porting,function_word,middle,1,2,Not evidenced,No
+s926436,cs_ac8566c3b29fbbeb,development,s926436-en,s926436-en-cs,what year did kodak black started rapping,what year did kodak black started rappen,verb_phrase,end,1,2,Not evidenced,No
+s99676,cs_6d90775968e7cad2,exploration,s99676-en,s99676-en-cs,core tenets of the constitution,core tenets of the Verfassung,content_word,middle,1,2,Not evidenced,No
+s1101698,cs_eb206df6ca1d2edb,exploration,s1101698-en,s1101698-en-cs,amount of mucus produced each day,amount of mucus produced jeden Tag,named_entity,end,2,2,Not evidenced,No
+s1097304,cs_436fe267472a3713,development,s1097304-en,s1097304-en-cs,how many cups is two tablespoons,wie viele Tassen is two tablespoons,noun_phrase,start,3,2,Not evidenced,No
+s545575,cs_9fc1410a19cbcd75,confirmation,s545575-en,s545575-en-cs,"weather in playa del carmen, quintana roo mexico","weather in playa del carmen, quintana roo Mexiko",named_entity,end,1,3,Not evidenced,No
+s432680,cs_eebc774a0e129241,exploration,s432680-en,s432680-en-cs,jamaica how many sq miles,jamaika how many sq miles,named_entity,start,1,3,Not evidenced,No
+s436249,cs_1bedad4b60a82af3,confirmation,s436249-en,s436249-en-cs,largest container ship in the world,largest container ship in der world,function_word,end,1,2,Yes,No
+s203646,cs_d7c33f4cac470e9b,development,s203646-en,s203646-en-cs,history of boxing in the usa,history of boxing in den USA,noun_phrase,end,2,2,Not evidenced,No
+s737940,cs_0cf76d2acbfbb98f,exploration,s737940-en,s737940-en-cs,what is decon on nfl uniforms,what is decon on nfl uniformen,noun_phrase,middle,2,2,Not evidenced,No
+s1073980,cs_c0092e8fa2097204,exploration,s1073980-en,s1073980-en-cs,why should i have my adenoids removed,why should i have meine Polypen entfernen,verb_phrase,middle,3,2,Yes,No
+s619159,cs_f18b76c4c36a9fe8,exploration,s619159-en,s619159-en-cs,what did imus ranch sell for,what did imus ranch verkauft for,content_word,end,1,2,Yes,No
+s815891,cs_29e511f3d75e035e,exploration,s815891-en,s815891-en-cs,what is the dependent type,what ist the dependent type,function_word,start,1,2,Yes,No
+s1096943,cs_787a1bd914c259ca,development,s1096943-en,s1096943-en-cs,how many miles across is montana,wie many miles across is montana,function_word,start,1,2,Yes,No
+s1044244,cs_df99b2a623736337,exploration,s1044244-en,s1044244-en-cs,what is the average teenage arm span,what is die durchschnittliche Armspanne von Teenagern,noun_phrase,start,5,2,Not evidenced,No
+s185009,cs_ad6bc340191f036a,development,s185009-en,s185009-en-cs,famous people who was born on pi day,famous people who was born on Pi-Tag,named_entity,end,2,2,Not evidenced,No
+s147090,cs_aec60d45944ec0ca,confirmation,s147090-en,s147090-en-cs,difference between diverticulitis and diverticulosis,difference between Divertikulitis and diverticulosis,noun_phrase,middle,1,3,Not evidenced,No
+s986936,cs_a5f203fd311272cb,confirmation,s986936-en,s986936-en-cs,who was carlomagno,who war carlomagno,function_word,start,1,2,Yes,No
+s1057446,cs_e838d6fa762d3203,development,s1057446-en,s1057446-en-cs,who were the founder of ibm,who were the begründer of ibm,content_word,middle,1,2,Not evidenced,No
+s635058,cs_ee2f891996126522,exploration,s635058-en,s635058-en-cs,what does contralateral mean?,what does contralateral bedeutet?,content_word,end,1,2,Yes,No
+s1052717,cs_e8da2eb4c0fc1588,confirmation,s1052717-en,s1052717-en-cs,who started the tesla car company,who started die tesla car company,function_word,middle,1,2,Yes,No
+s882002,cs_1d5a9a9b310cd5b5,exploration,s882002-en,s882002-en-cs,what normal blood pressure by age,what normal blood pressure by alter,noun_phrase,end,1,2,Not evidenced,No
+s1007242,cs_bdd8f626e5387c26,confirmation,s1007242-en,s1007242-en-cs,when did blender come out,when did blender kam out,content_word,end,1,2,Yes,No
+s1085733,cs_b01a31ea4ff90ca7,confirmation,s1085733-en,s1085733-en-cs,what could cause soreness of heel,what could verursachen soreness of heel,content_word,start,1,2,Yes,No
+s759038,cs_9c15b3d954997721,exploration,s759038-en,s759038-en-cs,what is infinite tv,was is infinite tv,noun_phrase,start,1,2,Yes,No
+s1093042,cs_0c1f4bf0c07375ca,development,s1093042-en,s1093042-en-cs,meaning of historical method,meaning of historischen Methode,noun_phrase,middle,2,2,Not evidenced,No
+s826518,cs_ad77b48c2fc498a5,exploration,s826518-en,s826518-en-cs,what is the job description for insurance company,what lautet the job description for insurance company,function_word,start,1,2,Yes,No
+s174592,cs_fd70f971c8ee1186,development,s174592-en,s174592-en-cs,dogs that are good with kids,dogs that are gut with kids,content_word,middle,1,2,Not evidenced,No
+s139405,cs_67c1963ca39db93b,development,s139405-en,s139405-en-cs,definition of western european time zone,definition of westeuropäischen time zone,named_entity,middle,2,2,Not evidenced,No
+s1091467,cs_5ffd491f025ca38b,confirmation,s1091467-en,s1091467-en-cs,population of little falls nj,population von little falls nj,function_word,middle,1,2,Not evidenced,No
+s1094579,cs_93cba1162db68b58,exploration,s1094579-en,s1094579-en-cs,in tax terms what is actc,in tax terms what ist actc,function_word,end,1,2,Yes,No
+s30039,cs_0af4de3e7e4d12d4,exploration,s30039-en,s30039-en-cs,automated cells & equipment,automatisierte cells & equipment,verb_phrase,start,1,2,Not evidenced,No
+s1098520,cs_4ed94216abf124a4,confirmation,s1098520-en,s1098520-en-cs,how long do i grill salmon in foil?,how long do i grill Lachs in foil?,noun_phrase,middle,1,2,Not evidenced,No
+s529230,cs_21ac3caf8ad3d661,development,s529230-en,s529230-en-cs,types of pin,types von pin,function_word,middle,1,2,Not evidenced,No
+s1042158,cs_9627cf186a70dd9b,exploration,s1042158-en,s1042158-en-cs,what is the curfew for minors in hawaii,what ist the curfew for minors in hawaii,function_word,start,1,2,Yes,No
+s812387,cs_c833f3988ad05929,exploration,s812387-en,s812387-en-cs,what is the correct height for step handrails,what ist the correct height for step handrails,function_word,start,1,2,Yes,No
+s1084276,cs_e662f42ba0905a74,exploration,s1084276-en,s1084276-en-cs,what does an audiologist do job description,what does an audiologe do job description,content_word,start,1,2,Not evidenced,No
+s184436,cs_a90f3127fa9b338e,development,s184436-en,s184436-en-cs,eye rhyme literary definition,eye Reim literary definition,content_word,start,1,2,Not evidenced,No
+s14151,cs_3c0cf7e3121e3d99,exploration,s14151-en,s14151-en-cs,age requirements for name change,age requirements für name change,function_word,middle,1,2,Not evidenced,No
+s1065551,cs_b892d3c3fba81632,exploration,s1065551-en,s1065551-en-cs,what is a variable factor,what is a variabler factor,content_word,middle,1,2,Yes,No
+s568895,cs_ffd2697896512370,confirmation,s568895-en,s568895-en-cs,what are the different kinds of arthritis,Welche are the different kinds of arthritis,noun_phrase,start,1,2,Yes,No
+s796812,cs_9e88150bc7591797,development,s796812-en,s796812-en-cs,what is slack space,what ist slack space,function_word,start,1,2,Yes,No
+s1087795,cs_c22a699872628159,development,s1087795-en,s1087795-en-cs,what application on imac to play wmv,what application on imac wmv zu spielen,verb_phrase,end,3,2,Not evidenced,No
+s1099084,cs_8be9309ce0f21f5c,exploration,s1099084-en,s1099084-en-cs,how expensive is sydney,how expensive ist sydney,function_word,middle,1,2,Yes,No
+s1043955,cs_83c32687d8c8b07b,exploration,s1043955-en,s1043955-en-cs,what is the best shovel to dig palms,what is the best shovel Palmen zu graben,verb_phrase,middle,3,2,Not evidenced,No
+s130825,cs_650f30232384b0a0,exploration,s130825-en,s130825-en-cs,definition for daring,definition für daring,function_word,middle,1,2,Not evidenced,No
+s942915,cs_7dbdfa7d7cbe62c2,exploration,s942915-en,s942915-en-cs,when did vhs tape come out,when did vhs tape come raus,function_word,end,1,2,Not evidenced,No
+s418633,cs_d0cb1a4b51bbd4d3,confirmation,s418633-en,s418633-en-cs,is mp3obsession safe and legal,ist mp3obsession safe and legal,function_word,start,1,2,Not evidenced,No
+s543849,cs_2aa7f65266b85c37,development,s543849-en,s543849-en-cs,weather in copenhagen denmark in may,weather in copenhagen denmark im may,function_word,end,1,2,Yes,No
+s423878,cs_6bdc4db57a38ef44,exploration,s423878-en,s423878-en-cs,is skin cancer genetic,is skin cancer genetisch,content_word,end,1,2,Not evidenced,No
+s761963,cs_21a770b43c172fa0,exploration,s761963-en,s761963-en-cs,what is january's birthstone color,what is januar's birthstone color,named_entity,start,1,2,Not evidenced,No
+s555179,cs_309bddf33f999d63,development,s555179-en,s555179-en-cs,what are atlas cedars,what are Atlas-Zedern,noun_phrase,middle,2,2,Not evidenced,No
+s1050923,cs_91c5f510b5f3263d,development,s1050923-en,s1050923-en-cs,what is milk thistle useful in treating?,what is milk thistle useful in Behandlung?,verb_phrase,end,1,2,Yes,No
+s624176,cs_c189e3ec743508af,exploration,s624176-en,s624176-en-cs,what do oil do to your body,what do oil do to deinem Körper,noun_phrase,middle,2,2,Yes,No
+s925766,cs_c71bdea1ade938dc,confirmation,s925766-en,s925766-en-cs,what xbox services are down,what xbox services sind down,function_word,end,1,2,Yes,No
+s544260,cs_d3d70d5d82452861,development,s544260-en,s544260-en-cs,weather in fort lauderdale today,Wetter in fort lauderdale today,noun_phrase,start,1,2,Not evidenced,No
+s160339,cs_5ac17b4b58d962ad,development,s160339-en,s160339-en-cs,do you have to collect copays,do you have to einsammeln copays,content_word,middle,1,2,Not evidenced,No
+s166468,cs_1f3d9328d0a3b133,confirmation,s166468-en,s166468-en-cs,does forskolin diet work,does Forskolin-Diät work,named_entity,start,2,2,Not evidenced,No
+s568841,cs_cb2f27c6cda52db7,development,s568841-en,s568841-en-cs,what are the differences with winter and summer,what are die unterschiede with winter and summer,noun_phrase,start,2,2,Not evidenced,No
+s783981,cs_8966bae9b0e26887,confirmation,s783981-en,s783981-en-cs,what is pinipig in english,what is pinipig in englisch,named_entity,end,1,2,Not evidenced,No
+s1089293,cs_3574a762c4840c38,exploration,s1089293-en,s1089293-en-cs,types of open channel flow,types der open channel flow,function_word,start,1,2,Yes,No
+s1064195,cs_704237985b37546c,exploration,s1064195-en,s1064195-en-cs,what is aircraft ram air,what is flugzeug ram air,content_word,start,1,2,Not evidenced,No
+s82100,cs_b50a94108ca34da8,exploration,s82100-en,s82100-en-cs,cannot print to adobe pdf printer,cannot print auf adobe pdf-drucker,verb_phrase,middle,4,2,Not evidenced,No
+s992367,cs_5a0bc8c55f85794f,confirmation,s992367-en,s992367-en-cs,who are laura and petrarch,who sind laura and petrarch,function_word,start,1,2,Yes,No
+s1024950,cs_497f4f7c8df073a5,exploration,s1024950-en,s1024950-en-cs,who came up with punctuated equilibrium,who came up with unterbrochene equilibrium,verb_phrase,middle,1,2,Yes,No
+s65267,cs_084814110b99f654,development,s65267-en,s65267-en-cs,can caffeine cause tooth decay,can caffeine verursachen tooth decay,content_word,middle,1,2,Not evidenced,No
+s884870,cs_c31100f8cf87afb0,development,s884870-en,s884870-en-cs,what part of the body a serous membrane,welcher part of the body a serous membrane,function_word,start,1,2,Yes,No
+s751778,cs_706f422fb944d2bf,confirmation,s751778-en,s751778-en-cs,what is gomorrah,what is gomorra,noun_phrase,middle,1,2,Not evidenced,No
+s973731,cs_491de7d615358896,development,s973731-en,s973731-en-cs,where does qatar fly,where does qatar fliegt,content_word,end,1,2,Yes,No
+s514767,cs_238ffc56af8690c3,development,s514767-en,s514767-en-cs,the clavicle is what to the sternum,the clavicle is was to the sternum,noun_phrase,middle,1,2,Yes,No
+s584500,cs_54753ba3acfe8e64,development,s584500-en,s584500-en-cs,what causes a dishwasher to leak on floor,what causes a dishwasher to leak auf floor,function_word,end,1,2,Yes,No
+s991044,cs_5e15f00c3fb5d5a1,confirmation,s991044-en,s991044-en-cs,who is christopher columbus define,who is christoph kolumbus define,named_entity,start,2,2,Not evidenced,No
+s456305,cs_0a1c20f8642df26b,confirmation,s456305-en,s456305-en-cs,most accurate weather app for iphone,most accurate weather app für iphone,function_word,end,1,2,Not evidenced,No
+s1035367,cs_213143110ba269ce,exploration,s1035367-en,s1035367-en-cs,cto systems meaning,cto systeme meaning,noun_phrase,start,2,2,Not evidenced,No
+s454018,cs_b55f5ae80a4b71a4,exploration,s454018-en,s454018-en-cs,minecraft how to make a powered rail,minecraft how to make eine angetriebene schiene,noun_phrase,middle,3,2,Not evidenced,No
+s1094943,cs_90f22802ce3f475c,development,s1094943-en,s1094943-en-cs,average time to sit on the toilet,average time zum Sitzen auf der Toilette,verb_phrase,middle,5,2,Not evidenced,No
+s1096742,cs_5ff0b4c58f208ff5,confirmation,s1096742-en,s1096742-en-cs,how many pounds is in a metric ton,how many pounds is in einer metrischen Tonne,named_entity,middle,3,2,Yes,No
+s1083362,cs_3b5b4481dc62b48c,development,s1083362-en,s1083362-en-cs,causes of mild anemia,causes of leichten Anämie,noun_phrase,middle,2,2,Yes,No
+s1085779,cs_1fe6db677e69b802,exploration,s1085779-en,s1085779-en-cs,canopius us insurance inc phone number,canopius us versicherung inc phone number,content_word,start,1,2,Not evidenced,No
+s926980,cs_068f7057d389ec0b,confirmation,s926980-en,s926980-en-cs,what year did the korean war happen,what year did der Koreakrieg happen,named_entity,middle,3,2,Not evidenced,No
+s988954,cs_76b2b1999d8dd3f2,exploration,s988954-en,s988954-en-cs,who is the character cain on lucifer,who ist the character cain on lucifer,function_word,start,1,2,Yes,No
+s1096964,cs_4c5a0cf9b6fe191a,confirmation,s1096964-en,s1096964-en-cs,how many medical schools in south korea,how many medical schools in südkorea,named_entity,end,2,2,Not evidenced,No
+s303045,cs_e069136a7fbece8c,confirmation,s303045-en,s303045-en-cs,how much can a hoverboard cost,how much can ein hoverboard kosten,noun_phrase,middle,3,2,Not evidenced,No
+s1072513,cs_c6f690d267894962,confirmation,s1072513-en,s1072513-en-cs,what is a gsep,what is ein gsep,noun_phrase,middle,2,2,Not evidenced,No
+s1094634,cs_fddabdf7339b1904,development,s1094634-en,s1094634-en-cs,imitrex tablets cost,imitrex tablets Kosten,content_word,end,1,2,Not evidenced,No
+s414276,cs_88c6c320448aecc0,development,s414276-en,s414276-en-cs,is it okay to defrag a raid 5,is it okay to defrag einen Raid 5,noun_phrase,end,2,2,Not evidenced,No
+s1097492,cs_216ca54f24a35efc,exploration,s1097492-en,s1097492-en-cs,average cost of stomach staple,average cost für stomach staple,function_word,middle,1,2,Not evidenced,No
+s282530,cs_5d4e29e857782f43,confirmation,s282530-en,s282530-en-cs,how many doctors are in the us,how many doctors are in the usa,named_entity,end,1,2,Not evidenced,No
+s368728,cs_759ef3da3b9bab50,development,s368728-en,s368728-en-cs,how to make dd mango pineapple ice tea,how to make Dd Mango Ananas Eistee,noun_phrase,start,5,2,Not evidenced,No
+s517117,cs_c375add4a00b9eaf,development,s517117-en,s517117-en-cs,the meaning of repeating decimals,die Bedeutung of repeating decimals,noun_phrase,start,2,2,Not evidenced,No
+s663006,cs_c9b1e868cbf18e24,development,s663006-en,s663006-en-cs,what game of thrones actor died recently,what game of thrones actor gestorben recently,content_word,end,1,2,Yes,No
+s488416,cs_6abde754a5ffac9b,development,s488416-en,s488416-en-cs,response when parents bring baby home,response when parents bring Baby nach Hause,noun_phrase,end,2,2,Not evidenced,No
+s1094731,cs_dcf39584b16e99c2,exploration,s1094731-en,s1094731-en-cs,hydrocodone price per pill,hydrocodone price pro pill,function_word,end,1,2,Not evidenced,No
+s416228,cs_16e9981421c154f0,exploration,s416228-en,s416228-en-cs,is lenovo better than hp,is lenovo better als hp,verb_phrase,end,2,2,Not evidenced,No
+s611152,cs_5870687d01e10044,exploration,s611152-en,s611152-en-cs,what county is pennsboro wv in?,what county liegt pennsboro wv in?,function_word,middle,1,2,Yes,No
+s387848,cs_09273dc3ac6cc80b,confirmation,s387848-en,s387848-en-cs,how was the radar used,how was the radar verwendet,content_word,end,1,2,Yes,No
+s1050747,cs_7370600d96ca5956,exploration,s1050747-en,s1050747-en-cs,who sings arabian nights aladdin,who sings arabische nächte aladdin,named_entity,start,2,2,Not evidenced,No
+s1097937,cs_2a12f8b506414a7b,development,s1097937-en,s1097937-en-cs,how long is the chinese wall,how long is die chinesische mauer,named_entity,middle,3,2,Not evidenced,No
+s541135,cs_040d2bed613718c9,confirmation,s541135-en,s541135-en-cs,was there a true bagger vance,was there eine echte Bagger-Vance,noun_phrase,middle,4,2,Not evidenced,No
+s421437,cs_dba27f25969053a3,development,s421437-en,s421437-en-cs,is potter county under a burn ban,is potter county under einem Verbrennungsverbot,noun_phrase,end,3,2,Not evidenced,No
+s1017498,cs_1b52a514a924de74,exploration,s1017498-en,s1017498-en-cs,which planet is colder saturn or neptune,which planet is kälter saturn or neptune,content_word,middle,1,2,Not evidenced,No
+s427340,cs_699e42664601efba,confirmation,s427340-en,s427340-en-cs,is the sheboygan clinic open,is die Sheboygan-Klinik open,named_entity,start,3,2,Not evidenced,No
+s1051211,cs_69bcc1d705cbec43,exploration,s1051211-en,s1051211-en-cs,what is mepap certification,what is Mepap-Zertifizierung,noun_phrase,start,2,2,Not evidenced,No
+s685177,cs_93ea82a38a0b7557,exploration,s685177-en,s685177-en-cs,what is a good facial cleanser,what is ein guter Gesichtsreiniger,noun_phrase,start,4,2,Not evidenced,No
+s338917,cs_437f62d251b5ec98,development,s338917-en,s338917-en-cs,how similar is spanish to portuguese,how similar is spanish dem portugiesischen,verb_phrase,middle,2,2,Not evidenced,No
+s1095155,cs_a29a7137f8f7aad7,exploration,s1095155-en,s1095155-en-cs,how old is singer johnny lee,how alt is singer johnny lee,content_word,start,1,2,Yes,No
+s992839,cs_229f1f4ba954c84b,exploration,s992839-en,s992839-en-cs,definition of curfew,definition of Ausgangssperre,noun_phrase,end,1,2,Not evidenced,No
+s143849,cs_24caf9257a145189,exploration,s143849-en,s143849-en-cs,did eric holder ever recuse himself,did eric holder ever recuse sich,noun_phrase,end,1,2,Yes,No
+s1096607,cs_fd75c8adc875df4b,exploration,s1096607-en,s1096607-en-cs,how many tablespoons in one fourth cup?,how many tablespoons in einer vierten Tasse?,named_entity,middle,3,2,Not evidenced,No
+s66707,cs_1fe42ae8ddecc7a3,development,s66707-en,s66707-en-cs,can dolphins smell,can dolphins riechen,content_word,end,1,2,Not evidenced,No
+s61180,cs_620dba1cd1e4c02c,exploration,s61180-en,s61180-en-cs,calories italian beef sandwich,calories italienisches beef sandwich,named_entity,start,1,2,Yes,No
+s154372,cs_5a5efd8eaeb0d2c3,development,s154372-en,s154372-en-cs,diy stucco onto concrete block,diy stucco auf concrete block,function_word,middle,1,2,Not evidenced,No
+s656250,cs_f474017e550149d0,exploration,s656250-en,s656250-en-cs,what eating disorder is bn,what eating disorder ist bn,function_word,end,1,2,Yes,No
+s483241,cs_9e4724d7ca5f1f07,development,s483241-en,s483241-en-cs,protein diet definition,Proteindiät definition,named_entity,start,2,2,Not evidenced,No
+s148016,cs_bcb59accc29efb62,exploration,s148016-en,s148016-en-cs,difference between mozzarella and cheddar,difference between mozzarella und cheddar,function_word,end,1,2,Not evidenced,No
+s2235,cs_3312d013f333c484,confirmation,s2235-en,s2235-en-cs,Bethel University was founded in what year,Bethel University was founded in welchem ​​Jahr,named_entity,end,2,2,Not evidenced,No
+s622734,cs_2d2aab6c9248d60e,development,s622734-en,s622734-en-cs,what do demographers study and predict,what do demographers study und predict,function_word,end,1,2,Not evidenced,No
+s85954,cs_1ecb7bfec8e4b28f,exploration,s85954-en,s85954-en-cs,causes of death in the world's history,causes of death in der world's history,function_word,middle,1,2,Yes,No
+s1052948,cs_23cb74de76f1d38f,development,s1052948-en,s1052948-en-cs,"who unified italy mazzini,garibaldi or cavour","who unified italien mazzini,garibaldi or cavour",named_entity,start,1,2,Not evidenced,No
+s1034587,cs_6babd038cab74c04,confirmation,s1034587-en,s1034587-en-cs,cures that work for mites on dogs homemade,cures that work gegen mites on dogs homemade,function_word,middle,1,2,Not evidenced,No
+s1087687,cs_c798bd554b690447,exploration,s1087687-en,s1087687-en-cs,what are cuban links,what are kubanische links,named_entity,middle,1,2,Yes,No
+s114037,cs_6d98f2f751160754,development,s114037-en,s114037-en-cs,current price of soybeans,current price für soybeans,function_word,middle,1,2,Not evidenced,No
+s1002197,cs_d85f71b63e41145f,confirmation,s1002197-en,s1002197-en-cs,when were the first call,when were the ersten call,named_entity,middle,1,2,Yes,No
+s482496,cs_2be2a09dedd665f7,development,s482496-en,s482496-en-cs,productive efficiency occurs when price,productive efficiency occurs wenn price,function_word,end,1,2,Not evidenced,No
+s149670,cs_c2ffdebe58a24d61,confirmation,s149670-en,s149670-en-cs,different art tools to create a painting,different art tools ein Gemälde zu erstellen,verb_phrase,middle,4,2,Not evidenced,No
+s402427,cs_c4ee8dc932a0f4b7,development,s402427-en,s402427-en-cs,is an american staffordshire a pitbull,is ein amerikanischer Staffordshire a pitbull,noun_phrase,start,3,2,Not evidenced,No
+s1093238,cs_5301b1b49278294b,exploration,s1093238-en,s1093238-en-cs,maluma height and weight,maluma größe and weight,noun_phrase,start,2,2,Not evidenced,No
+s549738,cs_7ced0424774e21cf,confirmation,s549738-en,s549738-en-cs,what actress died yesterday?,what actress died gestern?,named_entity,middle,1,3,Not evidenced,No
+s1053253,cs_f1e13ec4be41b827,exploration,s1053253-en,s1053253-en-cs,what is institutional discrimination?,what is institutionelle discrimination?,content_word,start,1,2,Yes,No
+s153794,cs_17d2fb3921a214b6,exploration,s153794-en,s153794-en-cs,"distance in miles pittsburgh, pa to new york","distance in miles pittsburgh, pa nach new york",function_word,end,1,2,Not evidenced,No
+s626005,cs_f529b4fe2cd1c674,development,s626005-en,s626005-en-cs,what do wolves and dogs have in common,what do wolves und dogs have in common,function_word,middle,1,3,Not evidenced,No
+s1003603,cs_b7a8373fd40b9bce,exploration,s1003603-en,s1003603-en-cs,when is the real id required to fly,when is the real id required zu fliegen,verb_phrase,end,2,2,Not evidenced,No
+s170982,cs_4b69c3fc0081b36b,confirmation,s170982-en,s170982-en-cs,does risperidone cause weight gain,does risperidone cause Gewichtszunahme,noun_phrase,end,2,3,Not evidenced,No
+s998192,cs_e942f80575cd7061,exploration,s998192-en,s998192-en-cs,where is nym in nym's stronghold,where is nym in nym's Festung,content_word,end,1,2,Not evidenced,No
+s1092029,cs_b2bc99a3faaa6174,confirmation,s1092029-en,s1092029-en-cs,oh how tall is mount kenya.,oh how tall is Mount Kenia.,named_entity,middle,2,3,Not evidenced,No
+s99183,cs_ba657c58abd515ac,confirmation,s99183-en,s99183-en-cs,convert wh to joules,convert wh to joule,noun_phrase,end,1,3,Not evidenced,No
+s1089044,cs_4a1a557b46fcb2ff,exploration,s1089044-en,s1089044-en-cs,valve of hasner,valve von hasner,function_word,middle,1,2,Not evidenced,No
+s1092108,cs_5629b5a8ddd7aba8,confirmation,s1092108-en,s1092108-en-cs,number of endangered plant species hawaii,number of gefährdeter pflanzenarten hawaii,noun_phrase,start,3,2,Yes,No
+s543251,cs_d7b2f168bbc1cae6,confirmation,s543251-en,s543251-en-cs,weather in anacortes wa,wetter in anacortes wa,noun_phrase,start,1,3,Not evidenced,No
+s841961,cs_796432267c35edb8,exploration,s841961-en,s841961-en-cs,what is the purpose of a grand jury,what is the Zweck of a grand jury,content_word,middle,1,3,Not evidenced,No
+s1101861,cs_fafe75c48b8ea07f,confirmation,s1101861-en,s1101861-en-cs,windstream troubleshooting phone number,windstream troubleshooting Telefonnummer,noun_phrase,end,2,3,Not evidenced,No
+s58409,cs_fb1d1f89c4937386,exploration,s58409-en,s58409-en-cs,calculate days past ovulation,calculate Tage past ovulation,noun_phrase,middle,1,2,Not evidenced,No
+s795991,cs_82cecb3905c4769c,development,s795991-en,s795991-en-cs,what is siam,what ist siam,function_word,middle,1,2,Yes,No
+s1088973,cs_8c3eb44ea10c93b9,exploration,s1088973-en,s1088973-en-cs,vietnamese a happy new year,vietnamese a happy neues Jahr,named_entity,end,2,2,Not evidenced,No
+s403361,cs_73c12057a5d99b39,exploration,s403361-en,s403361-en-cs,is asperger's under a new dsm,is asperger's under einem neuen dsm,noun_phrase,end,3,2,Not evidenced,No
+s936273,cs_fdc089f5bf57b856,exploration,s936273-en,s936273-en-cs,when can eviction proceeding start on a rental,when can eviction proceeding start on einer Anmietung,noun_phrase,end,2,2,Yes,No
+s1075636,cs_0d81d8e876efca29,exploration,s1075636-en,s1075636-en-cs,what is a character attribute,what is ein charakterattribut,noun_phrase,start,3,2,Not evidenced,No
+s64960,cs_5a588b6e0a812b0d,exploration,s64960-en,s64960-en-cs,can birth control cause hormonal imbalance,can Geburtenkontrolle cause hormonal imbalance,verb_phrase,start,2,2,Not evidenced,No
+s492853,cs_32ae44a97df8300f,exploration,s492853-en,s492853-en-cs,sandra bullock is she republican or democrat,sandra bullock is sie republican or democrat,noun_phrase,middle,1,2,Yes,No
+s569939,cs_3ecf1f306bd393c9,confirmation,s569939-en,s569939-en-cs,what are the four different types of parking?,Welche are the four different types of parking?,noun_phrase,start,1,2,Yes,No
+s38608,cs_0e047e9ea5f4eb42,confirmation,s38608-en,s38608-en-cs,average loan payment for car,average loan payment für car,function_word,end,1,2,Not evidenced,No
+s370734,cs_34333509725aebe4,exploration,s370734-en,s370734-en-cs,how to merge 2 excel files,how to merge 2 Excel-Dateien,noun_phrase,middle,3,3,Not evidenced,No
+s704398,cs_84c030bdeabc83d7,confirmation,s704398-en,s704398-en-cs,what is a tsp?,what is a TL?,content_word,end,1,3,Not evidenced,No
+s633617,cs_d302bc9cd93d1b04,confirmation,s633617-en,s633617-en-cs,what does btu stand for in diesel,what does btu stand for beim diesel,function_word,end,1,2,Yes,No
+s1093757,cs_045eaa4b3c59efa9,confirmation,s1093757-en,s1093757-en-cs,jo boaler what is number sense,jo boaler what ist number sense,function_word,middle,1,2,Yes,No
+s1084076,cs_100b6fbdbd75451f,confirmation,s1084076-en,s1084076-en-cs,what does cilostazol treat,Was does cilostazol treat,noun_phrase,start,1,2,Yes,No
+s165135,cs_b1991be9dcbb8941,exploration,s165135-en,s165135-en-cs,does crestor cause a cough,does crestor cause a Husten,content_word,end,1,2,Not evidenced,No
+s1035247,cs_fe16b334f78d7d1d,exploration,s1035247-en,s1035247-en-cs,what is the new trend for kitchen cabinets,what is the neue trend for kitchen cabinets,content_word,start,1,2,Yes,No
+s601128,cs_802d2254e078edae,exploration,s601128-en,s601128-en-cs,what convinces employees want,what überzeugt employees want,content_word,start,1,2,Yes,No
+s206549,cs_48267cbfa1bbfa8b,confirmation,s206549-en,s206549-en-cs,house is settling and outside wall is cracked,house is settling und outside wall is cracked,function_word,middle,1,3,Not evidenced,No
+s418195,cs_3554dd6ac6a83cfa,exploration,s418195-en,s418195-en-cs,is milk ok for cats,is milk ok for katzen,noun_phrase,end,1,2,Not evidenced,No
+s1097027,cs_335026a3fc34031d,exploration,s1097027-en,s1097027-en-cs,how many humans have tigers killed?,how many humans have tigers getötet?,verb_phrase,end,1,2,Not evidenced,No
+s1071061,cs_402894585e5dc67f,development,s1071061-en,s1071061-en-cs,why is kinder gelt provide to german families,why is kinder gelt provide to deutschen families,named_entity,middle,1,2,Yes,No
+s995756,cs_0e3ab2401f4bb5ff,exploration,s995756-en,s995756-en-cs,definition of ally,definition von ally,function_word,middle,1,2,Not evidenced,No
+s724947,cs_2f440973a9636066,exploration,s724947-en,s724947-en-cs,what is bmc neuroscience,what is bmc neurowissenschaft,content_word,middle,1,3,Not evidenced,No
+s1000472,cs_3f5acd7cc25a9fd3,exploration,s1000472-en,s1000472-en-cs,where did the tsunami hit,where did der tsunami hit,noun_phrase,middle,2,2,Yes,No
+s1056644,cs_057c57150c9b1f63,exploration,s1056644-en,s1056644-en-cs,what is diflorasone diacetate cream used for,what wird diflorasone diacetate cream used for,function_word,start,1,2,Yes,No
+s917536,cs_4d9c769fa9766f84,exploration,s917536-en,s917536-en-cs,what voltage is used in switzerland,what voltage is used in schweiz,named_entity,end,1,3,Not evidenced,No
+s622658,cs_3410eee0bec47cef,exploration,s622658-en,s622658-en-cs,what do cpa's earn,what do cpa's verdienen,content_word,end,1,2,Not evidenced,No
+s137919,cs_46b770f3b68b6824,confirmation,s137919-en,s137919-en-cs,definition of routine foot care,definition of Routine-Fußpflege,noun_phrase,middle,3,3,Not evidenced,No
+s802794,cs_44e5387af27d9eac,exploration,s802794-en,s802794-en-cs,what is technology world,what is technologiewelt,noun_phrase,start,2,3,Not evidenced,No
+s986162,cs_ee9664acfc949fa6,confirmation,s986162-en,s986162-en-cs,who was the commanding general in north africa,who was the commanding general in nordafrika,named_entity,end,2,3,Not evidenced,No
+s1092330,cs_3017dcc72443476f,exploration,s1092330-en,s1092330-en-cs,name of donkey on hee haw,name of donkey auf hee haw,function_word,middle,1,2,Yes,No
+s1089312,cs_c5e88276a28f0180,exploration,s1089312-en,s1089312-en-cs,types of java fonts,types of Java-Schriftarten,named_entity,middle,2,3,Not evidenced,No
+s1078187,cs_6fb7fa841d501d52,confirmation,s1078187-en,s1078187-en-cs,wind direction and speed definition,wind direction and Geschwindigkeitsdefinition,verb_phrase,middle,2,2,Not evidenced,No
+s530611,cs_89aea2fcc48e33c4,confirmation,s530611-en,s530611-en-cs,types racing go kart,Typen racing go kart,noun_phrase,start,1,2,Not evidenced,No
+s301777,cs_3ffaaf7154ea72e5,confirmation,s301777-en,s301777-en-cs,how much is state gas tax in florida,Wie much is state gas tax in florida,function_word,start,1,2,Yes,No
+s1093650,cs_d8cafe350e32fe41,exploration,s1093650-en,s1093650-en-cs,kyna name meaning,kyna name bedeutung,noun_phrase,middle,1,2,Not evidenced,No
+s1047833,cs_4732c06e3d76415c,exploration,s1047833-en,s1047833-en-cs,cost of hiv/aids yearly treatment,cost der hiv/aids yearly treatment,function_word,start,1,2,Yes,No
+s859376,cs_9d3aec36fc90d0ae,exploration,s859376-en,s859376-en-cs,what is upper class limit,what ist upper class limit,function_word,start,1,2,Yes,No
+s960397,cs_48f0f46a6e0b0bf4,development,s960397-en,s960397-en-cs,when was the broken road written,when was the broken road geschrieben,verb_phrase,end,1,2,Not evidenced,No
+s1090107,cs_920846c8786ea5ff,exploration,s1090107-en,s1090107-en-cs,taxes what does donation go under,taxes what does donation go unter,function_word,end,1,2,Not evidenced,No
+s1098895,cs_20b8aba74a4c4bbc,confirmation,s1098895-en,s1098895-en-cs,how is gold used in science,how is gold used in Wissenschaft,noun_phrase,end,1,2,Not evidenced,No
+s1045527,cs_a950b0c2a6a0d0c8,exploration,s1045527-en,s1045527-en-cs,what is surety bond and how it works,what is surety bond and wie funktioniert sie,verb_phrase,middle,3,2,Not evidenced,No
+s551309,cs_413fc338d81e36c7,confirmation,s551309-en,s551309-en-cs,what age does your wisdom teeth come in,welchem ​​alter does your wisdom teeth come in,noun_phrase,start,2,2,Not evidenced,No
+s916306,cs_b9cbe98e05c57dec,confirmation,s916306-en,s916306-en-cs,what use mongodb,what nützt mongodb,content_word,start,1,2,Yes,No
+s555590,cs_801f3e79de753110,exploration,s555590-en,s555590-en-cs,what are biokinetics,what ist biokinetics,function_word,start,1,2,Yes,No
+s789439,cs_8dd6a36b0b907c1e,development,s789439-en,s789439-en-cs,what is rally in agile,what ist rally in agile,function_word,start,1,2,Yes,No
+s487569,cs_b9b1854d0dacdb7e,exploration,s487569-en,s487569-en-cs,rent in amsterdam prices,rent in amsterdam preise,noun_phrase,start,2,2,Not evidenced,No
+s408945,cs_4c1af3c8a10962db,exploration,s408945-en,s408945-en-cs,is dylan o'brien related to adam brody,is dylan o'brien verwandt mit adam brody,verb_phrase,middle,4,2,Not evidenced,No
+s809933,cs_56133721de0c9a73,confirmation,s809933-en,s809933-en-cs,what is the capital city in japan,was is the capital city in japan,noun_phrase,start,1,2,Yes,No
+s261683,cs_874806c7581c94b9,confirmation,s261683-en,s261683-en-cs,how long has earth been habitable,how long has earth been bewohnbar,content_word,end,1,2,Not evidenced,No
+s306105,cs_f5d2186400a2588d,exploration,s306105-en,s306105-en-cs,how much do jockeys have to weigh,how much do jockeys have to wiegen,content_word,end,1,2,Not evidenced,No
+s409694,cs_679bc363e7f14ca5,exploration,s409694-en,s409694-en-cs,is evaporation an exothermic or endothermic process?,is evaporation ein exothermer oder endothermer Prozess?,noun_phrase,start,5,2,Not evidenced,No
+s76283,cs_2a77ee4931e34de2,development,s76283-en,s76283-en-cs,can you catch a sinus infection,can you catch eine Nasennebenhöhlenentzündung,noun_phrase,middle,3,2,Not evidenced,No
+s853471,cs_1f85b78098f3bdaf,exploration,s853471-en,s853471-en-cs,what is the weather in death valley,what is the Wetter in death valley,content_word,middle,1,2,Not evidenced,No
+s685717,cs_6d4f5490bdfe2f47,exploration,s685717-en,s685717-en-cs,what is a grady white boat?,what is a grady white boot?,content_word,end,1,3,Not evidenced,No
+s1041146,cs_20e98d68d7222155,confirmation,s1041146-en,s1041146-en-cs,what is the description of a gas,what is the Beschreibung of a gas,content_word,middle,1,2,Not evidenced,No
+s435794,cs_f4aa49ee762526e5,exploration,s435794-en,s435794-en-cs,largest airport near lake clear ny,größter airport near lake clear ny,content_word,start,1,2,Not evidenced,No
+s782381,cs_c129ad097db965a9,confirmation,s782381-en,s782381-en-cs,what is peculiar facies,what is eigentümliche facies,content_word,middle,1,2,Not evidenced,No
+s78418,cs_c7f9a2fec553425c,exploration,s78418-en,s78418-en-cs,can you keep swiss meringue in the fridge?,can you keep swiss Baiser in the fridge?,content_word,middle,1,2,Not evidenced,No
+s127098,cs_9ee7ae0ed65389b1,confirmation,s127098-en,s127098-en-cs,define sim card,definieren sim card,content_word,start,1,2,Not evidenced,No
+s540983,cs_d46d37eeb855d948,confirmation,s540983-en,s540983-en-cs,was the philippines a us territory,was the philippinen a us territory,content_word,start,1,2,Not evidenced,No
+s251445,cs_2f4c8d738d7486c5,exploration,s251445-en,s251445-en-cs,how long does cramping from implantation last,how lange does cramping from implantation last,content_word,start,1,2,Not evidenced,No
+s822642,cs_5c322a76db7a918b,confirmation,s822642-en,s822642-en-cs,what is the function of rna polymerase,what is the Funktion of rna polymerase,content_word,start,1,2,Not evidenced,No
+s184105,cs_e3e96433cbf347a5,confirmation,s184105-en,s184105-en-cs,"explanation of resistance, voltage, and current","Erklärung of resistance, voltage, and current",noun_phrase,start,1,2,Not evidenced,No
+s1098802,cs_03dbd6ad52a0595e,exploration,s1098802-en,s1098802-en-cs,how is the weather in barcelona spain,how is das wetter in barcelona spain,noun_phrase,start,2,2,Not evidenced,No
+s1096855,cs_bf0e722f1358c04c,exploration,s1096855-en,s1096855-en-cs,how many pages is the coquette,wie viele Seiten is the coquette,noun_phrase,start,3,2,Not evidenced,No
+s270642,cs_6a9ca97ac6a7eb45,development,s270642-en,s270642-en-cs,how long to get a bachelors,how long to get einen bachelor,noun_phrase,middle,2,2,Not evidenced,No
+s186446,cs_e697e80b8ee38c20,exploration,s186446-en,s186446-en-cs,ferrous sulfate how many elemental iron,ferrous sulfate wie viel elementares Eisen,noun_phrase,middle,4,2,Not evidenced,No
+s403454,cs_2b95c7bd336a678c,exploration,s403454-en,s403454-en-cs,is atenolol used for anxiety,is atenolol used for Angstzuständen,noun_phrase,end,1,2,Not evidenced,No
+s983499,cs_a9ea11d6ccee3c26,confirmation,s983499-en,s983499-en-cs,where is gold located with the earth,where is gold located with der erde,noun_phrase,end,2,2,Not evidenced,No
+s1029909,cs_9656a15824374a0c,confirmation,s1029909-en,s1029909-en-cs,what is the wwa,was is the wwa,noun_phrase,start,1,2,Not evidenced,No
+s627323,cs_b54b20b0a3444913,confirmation,s627323-en,s627323-en-cs,what doctors have expertise in hashimoto's disease,what doctors have expertise in Hashimoto-Krankheit,noun_phrase,middle,3,2,Not evidenced,No
+s889046,cs_095f6fbe2cf00e91,development,s889046-en,s889046-en-cs,what program converts raw to jpg,Welches Programm wandelt raw to jpg,noun_phrase,start,3,2,Not evidenced,No
+s1041753,cs_c4caad19c1212050,exploration,s1041753-en,s1041753-en-cs,who is the singer of journey,who is der sänger of journey,noun_phrase,start,2,2,Not evidenced,No
+s988745,cs_a5378fa88da524d3,exploration,s988745-en,s988745-en-cs,who is the new york county clerk,who is der new york county clerk,noun_phrase,start,5,2,Not evidenced,No
+s922593,cs_9f7ab2830b6499c3,confirmation,s922593-en,s922593-en-cs,what was the significance of the encomienda system,what was the significance of das Encomienda-System,noun_phrase,middle,3,2,Not evidenced,No
+s744764,cs_baad94c40749431d,exploration,s744764-en,s744764-en-cs,what is escheatment process,what is Escheatment-Prozess,noun_phrase,start,2,2,Not evidenced,No
+s1087066,cs_979b25d79bae4842,exploration,s1087066-en,s1087066-en-cs,what are the duplicated strands of dna called,what are the duplizierten strands of dna called,verb_phrase,start,1,2,Not evidenced,No
+s1065985,cs_25119bdda15b4377,exploration,s1065985-en,s1065985-en-cs,why do we need a written constitution,why do we need a geschriebene constitution,verb_phrase,middle,1,2,Not evidenced,No
+s325929,cs_cbddadbb4f5558c4,confirmation,s325929-en,s325929-en-cs,how much oxygen is needed to support life,how much oxygen is needed um das Leben zu unterstützen,verb_phrase,middle,3,2,Not evidenced,No
+s469873,cs_969e1d0acea1c2a0,confirmation,s469873-en,s469873-en-cs,organism-specific antibiotics are used to treat:,organism-specific antibiotics are used zur Behandlung:,verb_phrase,end,2,2,Not evidenced,No
+s29089,cs_0f1298df3bbd7d5e,exploration,s29089-en,s29089-en-cs,at what temperature is rump roast done,at what temperature is rump roast fertig,verb_phrase,end,1,2,Not evidenced,No
+s183874,cs_a59194329afde8df,exploration,s183874-en,s183874-en-cs,explain the structure of bone tissue,explain den structure of bone tissue,function_word,start,1,2,Not evidenced,No
+s714636,cs_d7685cd10f8ed341,exploration,s714636-en,s714636-en-cs,what is an fcr,what ist an fcr,function_word,middle,1,2,Not evidenced,No
+s679390,cs_a95b526fcd77af3b,exploration,s679390-en,s679390-en-cs,what is a correlational case study?,what ist a correlational case study?,function_word,start,1,2,Not evidenced,No
+s961921,cs_879dfccbf797d70c,exploration,s961921-en,s961921-en-cs,when was the national park system established,wann was the national park system established,function_word,start,1,2,Not evidenced,No
+s982348,cs_4a07f61c929605d8,confirmation,s982348-en,s982348-en-cs,where is eunice nm,wo is eunice nm,function_word,start,1,2,Not evidenced,No
+s407274,cs_35964775b71521e3,exploration,s407274-en,s407274-en-cs,is cortana smart???,ist cortana smart???,function_word,start,1,2,Not evidenced,No
+s1090242,cs_ef807e2f596594c3,confirmation,s1090242-en,s1090242-en-cs,symptoms of ptsd in vietnam veterans,symptoms von ptsd in vietnam veterans,function_word,start,1,2,Not evidenced,No
+s828036,cs_ec4e182a9f4b1319,development,s828036-en,s828036-en-cs,what is the legal working age in maryland,what ist the legal working age in maryland,function_word,start,1,2,Not evidenced,No
+s996653,cs_7041b89a22be4cd9,confirmation,s996653-en,s996653-en-cs,where is the michigan speedway located,Wo is the michigan speedway located,function_word,start,1,2,Not evidenced,No
+s1092759,cs_6edd78557720a519,exploration,s1092759-en,s1092759-en-cs,metaphysical meaning of abalone shell,metaphysical meaning von abalone shell,function_word,middle,1,2,Not evidenced,No
+s766301,cs_1a7064324db46ab3,development,s766301-en,s766301-en-cs,what is lite salt,what ist lite salt,function_word,start,1,2,Not evidenced,No
+s909221,cs_b5373205868b5d24,development,s909221-en,s909221-en-cs,what tree has acorns?,Welcher tree has acorns?,function_word,start,1,2,Not evidenced,No
+s1093082,cs_95fbbcdc3f8a40b7,development,s1093082-en,s1093082-en-cs,meaning of copper for a policeman,meaning von copper for a policeman,function_word,start,1,2,Not evidenced,No
+s1063478,cs_8305374d1407a9d0,confirmation,s1063478-en,s1063478-en-cs,columbus texas is in what county,columbus texas ist in what county,function_word,middle,1,2,Not evidenced,No
+s993501,cs_60a6d806baafbabe,confirmation,s993501-en,s993501-en-cs,where is stanton michigan,wo is stanton michigan,function_word,start,1,2,Not evidenced,No
+s1099290,cs_74658c714af2052c,exploration,s1099290-en,s1099290-en-cs,how does a hydrate differ from an anhydrate,wie does a hydrate differ from an anhydrate,function_word,start,1,2,Not evidenced,No
+s605169,cs_41aadf598b02d535,development,s605169-en,s605169-en-cs,what county is dixon mo in,welchem county is dixon mo in,function_word,start,1,2,Not evidenced,No
+s1098725,cs_4cc48758cdbe860b,development,s1098725-en,s1098725-en-cs,how long are the days on venus,how long are die tage on venus,named_entity,middle,2,2,Not evidenced,No
+s225752,cs_f9156cc9f201ff45,exploration,s225752-en,s225752-en-cs,how does charlotte nc rank in united states,how does charlotte nc rank in vereinigten staaten,named_entity,end,2,2,Not evidenced,No
+s1096431,cs_10324f10dc9404f7,exploration,s1096431-en,s1096431-en-cs,how much beef is eaten in the us,how much beef is eaten in the usa,named_entity,end,1,2,Not evidenced,No
+s1092311,cs_52d8b55a580ae0da,exploration,s1092311-en,s1092311-en-cs,names of flags in french,names of flags in Französisch,named_entity,end,1,2,Not evidenced,No
+s430229,cs_8d41026fdf1bbe09,exploration,s430229-en,s430229-en-cs,is two weeks early considered premature,is zwei Wochen early considered premature,named_entity,start,2,2,Not evidenced,No
+s1056211,cs_b818b2206d7de30f,exploration,s1056211-en,s1056211-en-cs,constructivism education define,Konstruktivismus education define,content_word,start,1,2,Not evidenced,No
+s1094232,cs_39cde6d8c6fbf8bd,exploration,s1094232-en,s1094232-en-cs,is anemia caused by ckd,is anemia verursacht by ckd,content_word,middle,1,2,Not evidenced,No
+s98847,cs_16b202c5857a890e,exploration,s98847-en,s98847-en-cs,convert oz to gallons,Konvertieren oz to gallons,content_word,start,1,2,Not evidenced,No
+s953355,cs_f1ce966f923a5465,exploration,s953355-en,s953355-en-cs,when is the rib cook off in reno,when is the rippe cook off in reno,content_word,middle,1,2,Not evidenced,No
+s1080031,cs_975c36f271890ba5,development,s1080031-en,s1080031-en-cs,what gao office,what gao büro,content_word,middle,1,2,Not evidenced,No
+s877845,cs_ed9f611c27307390,development,s877845-en,s877845-en-cs,what metal to keep boat compass away from,what ​​Metall to keep boat compass away from,content_word,start,1,2,Not evidenced,No
+s994397,cs_7eccf8e2aaf91717,exploration,s994397-en,s994397-en-cs,"which ion is regulated by dietary intake, kidney","which ion is reguliert by dietary intake, kidney",content_word,start,1,2,Not evidenced,No
+s997044,cs_756d23c5dec14081,confirmation,s997044-en,s997044-en-cs,where is the town of corsicana,where is the stadt of corsicana,content_word,middle,1,2,Not evidenced,No
+s1005520,cs_b0b54a12b9229460,development,s1005520-en,s1005520-en-cs,which area codes are toll calls,which area codes are toll Anrufe,content_word,end,1,2,Not evidenced,No
+s166111,cs_e4f2c1b2875233a6,exploration,s166111-en,s166111-en-cs,does excessive spinach consumption cause kidney stones,does übermäßiger spinach consumption cause kidney stones,content_word,start,1,2,Not evidenced,No
+s1003334,cs_625c915fafc35874,confirmation,s1003334-en,s1003334-en-cs,where was samuel l jackson born,where was samuel l jackson geboren,content_word,end,1,2,Not evidenced,No
+s125627,cs_57f38c543d192b23,confirmation,s125627-en,s125627-en-cs,define precocious puberty,definieren precocious puberty,content_word,start,1,2,Not evidenced,No
+s588888,cs_59aed4546e5a061d,exploration,s588888-en,s588888-en-cs,what causes increased alkaline phosphatase level,what verursacht increased alkaline phosphatase level,content_word,start,1,2,Not evidenced,No
+s440098,cs_38c17e35fd7aee2f,confirmation,s440098-en,s440098-en-cs,limit number of executives on same flight,limit number of executives on demselben Flug,noun_phrase,end,2,2,Not evidenced,No
+s1024667,cs_8300c5a5bcb833b9,exploration,s1024667-en,s1024667-en-cs,what month does winter start in new zealand,welchem ​​Monat does winter start in new zealand,noun_phrase,start,2,2,Not evidenced,No
+s160808,cs_c32ed9e832f12770,exploration,s160808-en,s160808-en-cs,do you need a transit visa for iran,do Sie need a transit visa for iran,noun_phrase,start,1,2,Not evidenced,No
+s18840,cs_5dfd3cd225fe3712,development,s18840-en,s18840-en-cs,another name for reaper,another name for Schnitter,noun_phrase,end,1,2,Not evidenced,No
+s1000864,cs_998673c04ca2f6ad,development,s1000864-en,s1000864-en-cs,where can i find aztec healing clay,where can i find aztekische heilerde,noun_phrase,middle,3,2,Not evidenced,No
+s594831,cs_24097bb326bb9202,confirmation,s594831-en,s594831-en-cs,what channel shows ghost whisperer,Welcher Kanal shows ghost whisperer,noun_phrase,start,2,2,Not evidenced,No
+s671219,cs_2f5c4bb35fd7445a,exploration,s671219-en,s671219-en-cs,what injection do they give for withdrawal,Welche Spritze do they give for withdrawal,noun_phrase,start,2,2,Not evidenced,No
+s1073365,cs_4b60bee484c346a4,exploration,s1073365-en,s1073365-en-cs,what is a front company,Was is a front company,noun_phrase,start,1,2,Not evidenced,No
+s885308,cs_ad6d049db59ebbd1,exploration,s885308-en,s885308-en-cs,what part of the vehicle is the clutch,Welcher Teil of the vehicle is the clutch,noun_phrase,start,2,2,Not evidenced,No
+s719749,cs_eaa02fcb19ab95e2,confirmation,s719749-en,s719749-en-cs,what is army force management,Was is army force management,noun_phrase,start,1,2,Not evidenced,No
+s559198,cs_e4a17568f1e1387b,exploration,s559198-en,s559198-en-cs,what are furuncles and carbuncles,what are Furunkel and carbuncles,noun_phrase,start,1,2,Not evidenced,No
+s863499,cs_cc547b367258cfd0,development,s863499-en,s863499-en-cs,what is world's population,what is die weltbevölkerung,noun_phrase,start,3,2,Not evidenced,No
+s1087186,cs_052526cae7d7ef3d,exploration,s1087186-en,s1087186-en-cs,camille grammer height and weight,Camille Grammer Größe and weight,noun_phrase,start,3,2,Not evidenced,No
+s574944,cs_65a7a9c35eb6c344,exploration,s574944-en,s574944-en-cs,what are the toronto tiff dates september,what are die toronto tiff dates september,noun_phrase,start,3,2,Not evidenced,No
+s1081569,cs_35cf252655968e48,exploration,s1081569-en,s1081569-en-cs,youngest actors nominated for oscar,Jüngste Schauspieler nominated for oscar,noun_phrase,start,2,2,Not evidenced,No
+s990526,cs_f623c4f9808f4c47,exploration,s990526-en,s990526-en-cs,who is haiti's leader,wer is haiti's leader,noun_phrase,start,1,2,Not evidenced,No
+s810242,cs_fc8c101ca378dc0a,exploration,s810242-en,s810242-en-cs,what is the cause of early ejaculations,what is die Ursache of early ejaculations,noun_phrase,start,2,2,Not evidenced,No
+s1062961,cs_ccfc7f2ce5fa1c5e,confirmation,s1062961-en,s1062961-en-cs,what is an example of insight thinking,what is ein Beispiel of insight thinking,noun_phrase,start,2,2,Not evidenced,No
+s717763,cs_706f2d6fdbca5f94,exploration,s717763-en,s717763-en-cs,what is anaphylaxis symptoms,what is Anaphylaxie-Symptome,noun_phrase,start,2,2,Not evidenced,No
+s1095868,cs_fc7abbbde2571618,exploration,s1095868-en,s1095868-en-cs,how much is danielle steel worth,how much ist Danielle steel worth,verb_phrase,start,2,2,Not evidenced,No
+s414757,cs_15a8e9da60963e38,exploration,s414757-en,s414757-en-cs,is it true cats go away to die,is it true cats go away zu sterben,verb_phrase,end,2,2,Not evidenced,No
+s1040461,cs_f87c4bc74d81339e,confirmation,s1040461-en,s1040461-en-cs,who is the grinning man,who is the grinsende man,verb_phrase,middle,1,2,Not evidenced,No
+s1098236,cs_a9cab9e3928c844d,exploration,s1098236-en,s1098236-en-cs,average age for baby to start walking,average age for baby to start laufen,verb_phrase,end,1,2,Not evidenced,No
+s1086713,cs_5d42ddaa494a0e12,confirmation,s1086713-en,s1086713-en-cs,what are the trees used for paper,what are the trees für Papier verwendet,verb_phrase,middle,3,2,Not evidenced,No
+s1091706,cs_f7eaa1a98770d934,confirmation,s1091706-en,s1091706-en-cs,philosophy literal. meaning,philosophy literal. Bedeutung,verb_phrase,end,1,2,Not evidenced,No
+s992949,cs_e2ad7a8660c33b65,confirmation,s992949-en,s992949-en-cs,which surgery for crooked nose,welche surgery for crooked nose,function_word,start,1,2,Not evidenced,No
+s189115,cs_639096a851fa2d09,development,s189115-en,s189115-en-cs,foods that begin with r,foods that begin mit r,function_word,end,1,2,Not evidenced,No
+s994867,cs_a21f2ec6dcf2c903,exploration,s994867-en,s994867-en-cs,definition of azimuth,definition von azimuth,function_word,middle,1,2,Not evidenced,No
+s1046093,cs_e3c02ebdb5c7cdaf,exploration,s1046093-en,s1046093-en-cs,what is smsvchost.exe,what ist smsvchost.exe,function_word,start,1,2,Not evidenced,No
+s1083500,cs_c938cae4606e2f39,exploration,s1083500-en,s1083500-en-cs,"causes of hand, leg numbness","causes von hand, leg numbness",function_word,start,1,2,Not evidenced,No
+s415815,cs_8198ec85305a76f3,confirmation,s415815-en,s415815-en-cs,is labor taxable in the state of arkansas,ist labor taxable in the state of arkansas,function_word,start,1,2,Not evidenced,No
+s839137,cs_43f5f848e25ab578,confirmation,s839137-en,s839137-en-cs,what is the phantom zone,what ist the phantom zone,function_word,start,1,2,Not evidenced,No
+s611199,cs_aa3be9612cb05f33,confirmation,s611199-en,s611199-en-cs,what county is perris ca in,Welche county is perris ca in,function_word,start,1,2,Not evidenced,No
+s717563,cs_84b12b732a454a83,development,s717563-en,s717563-en-cs,what is an unlocked cell phone,what ist an unlocked cell phone,function_word,start,1,2,Not evidenced,No
+s837202,cs_f42e6e25fe3bcc5f,exploration,s837202-en,s837202-en-cs,what is the nutritional value of oatmeal,what ist the nutritional value of oatmeal,function_word,start,1,2,Not evidenced,No
+s998093,cs_3cf73ecd90adcb3b,confirmation,s998093-en,s998093-en-cs,where is the trailer park boys set,where ist the trailer park boys set,function_word,start,1,2,Not evidenced,No
+s994112,cs_949e24374cc88f8b,exploration,s994112-en,s994112-en-cs,where is tea tree oil from,wo is tea tree oil from,function_word,start,1,2,Not evidenced,No
+s75342,cs_5dd7433c7977df04,development,s75342-en,s75342-en-cs,can vinegar reduce fat,Kann vinegar reduce fat,function_word,start,1,2,Not evidenced,No
+s1042099,cs_462a61d4f946dcf6,exploration,s1042099-en,s1042099-en-cs,what is the current ratio for restaurants industry,what ist the current ratio for restaurants industry,function_word,start,1,2,Not evidenced,No
+s998246,cs_354fde7e35bd1410,exploration,s998246-en,s998246-en-cs,"where is newfoundland, pa?","wo is newfoundland, pa?",function_word,start,1,2,Not evidenced,No
+s992407,cs_d9b0f4d1004266f3,exploration,s992407-en,s992407-en-cs,who administers the federal unemployment compensation laws?,who administers die federal unemployment compensation laws?,function_word,start,1,2,Not evidenced,No
+s540109,cs_2f02a299a79a050c,exploration,s540109-en,s540109-en-cs,was hocus pocus filmed in salem,wurde hocus pocus filmed in salem,function_word,start,1,2,Not evidenced,No
+s1011925,cs_4204bfbe88504be5,exploration,s1011925-en,s1011925-en-cs,what was the purpose of gladiators,what war the purpose of gladiators,function_word,start,1,2,Not evidenced,No
+s455862,cs_6fd4ebfad65312f3,development,s455862-en,s455862-en-cs,monthly average temperature flagstaff az,monatliche average temperature flagstaff az,named_entity,start,1,2,Not evidenced,No
+s1041473,cs_f59f9312e8fa25ef,exploration,s1041473-en,s1041473-en-cs,who is the president of switzerland?,who is the president of schweiz?,named_entity,middle,1,2,Not evidenced,No
+s1101347,cs_db0d8cdc6f111716,exploration,s1101347-en,s1101347-en-cs,discover meaning in english,discover meaning in Englisch,named_entity,end,1,2,Not evidenced,No
+s932639,cs_1bc98ca94ad093be,development,s932639-en,s932639-en-cs,what's the official language of qatar?,what's the official language of Katar?,named_entity,end,1,2,Not evidenced,No
+s927989,cs_f4d20f1f624af61a,development,s927989-en,s927989-en-cs,what year was metallica release their first album,what year was metallica release their erstes album,named_entity,end,1,2,Not evidenced,No
+s1095966,cs_0aa9eaf661f4dcde,confirmation,s1095966-en,s1095966-en-cs,how much for bitcoin today,how much for bitcoin heute,named_entity,end,1,2,Not evidenced,No
+s149767,cs_efb8b8cfba0ef611,development,s149767-en,s149767-en-cs,different foods of oaxaca mexico,different foods of Oaxaca Mexiko,named_entity,middle,2,2,Not evidenced,No
+s392393,cs_1368f5b68b15ad4a,confirmation,s392393-en,s392393-en-cs,ignis price in india,ignis price in indien,named_entity,end,1,2,Not evidenced,No
+s753517,cs_2348a08b96e63ffc,development,s753517-en,s753517-en-cs,what is handwashing phobia called,what is handwashing phobie called,named_entity,middle,1,2,Not evidenced,No
+s580483,cs_56b12c74f2c0efd7,confirmation,s580483-en,s580483-en-cs,what california agency oversee state payroll taxes,what kalifornische agency oversee state payroll taxes,named_entity,start,1,2,Not evidenced,No
+s416457,cs_c404876c2ee355e5,exploration,s416457-en,s416457-en-cs,is lincoln park singer really dead,is Lincoln Park Sänger really dead,named_entity,start,3,2,Not evidenced,No
+s231482,cs_65f66cb9ba52196c,development,s231482-en,s231482-en-cs,how far is lake como to lugano switzerland,how far is lake como to lugano schweiz,named_entity,middle,2,2,Not evidenced,No
+s535599,cs_254bca3d6bb1e596,confirmation,s535599-en,s535599-en-cs,vanda orchids different leaf types,Vanda Orchideen different leaf types,named_entity,start,2,2,Not evidenced,No
+s498478,cs_fdd9d344b0ba5187,development,s498478-en,s498478-en-cs,simpsons what rear first episode,simpsons what rear erste episode,named_entity,middle,1,2,Not evidenced,No
+s208494,cs_1820ce8c40fa1c10,exploration,s208494-en,s208494-en-cs,how big do newfypoo's get,how groß do newfypoo's get,content_word,start,1,2,Not evidenced,No
+s682105,cs_d96c535d214d2f7c,development,s682105-en,s682105-en-cs,what is a dresser drawer,what is a dresser schublade,content_word,end,1,2,Not evidenced,No
+s994941,cs_e77c290a1734e4c7,exploration,s994941-en,s994941-en-cs,where is the centromere in replicated chromosomes,where is the Zentromer in replicated chromosomes,content_word,start,1,3,Not evidenced,No
+s19940,cs_c9bef6f3f0bd236a,confirmation,s19940-en,s19940-en-cs,aplastic anemia causes and symptoms,aplastische anemia causes and symptoms,content_word,start,1,2,Not evidenced,No
+s1085780,cs_eeac4b4a4be66468,exploration,s1085780-en,s1085780-en-cs,what conference is bryant for football,what Konferenz is bryant for football,content_word,start,1,2,Not evidenced,No
+s790110,cs_91ea2e9f8960ab21,exploration,s790110-en,s790110-en-cs,what is red yeast rice good for,what is roter yeast rice good for,content_word,start,1,2,Not evidenced,No
+s699243,cs_a2334ac552483b70,confirmation,s699243-en,s699243-en-cs,what is a sea washed lighthouse,what is a Meer washed lighthouse,content_word,start,1,2,Not evidenced,No
+s208339,cs_0ee6de56fe1df466,exploration,s208339-en,s208339-en-cs,how big can caimans get,how groß can caimans get,content_word,start,1,2,Not evidenced,No
+s118457,cs_5dca18a732ba2db3,exploration,s118457-en,s118457-en-cs,define bona fides,definiere bona fides,content_word,start,1,3,Not evidenced,No
+s1086477,cs_68920d163a460104,exploration,s1086477-en,s1086477-en-cs,what belongs in an affirmative action plan?,what gehört in an affirmative action plan?,content_word,start,1,2,Not evidenced,No
+s808716,cs_810c9a6caabb4959,exploration,s808716-en,s808716-en-cs,what is the best treatment for melanoma,what is the beste treatment for melanoma,content_word,start,1,2,Not evidenced,No
+s587853,cs_ceb9303886550ef2,confirmation,s587853-en,s587853-en-cs,what causes feet to swell at night,what causes feet to schwellen at night,content_word,middle,1,2,Not evidenced,No
+s701390,cs_b82c942fdd7664a0,exploration,s701390-en,s701390-en-cs,what is a static character in literature,what is a statisches character in literature,content_word,start,1,2,Not evidenced,No
+s1013492,cs_16e56452e6cc7f44,confirmation,s1013492-en,s1013492-en-cs,what uses real time os,what uses echtzeit os,noun_phrase,middle,2,2,Not evidenced,No
+s230082,cs_1b282e5a7f51d3d0,exploration,s230082-en,s230082-en-cs,how far do bears homes range in miles?,how far do bears homes range in Meilen?,noun_phrase,end,1,3,Not evidenced,No
+s129205,cs_52b751eb533cc1eb,confirmation,s129205-en,s129205-en-cs,define wolff's law,define Wolffsche Gesetz,noun_phrase,middle,3,2,Not evidenced,No
+s863623,cs_dd42a569d75a85fd,confirmation,s863623-en,s863623-en-cs,what is wrong if your ear keeps popping,what is wrong if dein Ohr keeps popping,noun_phrase,middle,2,2,Not evidenced,No
+s1033725,cs_bd24c25174b4233e,confirmation,s1033725-en,s1033725-en-cs,what is the purpose of ethernet,what is der Zweck of ethernet,noun_phrase,start,2,2,Not evidenced,No
+s138492,cs_f85a1eebbf674d85,development,s138492-en,s138492-en-cs,definition of subdural hematoma,definition of subduralem Hämatom,noun_phrase,middle,2,2,Not evidenced,No
+s329515,cs_e56108953e26d519,exploration,s329515-en,s329515-en-cs,how much to replace honda civic ignition switch,how much to replace honda civic zündschloss,noun_phrase,middle,4,2,Not evidenced,No
+s1091719,cs_9d4b5785746bfa9b,exploration,s1091719-en,s1091719-en-cs,petrol price in pakistan,Benzinpreis in pakistan,noun_phrase,start,2,3,Not evidenced,No
+s818612,cs_e10d5c54a516f208,confirmation,s818612-en,s818612-en-cs,what is the difference between thrombosis and embolism?,what is der Unterschied between thrombosis and embolism?,noun_phrase,start,2,2,Not evidenced,No
+s275355,cs_f105c1f6ce7bace7,confirmation,s275355-en,s275355-en-cs,how many best western points for free night,Wie viele Best Western Points for free night,noun_phrase,start,5,2,Not evidenced,No
+s167566,cs_6176bbc4f6bdb381,confirmation,s167566-en,s167566-en-cs,does insulin give you constipation,does insulin give you Verstopfung,noun_phrase,middle,1,2,Not evidenced,No
+s283344,cs_940464cc0376a4cc,exploration,s283344-en,s283344-en-cs,how many fat and calories in an apple,how many fat and calories in ein apfel,noun_phrase,end,2,2,Not evidenced,No
+s984992,cs_c3ea202ed460a55a,exploration,s984992-en,s984992-en-cs,why are teen crashes a problem,why are teen crashes ein Problem,noun_phrase,end,2,2,Not evidenced,No
+s422600,cs_6481b314f7688deb,exploration,s422600-en,s422600-en-cs,is rinsing with water enough after swimming,is rinsing with Wasser enough after swimming,noun_phrase,middle,1,2,Not evidenced,No
+s65957,cs_04a8d5070cb0750c,exploration,s65957-en,s65957-en-cs,can congress collect taxes,can congress collect Steuern,noun_phrase,end,1,2,Not evidenced,No
+s1072750,cs_4fababbcbf45c83c,development,s1072750-en,s1072750-en-cs,city of richmond ky population,city of Richmond Ky Bevölkerung,noun_phrase,start,3,2,Not evidenced,No
+s357664,cs_54b91d94d971a89d,exploration,s357664-en,s357664-en-cs,how to extract month from date,how to extract month from Datum,noun_phrase,end,1,2,Not evidenced,No
+s496276,cs_5babd766b6990d09,confirmation,s496276-en,s496276-en-cs,should diabetics eat watermelon,should Diabetiker eat watermelon,noun_phrase,start,1,2,Not evidenced,No
+s1021170,cs_375b25dc10caf021,confirmation,s1021170-en,s1021170-en-cs,what sea has the island of majorca,welches meer has the island of majorca,noun_phrase,start,2,2,Not evidenced,No
+s1097213,cs_56919b8a51b062c9,confirmation,s1097213-en,s1097213-en-cs,how many dna bases are in your body,wie viele dna basen are in your body,noun_phrase,start,4,2,Not evidenced,No
+s884533,cs_4176b5e1dbc1c090,exploration,s884533-en,s884533-en-cs,what part is the sigmoid colon,Welcher Teil is the sigmoid colon,noun_phrase,start,2,2,Not evidenced,No
+s791223,cs_e75e837388b817ee,exploration,s791223-en,s791223-en-cs,what is restoril medication,what is Restoril-Medikament,noun_phrase,start,2,2,Not evidenced,No
+s975775,cs_a054e52c1397b897,development,s975775-en,s975775-en-cs,where in the genes is the disorder located,where in the genes is die Störung lokalisiert,verb_phrase,middle,3,2,Not evidenced,No
+s842596,cs_cd52064b17550581,exploration,s842596-en,s842596-en-cs,what is the purpose of polarized sunglasses,what is the purpose of polarisierten sunglasses,verb_phrase,middle,1,2,Not evidenced,No
+s424449,cs_77d6d9ed76091605,exploration,s424449-en,s424449-en-cs,is spotify a publicly traded company,is spotify a börsennotiertes company,verb_phrase,middle,2,2,Not evidenced,No
+s733422,cs_614ed51b2aeb5b01,exploration,s733422-en,s733422-en-cs,what is considered a missed pill,what is considered a vergessene pill,verb_phrase,middle,1,2,Not evidenced,No
+s1099456,cs_b864e27b72471913,confirmation,s1099456-en,s1099456-en-cs,how do diatoms reproduce?,how do diatoms vermehren?,verb_phrase,middle,1,2,Not evidenced,No
+s908154,cs_be33207a6c69361f,confirmation,s908154-en,s908154-en-cs,what to use if fallopian tubes has fluid,what to use wenn die Eileiter Flüssigkeit enthält,verb_phrase,start,5,2,Not evidenced,No
+s1089678,cs_44774bf2227c8bc1,development,s1089678-en,s1089678-en-cs,things to drink when you have a cold,things zu trinken when you have a cold,verb_phrase,start,2,2,Not evidenced,No
+s562827,cs_49e9c1c87ca4565d,exploration,s562827-en,s562827-en-cs,what are oxidizing and reducing agents reddit,what are oxidizing and Reduktionsmittel reddit,verb_phrase,middle,2,2,Not evidenced,No
+s334433,cs_75133636f6d9182a,development,s334433-en,s334433-en-cs,how old is bill gates wife,how old is Bill Gates Frau,verb_phrase,middle,3,2,Not evidenced,No
+s1089036,cs_38c56f625f9a616a,exploration,s1089036-en,s1089036-en-cs,vasospasms caused by what,vasospasms verursacht durch was,verb_phrase,middle,3,2,Not evidenced,No
+s917489,cs_8879d32f75127981,exploration,s917489-en,s917489-en-cs,what vitamins you need while breastfeeding,Welche Vitamine you need while breastfeeding,verb_phrase,start,2,2,Not evidenced,No
+s1094191,cs_ea07d0f1b36ac61c,development,s1094191-en,s1094191-en-cs,is common law marriage legal in what states,is common law marriage legal in welchen Staaten,verb_phrase,end,2,2,Not evidenced,No
+s1099632,cs_94d3ebd222a65abc,exploration,s1099632-en,s1099632-en-cs,how can nitrogen be fixed,how can stickstoff be fixed,verb_phrase,start,1,2,Not evidenced,No
+s1099903,cs_8af68ad8c049f86a,exploration,s1099903-en,s1099903-en-cs,hiouchi ca is in what county,hiouchi ca liegt in what county,function_word,middle,1,2,Not evidenced,No
+s888988,cs_42688815dae97afd,exploration,s888988-en,s888988-en-cs,what products is bali known for,welche products is bali known for,function_word,start,1,2,Not evidenced,No
+s672109,cs_4983af020b587e66,confirmation,s672109-en,s672109-en-cs,what is .img format,what ist .img format,function_word,start,1,2,Not evidenced,No
+s497536,cs_85599386ed1df671,exploration,s497536-en,s497536-en-cs,side effects of baytril injections in dogs,side effects von baytril injections in dogs,function_word,start,1,2,Not evidenced,No
+s865476,cs_1feb7d60ccb1c338,confirmation,s865476-en,s865476-en-cs,what it means when delta g is negative,what it means wenn delta g is negative,function_word,middle,1,2,Not evidenced,No
+s1097905,cs_c2bf7241aacc44ac,confirmation,s1097905-en,s1097905-en-cs,average closing costs in florida for seller,average closing costs in florida für seller,function_word,end,1,2,Not evidenced,No
+s743696,cs_78c11c40b6cd8a78,confirmation,s743696-en,s743696-en-cs,what is emsi??,what ist emsi??,function_word,middle,1,2,Not evidenced,No
+s513779,cs_176391e312c4febc,exploration,s513779-en,s513779-en-cs,thailand weather in dec,thailand weather im dec,function_word,end,1,2,Not evidenced,No
+s505107,cs_2910528faa9e79c8,confirmation,s505107-en,s505107-en-cs,sugar and caffeine withdrawal symptoms,sugar und caffeine withdrawal symptoms,function_word,start,1,2,Not evidenced,No
+s74356,cs_46df8c1cd1d58728,confirmation,s74356-en,s74356-en-cs,can tetracaine be used in the ear,Kann tetracaine be used in the ear,function_word,start,1,2,Not evidenced,No
+s1090072,cs_9fdfe7acfc1a7afe,confirmation,s1090072-en,s1090072-en-cs,telephone number for travel house sky mall barbados,telephone number für travel house sky mall barbados,function_word,start,1,2,Not evidenced,No
+s261650,cs_4003867aa956f588,confirmation,s261650-en,s261650-en-cs,how long has apple been in business,wie long has apple been in business,function_word,start,1,2,Not evidenced,No
+s613214,cs_2759b46f352ece4b,confirmation,s613214-en,s613214-en-cs,what county is staples mn in,Welcher county is staples mn in,function_word,start,1,2,Not evidenced,No
+s1036784,cs_0046e666da7ddedd,exploration,s1036784-en,s1036784-en-cs,what is the max dose for allopurinol,what is the maximale dose for allopurinol,named_entity,start,1,2,Not evidenced,No
+s1031032,cs_288b0fa275486017,confirmation,s1031032-en,s1031032-en-cs,what is the third law,what is the dritte law,named_entity,middle,1,2,Not evidenced,No
+s1088658,cs_25149d95c3d9034b,confirmation,s1088658-en,s1088658-en-cs,weather in brinny ireland,weather in brinny irland,named_entity,middle,2,2,Not evidenced,No
+s277632,cs_94a14b51d6603367,exploration,s277632-en,s277632-en-cs,how many calories in one large baked potato,how many calories in eine large baked potato,named_entity,middle,1,2,Not evidenced,No
+s285656,cs_7d40b814dd300a59,exploration,s285656-en,s285656-en-cs,how many hours a week do pathologists work,how viele Stunden a week do pathologists work,named_entity,start,2,2,Not evidenced,No
+s296441,cs_4ffe0de78b2ada48,exploration,s296441-en,s296441-en-cs,how many square kilometers is scotland's,how many square kilometers is Schottland's,named_entity,end,1,2,Not evidenced,No
+s1080010,cs_51229468c23e0de4,exploration,s1080010-en,s1080010-en-cs,what gardening zone is south korea?,what gardening zone is Südkorea?,named_entity,middle,2,2,Not evidenced,No
+s1083642,cs_40a535548b99a61d,development,s1083642-en,s1083642-en-cs,what does in semper mean in latin,what does in semper mean in lateinisch,named_entity,end,1,2,Not evidenced,No
+s1020500,cs_e0d6f44e10f47b6e,exploration,s1020500-en,s1020500-en-cs,what size electric motor for golf cart,what größe elektromotor for golf cart,named_entity,start,3,2,Not evidenced,No
+s1092159,cs_49ab198ae3ab2706,exploration,s1092159-en,s1092159-en-cs,northwoods transfer station hours,northwoods transfer station Öffnungszeiten,named_entity,end,1,3,Not evidenced,No
+s184249,cs_84a6241790f58d09,exploration,s184249-en,s184249-en-cs,extended hours permit,extended Öffnungszeiten permit,named_entity,middle,1,2,Not evidenced,No
+s274175,cs_77b48ad11a73ef2f,development,s274175-en,s274175-en-cs,how many 1000 in 1 million,wie viele 1000 in 1 million,named_entity,start,3,2,Not evidenced,No
+s456016,cs_c40ca6ac52bc0af5,confirmation,s456016-en,s456016-en-cs,moon spiritual meaning,Mond spiritual meaning,named_entity,start,1,3,Not evidenced,No
+s53109,cs_a393f10c571bdf18,development,s53109-en,s53109-en-cs,biggest german shepherds,biggest deutsche shepherds,named_entity,start,1,2,Not evidenced,No
+s1032074,cs_dcdb8d6420aff465,confirmation,s1032074-en,s1032074-en-cs,who is deputy director andrew mccabe,who is stellvertretender director andrew mccabe,content_word,start,1,2,Not evidenced,No
+s184621,cs_824010b7db4ac647,confirmation,s184621-en,s184621-en-cs,factors affecting demand of labour,factors Nachfrage nach Arbeitskräften beeinflussen,verb_phrase,start,4,2,Not evidenced,No
+s773924,cs_b4a2ce26083be471,exploration,s773924-en,s773924-en-cs,what is mpv on a blood test,what ist mpv on a blood test,function_word,start,1,2,Not evidenced,No
+s574317,cs_1d1be22c8759cd04,development,s574317-en,s574317-en-cs,what are the symptoms of preeclampsia and eclampsia,what are the Symptome of preeclampsia and eclampsia,content_word,start,1,2,Not evidenced,No
+s408427,cs_0f9cc4b3a5cd91d3,development,s408427-en,s408427-en-cs,is distance mm,is Abstand mm,noun_phrase,start,1,2,Not evidenced,No
+s594105,cs_50bd8d2fe92cf032,confirmation,s594105-en,s594105-en-cs,what cell structure does archaebacteria have,Welche cell structure does archaebacteria have,function_word,start,1,2,Not evidenced,No
+s961255,cs_7fec85e79db5890e,exploration,s961255-en,s961255-en-cs,when was the first united states quarter minted?,when was the erste united states quarter minted?,named_entity,start,1,2,Not evidenced,No
+s404713,cs_6585f2c73d5dbfe9,exploration,s404713-en,s404713-en-cs,is bran a grain,is Kleie a grain,content_word,start,1,2,Not evidenced,No
+s891498,cs_492b70e3674c9e26,development,s891498-en,s891498-en-cs,what risks are associated with protein overconsumption,Welche Risiken are associated with protein overconsumption,noun_phrase,start,2,2,Not evidenced,No
+s616331,cs_4b9c8edcc9f2f076,exploration,s616331-en,s616331-en-cs,what date is the browns training camp,welchem date is the browns training camp,function_word,start,1,2,Not evidenced,No
+s541948,cs_d63dd5bb417f897b,exploration,s541948-en,s541948-en-cs,watery blurry eyes,tränende blurry eyes,content_word,start,1,2,Not evidenced,No
+s924844,cs_e5ca17a13bf713ce,confirmation,s924844-en,s924844-en-cs,what wine goes with corned beef,Welcher Wein goes with corned beef,noun_phrase,start,2,2,Not evidenced,No
+s1046475,cs_c7273cbb756234cb,confirmation,s1046475-en,s1046475-en-cs,what is scott baio accused of,what wird scott baio accused of,function_word,start,1,2,Not evidenced,No
+s1088453,cs_1b4f2584746e473e,confirmation,s1088453-en,s1088453-en-cs,calories burrito supreme,Kalorien Burrito supreme,named_entity,start,2,2,Not evidenced,No
+s242019,cs_1afb9a599ab63cb8,confirmation,s242019-en,s242019-en-cs,how long can have hospice care,how lange can have hospice care,content_word,start,1,2,Not evidenced,No
+s560357,cs_8b858b97a768771d,exploration,s560357-en,s560357-en-cs,what are indirect overhead costs,Was are indirect overhead costs,noun_phrase,start,1,2,Not evidenced,No
+s1020244,cs_0b0b3758102c6c11,confirmation,s1020244-en,s1020244-en-cs,what skills i need for marine biology,Welche Fähigkeiten i need for marine biology,verb_phrase,start,2,2,Not evidenced,No
+s1086883,cs_7095ba6f5841d1b4,exploration,s1086883-en,s1086883-en-cs,what are the profits,what sind the profits,function_word,start,1,2,Not evidenced,No
+s390813,cs_771da8a7a860fc3d,exploration,s390813-en,s390813-en-cs,iceland average monthly temperatures,iceland average monatliche temperatures,named_entity,middle,1,2,Not evidenced,No
+s1054451,cs_037cab498b6c6b10,confirmation,s1054451-en,s1054451-en-cs,what is green information technology,what is grüne information technology,content_word,start,1,2,Not evidenced,No
+s434369,cs_83128195db64a2b0,exploration,s434369-en,s434369-en-cs,kids definition of centrosome,Kinderdefinition of centrosome,noun_phrase,start,2,2,Not evidenced,No
+s428773,cs_678ce8892c3b655f,development,s428773-en,s428773-en-cs,is there a wunderlist app for android,Gibt there a wunderlist app for android,function_word,start,1,2,Not evidenced,No
+s715189,cs_74a6b8027aa21759,exploration,s715189-en,s715189-en-cs,what is an indian gaur,what is an indischer gaur,named_entity,middle,1,2,Not evidenced,No
+s531142,cs_623877af43bd5673,confirmation,s531142-en,s531142-en-cs,typing average words per minute test,typing durchschnittliche words per minute test,content_word,start,1,2,Not evidenced,No
+s859669,cs_4693416931f70f08,confirmation,s859669-en,s859669-en-cs,what is usaid,was is usaid,noun_phrase,start,1,2,Not evidenced,No
+s1086928,cs_928722ff99c25fd5,confirmation,s1086928-en,s1086928-en-cs,what are the muted colors,what sind the muted colors,function_word,start,1,2,Not evidenced,No
+s1093564,cs_4e843292d17dd2e8,development,s1093564-en,s1093564-en-cs,largest industries in north carolina,largest industries in nordkarolina,named_entity,middle,2,3,Not evidenced,No
+s1100192,cs_ac1412cc27fda60c,development,s1100192-en,s1100192-en-cs,greek pottery and their meaning,greek keramik and their meaning,content_word,start,1,2,Not evidenced,No
+s1071389,cs_1a5f16dc3d9cec1f,development,s1071389-en,s1071389-en-cs,what is a linear regression distribution type,Was is a linear regression distribution type,noun_phrase,start,1,2,Not evidenced,No
+s29097,cs_4b0712f3f9e6e881,confirmation,s29097-en,s29097-en-cs,at what temperature should cooling fans start,at welcher Temperatur sollen Kühllüfter start,verb_phrase,start,5,2,Not evidenced,No
+s753040,cs_e9e582531938cf98,exploration,s753040-en,s753040-en-cs,what is guantanamo bay,what ist guantanamo bay,function_word,start,1,2,Not evidenced,No
+s212236,cs_02d7ffaf30cd4596,confirmation,s212236-en,s212236-en-cs,how cricket spread in india,how cricket spread in Indien,named_entity,end,1,3,Not evidenced,No
+s1022832,cs_6c941a3aaea29018,confirmation,s1022832-en,s1022832-en-cs,what percent of blood plasma,what Prozent of blood plasma,content_word,start,1,2,Not evidenced,No
+s983708,cs_6158d80edb03f6af,confirmation,s983708-en,s983708-en-cs,where is graycliff cigars based,where is Graycliff Zigarren based,noun_phrase,start,2,2,Not evidenced,No
+s1095881,cs_22858024776bba69,confirmation,s1095881-en,s1095881-en-cs,how much is boston university tuition,Wie much is boston university tuition,function_word,start,1,2,Not evidenced,No
+s1045072,cs_e20d39a60b4c9de2,exploration,s1045072-en,s1045072-en-cs,what is the age for hitting puberty,what is das alter for hitting puberty,noun_phrase,start,2,2,Not evidenced,No
+s935358,cs_17441cf5ef99fe23,exploration,s935358-en,s935358-en-cs,when and where do the lavender fields bloom,wann and where do the lavender fields bloom,function_word,start,1,2,Not evidenced,No
+s1060868,cs_388daf93afc3f553,exploration,s1060868-en,s1060868-en-cs,what is average roi for advertising,what is durchschnittliche roi for advertising,content_word,start,1,2,Not evidenced,No
+s1091513,cs_946f56f080f46ed6,exploration,s1091513-en,s1091513-en-cs,population in naples florida,Bevölkerung in naples florida,noun_phrase,start,1,3,Not evidenced,No
+s404202,cs_0a47976de32cccac,exploration,s404202-en,s404202-en-cs,is betadine and iodine the same,is betadine and Jod the same,verb_phrase,middle,1,2,Not evidenced,No
+s1092978,cs_3a10215a1fc1c66f,exploration,s1092978-en,s1092978-en-cs,meaning of prima donna,meaning von prima donna,function_word,middle,1,2,Not evidenced,No
+s905766,cs_0aacfad9a1d44cb1,exploration,s905766-en,s905766-en-cs,what time zone is nashville in,welcher Zeitzone is nashville in,noun_phrase,start,3,2,Not evidenced,No
+s1090170,cs_c02579d8d3b6cecb,exploration,s1090170-en,s1090170-en-cs,"synonyms for the word, decline","synonyms für the word, decline",function_word,start,1,2,Not evidenced,No
+s817309,cs_6ec2b05a6197efe5,confirmation,s817309-en,s817309-en-cs,what is the difference between delta and volatility?,what is the Unterschied between delta and volatility?,content_word,start,1,2,Not evidenced,No
+s839128,cs_cb5059880aebad95,exploration,s839128-en,s839128-en-cs,what is the ph of water mean,Was is the ph of water mean,noun_phrase,start,1,2,Not evidenced,No
+s51090,cs_6927f1e2f60e4699,confirmation,s51090-en,s51090-en-cs,benefits of oxygen pills,benefits von oxygen pills,function_word,middle,1,2,Not evidenced,No
+s1082242,cs_8d8b651d5dfca606,confirmation,s1082242-en,s1082242-en-cs,what enzyme helps digest milk,Welches Enzym helps digest milk,noun_phrase,start,2,2,Not evidenced,No
+s1102088,cs_12ecd1ea0a0d03a2,confirmation,s1102088-en,s1102088-en-cs,why is jupiter called the failed star,why is jupiter called the gescheiterte star,verb_phrase,end,1,2,Not evidenced,No
+s34015,cs_d75dcd65aeb53bf2,confirmation,s34015-en,s34015-en-cs,average cost of maid service,average cost für maid service,function_word,middle,1,2,Not evidenced,No
+s1097438,cs_a4885f46686d32e6,exploration,s1097438-en,s1097438-en-cs,how many calories per gram are in fats,how viele calories per gram are in fats,content_word,start,1,2,Not evidenced,No
+s1085936,cs_1829f359a1c7581c,development,s1085936-en,s1085936-en-cs,what city build shania twain centre,Welche Stadt build shania twain centre,noun_phrase,start,2,2,Not evidenced,No
+s458235,cs_6e546592188de71c,exploration,s458235-en,s458235-en-cs,most knockouts in boxing,most knockouts in Boxen,verb_phrase,end,1,3,Not evidenced,No
+s762059,cs_689e88597a789490,confirmation,s762059-en,s762059-en-cs,what is java for,what ist java for,function_word,start,1,2,Not evidenced,No
+s661076,cs_a1080f1be78460de,exploration,s661076-en,s661076-en-cs,what foods are rich in biotin?,what Lebensmittel are rich in biotin?,content_word,start,1,2,Not evidenced,No
+s1002584,cs_eb3b290cbe5ff2d2,exploration,s1002584-en,s1002584-en-cs,when was the first comic book released,when was the first comic book veröffentlicht,verb_phrase,end,1,2,Not evidenced,No
+s1100226,cs_5cc06d2548769b3f,confirmation,s1100226-en,s1100226-en-cs,google what is endometriosis,google what ist endometriosis,function_word,middle,1,2,Not evidenced,No
+s1086174,cs_31070e1fb2cf0d18,confirmation,s1086174-en,s1086174-en-cs,what causes feet swelling when riding in car,what verursacht feet swelling when riding in car,content_word,start,1,2,Not evidenced,No
+s25534,cs_986754fa2f990c54,exploration,s25534-en,s25534-en-cs,are there allergy drops for your ear congestion,are there allergy drops for Ihre Ohrenverstopfung,noun_phrase,middle,3,2,Not evidenced,No
+s1086022,cs_fbb06e8e220441dd,exploration,s1086022-en,s1086022-en-cs,what causes white film in mouth,what causes white film im mouth,function_word,end,1,2,Not evidenced,No
+s1093255,cs_17aeefd042e61311,development,s1093255-en,s1093255-en-cs,madison county tn population,madison county tn bevölkerung,content_word,middle,1,3,Not evidenced,No
+s1058604,cs_dd745201cd78744a,exploration,s1058604-en,s1058604-en-cs,what is chromium bro,what is chrom bro,content_word,middle,1,2,Not evidenced,No
+s191792,cs_ce385d1469093cfc,development,s191792-en,s191792-en-cs,frequency of homozygous recessive,frequency of homozygot-rezessiven,noun_phrase,middle,2,2,Not evidenced,No
+s774087,cs_b2ca4f554b87583a,exploration,s774087-en,s774087-en-cs,what is msrra exemption,what is msrra-Befreiung,noun_phrase,middle,2,2,Not evidenced,No
+s1092551,cs_c03f4088c5aa2879,confirmation,s1092551-en,s1092551-en-cs,most common molds in hay,most common molds im hay,function_word,end,1,2,Not evidenced,No
+s870875,cs_92e58f6b95db0b23,exploration,s870875-en,s870875-en-cs,what kind of tail does coyote have,what kind of tail does kojote have,content_word,end,1,2,Not evidenced,No
+s703765,cs_d874f064abcf77aa,confirmation,s703765-en,s703765-en-cs,what is a topographical map,what is a topografische map,content_word,middle,1,2,Not evidenced,No
+s1035379,cs_4420a7cf19ec1dd1,exploration,s1035379-en,s1035379-en-cs,what is the nationality,what is die nationalität,noun_phrase,middle,2,2,Not evidenced,No
+s711811,cs_711c267ebd83557a,confirmation,s711811-en,s711811-en-cs,what is an anoscopy for,what is eine Anoskopie for,noun_phrase,middle,2,2,Not evidenced,No
+s1036380,cs_00958844fd0b8f2b,development,s1036380-en,s1036380-en-cs,what is the mechanism for imposing a tariff?,what is the mechanism for imposing ein Zoll?,noun_phrase,end,2,2,Not evidenced,No
+s824542,cs_0581d48ff463c0fb,confirmation,s824542-en,s824542-en-cs,what is the height of a bus,what is the height of ein bus,noun_phrase,end,2,2,Not evidenced,No
+s924895,cs_db4675931a4220de,exploration,s924895-en,s924895-en-cs,what woah means,what woah bedeutet,content_word,middle,1,2,Not evidenced,No
+s738162,cs_83ce3e07749509b2,exploration,s738162-en,s738162-en-cs,what is definition of fever,what is definition of fieber,noun_phrase,end,1,3,Not evidenced,No
+s407102,cs_022ec42039251609,exploration,s407102-en,s407102-en-cs,is coolant the same as antifreeze,is coolant the gleiche as antifreeze,content_word,middle,1,2,Not evidenced,No
+s422268,cs_cba1bbd4313b1172,confirmation,s422268-en,s422268-en-cs,is rayon same as cotton?,is rayon same as Baumwolle?,noun_phrase,end,1,2,Not evidenced,No
+s408696,cs_6dd625340719be9d,confirmation,s408696-en,s408696-en-cs,is dpa omega real,is dpa omega echt,content_word,end,1,3,Not evidenced,No
+s1098787,cs_71b3df5d466a6bcf,exploration,s1098787-en,s1098787-en-cs,how late can males receive hpv vaccine,how late can males receive HPV-Impfung,noun_phrase,end,2,3,Not evidenced,No
+s395786,cs_8b55fa4b6c8cacd1,development,s395786-en,s395786-en-cs,infinity in love means,infinity in love bedeutet,content_word,end,1,2,Not evidenced,No
+s783963,cs_4f79cc99b24f781c,confirmation,s783963-en,s783963-en-cs,what is pineal gland used for,what is pineal gland verwendet for,content_word,end,1,2,Not evidenced,No
+s485287,cs_784bd469eb087d90,development,s485287-en,s485287-en-cs,ranger college cost,ranger college Kosten,content_word,end,1,3,Not evidenced,No
+s541274,cs_013bcfeca72bfa07,confirmation,s541274-en,s541274-en-cs,was winnie the pooh a boy,was winnie the pooh a Junge,content_word,end,1,2,Not evidenced,No
+s831052,cs_eb5bc0a9bcafbb13,development,s831052-en,s831052-en-cs,what is the meaning of global warming,what is the Bedeutung of global warming,content_word,start,1,2,Not evidenced,No
+s808200,cs_b054b1a4e2b3d6b2,exploration,s808200-en,s808200-en-cs,what is the best description of an adaptation,what ist the best description of an adaptation,function_word,start,1,2,Not evidenced,No
+s828596,cs_ad250776c4c779f4,exploration,s828596-en,s828596-en-cs,what is the lithosphere and its characteristics,what is the Lithosphäre and its characteristics,content_word,start,1,2,Not evidenced,No
+s265960,cs_81d2c71b14244107,confirmation,s265960-en,s265960-en-cs,how long nyquil kicks in,wie long nyquil kicks in,function_word,start,1,2,Not evidenced,No
+s57258,cs_d1086b4e816814fb,confirmation,s57258-en,s57258-en-cs,burning feeling in stomach symptoms,brennendes feeling in stomach symptoms,verb_phrase,start,1,2,Not evidenced,No
+s497360,cs_ebc32d42ab55ffa3,exploration,s497360-en,s497360-en-cs,siamese cats types of breeds,siamesische cats types of breeds,named_entity,start,1,2,Not evidenced,No
+s495018,cs_ad4cce5af2fc1e9d,development,s495018-en,s495018-en-cs,serious injury legal definition,schwere injury legal definition,content_word,start,1,2,Not evidenced,No
+s413079,cs_b1f7ecb2da96cf1c,confirmation,s413079-en,s413079-en-cs,is insulin given subcutaneous,wird insulin given subcutaneous,function_word,start,1,2,Not evidenced,No
+s520627,cs_abeb2f194916e613,exploration,s520627-en,s520627-en-cs,tila-respa integrated disclosure definition,tila-respa integrierte disclosure definition,verb_phrase,start,1,2,Not evidenced,No
+s303777,cs_bb2b55f427080f44,exploration,s303777-en,s303777-en-cs,how much coffee is safe per day pregnancy,how viel coffee is safe per day pregnancy,content_word,start,1,2,Not evidenced,No
+s855546,cs_748e5b58c81eeef5,exploration,s855546-en,s855546-en-cs,what is theta burst stimulation,what ist theta burst stimulation,function_word,start,1,2,Not evidenced,No
+s1089691,cs_6514c9d783c14d9a,exploration,s1089691-en,s1089691-en-cs,the word said hello in swedish,the word said hello in schwedisch,named_entity,end,1,2,Not evidenced,No
+s715508,cs_4b612b8945ae757a,exploration,s715508-en,s715508-en-cs,what is an integrated studies degree,what is an integriertes studies degree,content_word,start,1,2,Not evidenced,No
+s991383,cs_79cce69829d9fe74,exploration,s991383-en,s991383-en-cs,"where is ravenscroft, cheshire england?","Wo is ravenscroft, cheshire england?",function_word,start,1,2,Not evidenced,No
+s1043702,cs_5cf4f9a22a42614c,confirmation,s1043702-en,s1043702-en-cs,who make kenmore ranges,Wer make kenmore ranges,noun_phrase,start,1,2,Not evidenced,No
+s558046,cs_2b53702dcf28b639,exploration,s558046-en,s558046-en-cs,what are early signs of menopause?,what sind early signs of menopause?,function_word,start,1,2,Not evidenced,No
+s1086266,cs_1bdb72e940a8a04f,exploration,s1086266-en,s1086266-en-cs,what causes a burning sensation in my ankle,what causes a brennendes sensation in my ankle,verb_phrase,start,1,2,Not evidenced,No
+s277556,cs_4c627cd9f1ba4c76,exploration,s277556-en,s277556-en-cs,how many calories in mahi mahi,how viele calories in mahi mahi,content_word,start,1,2,Not evidenced,No
+s645343,cs_e062d577f077c0db,exploration,s645343-en,s645343-en-cs,what does pending transaction mean,what does ausstehende transaction mean,verb_phrase,start,1,2,Not evidenced,No
+s1096887,cs_9d9a7496b135162b,exploration,s1096887-en,s1096887-en-cs,how many nba championships did the suns win,Wie many nba championships did the suns win,function_word,start,1,2,Not evidenced,No
+s277737,cs_cbd70e678b265a11,exploration,s277737-en,s277737-en-cs,how many calories in skyy vodka,how viele calories in skyy vodka,content_word,start,1,2,Not evidenced,No
+s1092120,cs_12da78957fc39cd8,confirmation,s1092120-en,s1092120-en-cs,number of carbs for female,Anzahl of carbs for female,noun_phrase,start,1,2,Not evidenced,No
+s1033398,cs_9be3428e3c97c419,confirmation,s1033398-en,s1033398-en-cs,what is the purpose of the nursing department,what ist the purpose of the nursing department,function_word,start,1,2,Not evidenced,No
+s298565,cs_45dd6af97abf22bc,development,s298565-en,s298565-en-cs,how many times the normal radiation,how viel times the normal radiation,content_word,start,1,2,Not evidenced,No
+s334754,cs_4c37abc2e71735e3,confirmation,s334754-en,s334754-en-cs,how old is dalton rapattoni,how old ist dalton rapattoni,function_word,start,1,2,Not evidenced,No
+s961048,cs_c12ac8424d4325d3,exploration,s961048-en,s961048-en-cs,when was the first known japanese animation produced?,when was the first bekannte japanese animation produced?,verb_phrase,middle,1,2,Not evidenced,No
+s91790,cs_82fe92121142a9f0,development,s91790-en,s91790-en-cs,chili's pork carnitas calories,chili's Schweinefleisch carnitas calories,content_word,start,1,2,Not evidenced,No
+s1066043,cs_05614acf65d74226,development,s1066043-en,s1066043-en-cs,why do we push others away,why do wir push others away,noun_phrase,start,1,2,Not evidenced,No
+s1098846,cs_be031efeba1bbea9,exploration,s1098846-en,s1098846-en-cs,how is rose quartz used etc,how is rose quartz verwendet etc,verb_phrase,end,1,2,Not evidenced,No
+s506438,cs_7449a75444269f53,confirmation,s506438-en,s506438-en-cs,symptoms and signs of dehydration in adults,symptoms and Anzeichen of dehydration in adults,noun_phrase,start,1,2,Not evidenced,No
+s496175,cs_01fb68f7a2552f34,confirmation,s496175-en,s496175-en-cs,should algebra be capitalized,sollte algebra be capitalized,function_word,start,1,2,Not evidenced,No
+s1010537,cs_7cd4475616e8aa76,confirmation,s1010537-en,s1010537-en-cs,which herbs are best for drying,which herbs are best for trocknen,verb_phrase,end,1,2,Not evidenced,No
+s1031456,cs_28594346911c5a1e,development,s1031456-en,s1031456-en-cs,who is city market grocery stores owned by,wem is city market grocery stores owned by,noun_phrase,start,1,2,Not evidenced,No
+s212477,cs_c5445f0942815bdf,exploration,s212477-en,s212477-en-cs,how deep is lake ouachita,wie deep is lake ouachita,function_word,start,1,2,Not evidenced,No
+s1080970,cs_97b0d80e4b2483aa,confirmation,s1080970-en,s1080970-en-cs,what foods are good for lupus,Welche foods are good for lupus,function_word,start,1,2,Not evidenced,No
+s36473,cs_ed1edc3deee96a22,exploration,s36473-en,s36473-en-cs,average fifty year old retirement savings,durchschnittliche fifty year old retirement savings,content_word,start,1,2,Not evidenced,No
+s1101466,cs_d42a0a19693619ff,exploration,s1101466-en,s1101466-en-cs,difference between subjunctive mood and conditional,Unterschied between subjunctive mood and conditional,noun_phrase,start,1,2,Not evidenced,No
+s610132,cs_979dc67dc2e05e94,exploration,s610132-en,s610132-en-cs,what county is neodesha ks,Welcher county is neodesha ks,function_word,start,1,2,Not evidenced,No
+s1096527,cs_4869210348d84eab,exploration,s1096527-en,s1096527-en-cs,how many weeks should you give puppies away,how viele weeks should you give puppies away,content_word,start,1,2,Not evidenced,No
+s156566,cs_4a3cbe6decacb466,exploration,s156566-en,s156566-en-cs,do guys lose weight quicker than girls facts,do Jungs lose weight quicker than girls facts,noun_phrase,start,1,2,Not evidenced,No
+s517245,cs_bbfc718fbc79e485,confirmation,s517245-en,s517245-en-cs,the meaning of the name irina,the Bedeutung of the name irina,content_word,start,1,2,Not evidenced,No
+s850361,cs_0a8b88e1885e3086,confirmation,s850361-en,s850361-en-cs,what is the temperature in washington,what ist the temperature in washington,function_word,start,1,2,Not evidenced,No
+s96250,cs_2cf33e1cc4a98298,exploration,s96250-en,s96250-en-cs,complex protein definition,komplexe protein definition,content_word,start,1,2,Not evidenced,No
+s776517,cs_28148ddf27b9f611,exploration,s776517-en,s776517-en-cs,what is new positive attitude means?,what is neue positive attitude means?,content_word,start,1,2,Not evidenced,No
+s1022782,cs_d53bfd59c5c5f731,development,s1022782-en,s1022782-en-cs,what percentage is taken out for taxes,what Prozentsatz is taken out for taxes,content_word,start,1,2,Not evidenced,No
+s176015,cs_92cc62ad509528fa,development,s176015-en,s176015-en-cs,driving distance littleton co to ft. collins co,driving distance littleton co nach ft. collins co,function_word,middle,1,2,Not evidenced,No
+s515813,cs_bce553b4d92de4fc,confirmation,s515813-en,s515813-en-cs,the effects of coffee on your adrenaline glands,the Wirkung of coffee on your adrenaline glands,content_word,start,1,2,Not evidenced,No
+s136209,cs_267e2de31868ae26,exploration,s136209-en,s136209-en-cs,definition of menses,definition von menses,function_word,middle,1,2,Not evidenced,No
+s520816,cs_d208e1a337fa7d3f,exploration,s520816-en,s520816-en-cs,time difference between california and ny,time difference zwischen california and ny,function_word,middle,1,2,Not evidenced,No
+s987823,cs_7eb2f501b5b358f2,exploration,s987823-en,s987823-en-cs,who promoted new south,wer promoted new south,noun_phrase,start,1,2,Not evidenced,No
+s45590,cs_884de53885d83f63,confirmation,s45590-en,s45590-en-cs,average temperature of refrigerator in usa,average temperature des refrigerator in usa,function_word,middle,1,2,Not evidenced,No
+s908069,cs_6d1166d77952aa86,exploration,s908069-en,s908069-en-cs,what to take for ibs constipation,what to nehmen for ibs constipation,content_word,start,1,2,Not evidenced,No
+s1093462,cs_0c58819d6465888e,development,s1093462-en,s1093462-en-cs,legal guardianship of a minor meaning,legal guardianship von a minor meaning,function_word,middle,1,2,Not evidenced,No
+s188908,cs_e4db198772955e4c,exploration,s188908-en,s188908-en-cs,foods not eat migraine,Lebensmittel not eat migraine,noun_phrase,start,1,2,Not evidenced,No
+s987309,cs_12fc9a2056ebeadd,confirmation,s987309-en,s987309-en-cs,definition of morse mood,definition von morse mood,function_word,middle,1,2,Not evidenced,No
+s1059820,cs_e4dc920f653ffae7,confirmation,s1059820-en,s1059820-en-cs,whose number of terms is limited to two,whose Anzahl of terms is limited to two,content_word,start,1,2,Not evidenced,No
+s1090029,cs_fd3aa177f1767143,exploration,s1090029-en,s1090029-en-cs,temperature in clearwater florida per month,temperature in clearwater florida pro month,function_word,end,1,2,Not evidenced,No
+s1092996,cs_fac02325ff1324c5,exploration,s1092996-en,s1092996-en-cs,meaning of muuaahh in text,meaning of muuaahh im text,function_word,end,1,2,Not evidenced,No
+s511367,cs_aef2dc7178286c10,confirmation,s511367-en,s511367-en-cs,telephone number for nfcu,telephone number für nfcu,function_word,end,1,2,Not evidenced,No
+s1022124,cs_f14c1df5a90fc617,confirmation,s1022124-en,s1022124-en-cs,what processes are needed to form igneous rock,what Prozesse are needed to form igneous rock,content_word,start,1,2,Not evidenced,No
+s178612,cs_6ce943d35210b3ab,exploration,s178612-en,s178612-en-cs,effects of cortisol on bp,effects of cortisol auf bp,function_word,end,1,2,Not evidenced,No
+s872632,cs_20b9c28432b4ad07,exploration,s872632-en,s872632-en-cs,what language is tigrinya,what sprache is tigrinya,content_word,start,1,2,Not evidenced,No
+s153048,cs_6412c5a560f1f754,exploration,s153048-en,s153048-en-cs,distance between cordoba and cadiz,distance between cordoba und cadiz,function_word,end,1,2,Not evidenced,No
+s1063974,cs_7aae919891ef77a9,development,s1063974-en,s1063974-en-cs,what is alloy c,what is legierung c,content_word,middle,1,2,Not evidenced,No
+s515317,cs_2ac23654fd4c753d,exploration,s515317-en,s515317-en-cs,the definition of sustainability is,the definition of Nachhaltigkeit is,noun_phrase,middle,1,2,Not evidenced,No
+s212251,cs_425d9d5574a5f7c0,confirmation,s212251-en,s212251-en-cs,how cucumbers are grown in a greenhouse,how cucumbers are angebaut in a greenhouse,content_word,middle,1,2,Not evidenced,No
+s84106,cs_8d7c10ff8755b7dc,confirmation,s84106-en,s84106-en-cs,cause of a dense prostate,cause of a dichten prostate,content_word,middle,1,2,Not evidenced,No
+s998834,cs_41676d4944ff4390,exploration,s998834-en,s998834-en-cs,where is toubkal mountain in africa,where is toubkal berg in africa,content_word,middle,1,2,Not evidenced,No
+s780850,cs_5b0bb95c7f8a481a,confirmation,s780850-en,s780850-en-cs,what is oxycodone,what is Oxycodon,noun_phrase,middle,1,3,Not evidenced,No
+s1058515,cs_55c612fc22ccc1f2,development,s1058515-en,s1058515-en-cs,what is cladribine,what is Cladribin,content_word,middle,1,3,Not evidenced,No
+s742022,cs_99b22350d7f14b71,development,s742022-en,s742022-en-cs,what is dysgraphia?,what is Dysgraphie?,noun_phrase,middle,1,3,Not evidenced,No
+s307005,cs_f465f77f99f4c80b,exploration,s307005-en,s307005-en-cs,how much do psychiatrists get paid,how much do Psychiater get paid,noun_phrase,middle,1,2,Not evidenced,No
+s508855,cs_b74faca92b9336ae,exploration,s508855-en,s508855-en-cs,symptoms of teething in babies,symptoms of Zahnens in babies,content_word,middle,1,2,Not evidenced,No
+s1054707,cs_1f1afdf872854d14,development,s1054707-en,s1054707-en-cs,what is gel in chemistry,what is gel in Chemie,noun_phrase,middle,1,2,Not evidenced,No
+s415500,cs_55c86faa04f30acb,exploration,s415500-en,s415500-en-cs,is keppra medication a barbiturate?,is keppra medication a Barbiturat?,content_word,middle,1,3,Not evidenced,No
+s153739,cs_b9746d3eb8f0a7f0,exploration,s153739-en,s153739-en-cs,distance from uranus to earth,distance from uranus to Erde,noun_phrase,end,1,2,Not evidenced,No
+s1051475,cs_c62cfd80aecab23a,development,s1051475-en,s1051475-en-cs,what is mca and get weekly paychecks fake?,what is mca and get weekly Gehaltsschecks fake?,content_word,middle,1,2,Not evidenced,No
+s576452,cs_61bc2822bcae1925,exploration,s576452-en,s576452-en-cs,what are two ways a mineral can form,what are two Arten a mineral can form,content_word,middle,1,2,Not evidenced,No
+s1102240,cs_9fd292f14872b173,exploration,s1102240-en,s1102240-en-cs,definition of savior,definition of Retter,noun_phrase,end,1,2,Not evidenced,No
+s1099700,cs_182c541f880ad8e2,development,s1099700-en,s1099700-en-cs,how are meiosis and mitosis similar? apex,how are meiosis and Mitose similar? apex,content_word,middle,1,3,Not evidenced,No
+s332797,cs_98254744368cb86a,exploration,s332797-en,s332797-en-cs,how often tylenol for children,how often tylenol for kinder,noun_phrase,end,1,2,Not evidenced,No
+s996272,cs_8ef44967d782c2ea,exploration,s996272-en,s996272-en-cs,where was robert anderson born and when,where was robert anderson geboren and when,content_word,middle,1,2,Not evidenced,No
+s511101,cs_4ec3d17b94500669,exploration,s511101-en,s511101-en-cs,teamwork definition for kids,teamwork definition for Kinder,noun_phrase,end,1,2,Not evidenced,No
+s868184,cs_c5bf1125a34cc1e0,development,s868184-en,s868184-en-cs,what kind of fish to avoid when pregnant,what kind of fish to vermeiden when pregnant,content_word,middle,1,2,Not evidenced,No
+s1100937,cs_ed4d1251c1f1c22c,exploration,s1100937-en,s1100937-en-cs,echo alexa what does it do,echo alexa what does es do,noun_phrase,end,1,2,Not evidenced,No
+s533398,cs_32d2ab6b3a331676,confirmation,s533398-en,s533398-en-cs,us army green beret training,us army green Barett training,content_word,middle,1,2,Not evidenced,No
+s1010057,cs_5f80b6e71d8ceb2b,exploration,s1010057-en,s1010057-en-cs,what years did sonics win championship,what years did sonics win meisterschaft,noun_phrase,end,1,2,Not evidenced,No
+s203274,cs_be16984ab036d87b,exploration,s203274-en,s203274-en-cs,hillsborough community college president,hillsborough community college Präsident,content_word,end,1,2,Not evidenced,No
+s1098355,cs_93cf919b71e14e95,exploration,s1098355-en,s1098355-en-cs,how long does dressing last in freezer,how long does dressing last in Gefrierschrank,noun_phrase,end,1,2,Not evidenced,No
+s1016281,cs_de3340e5345679e6,confirmation,s1016281-en,s1016281-en-cs,what type of areas do rattlesnakes live in,what type of areas do rattlesnakes leben in,content_word,end,1,2,Not evidenced,No
+s82842,cs_a6e673b02d7e3b4c,exploration,s82842-en,s82842-en-cs,carnelian color meaning,carnelian color Bedeutung,content_word,end,1,2,Not evidenced,No
+s742988,cs_4e53a92ecf31a1ab,exploration,s742988-en,s742988-en-cs,what is einstein neem oil good for,what is einstein neem oil gut for,content_word,end,1,2,Not evidenced,No
+s167436,cs_9fa05d10b97a818e,confirmation,s167436-en,s167436-en-cs,does ichigo lose his powers,does ichigo lose his kräfte,content_word,end,1,2,Not evidenced,No
+s619805,cs_3675123b1e805a5f,development,s619805-en,s619805-en-cs,what did the 2016 boston marathon winners get,what did the 2016 boston marathon Gewinner get,content_word,end,1,2,Not evidenced,No
+s390484,cs_111f14b168cf6dcc,confirmation,s390484-en,s390484-en-cs,ibuprofen what is it used for,ibuprofen what is it verwendet for,content_word,end,1,2,Not evidenced,No
+s958142,cs_d9a39f01a03bb40c,exploration,s958142-en,s958142-en-cs,when was internet explorer first released,when was internet explorer first veröffentlicht,content_word,end,1,2,Not evidenced,No
+s430142,cs_31e28925b496e326,exploration,s430142-en,s430142-en-cs,is tungsten a metal,is tungsten a Metall,content_word,end,1,3,Not evidenced,No
+s1084713,cs_0d0b7ab5136e3b3a,exploration,s1084713-en,s1084713-en-cs,what do rich people complain about,what do reiche people complain about,content_word,start,1,2,Not evidenced,No
+s778857,cs_145aab7c6b290db0,confirmation,s778857-en,s778857-en-cs,what is ocular hypertension,what is okuläre hypertension,content_word,start,1,2,Not evidenced,No
+s786375,cs_aab9fa2078467b3e,exploration,s786375-en,s786375-en-cs,what is preoperative clearance,what is präoperative Clearance,noun_phrase,start,2,2,Not evidenced,No
+s792187,cs_c209207bd90b2335,exploration,s792187-en,s792187-en-cs,what is rohs testing,what ist rohs testing,function_word,start,1,2,Not evidenced,No
+s878959,cs_26f2aead12b10580,confirmation,s878959-en,s878959-en-cs,what moon phases makes neap tides,Welche Mondphasen makes neap tides,verb_phrase,start,3,2,Not evidenced,No
+s180592,cs_3ade2670baecbfe9,exploration,s180592-en,s180592-en-cs,english came from what language,Englisch came from what language,named_entity,start,1,2,Not evidenced,No
+s568703,cs_b0ec281c61992e09,exploration,s568703-en,s568703-en-cs,what are the delta comfort seats,what are die Delta-Komfortsitze,noun_phrase,start,4,2,Not evidenced,No
+s1033007,cs_39fd483363bc37ba,exploration,s1033007-en,s1033007-en-cs,what is the restaurant in seinfeld,what ist the restaurant in seinfeld,function_word,start,1,2,Not evidenced,No
+s1015556,cs_7c038263ff08c30f,exploration,s1015556-en,s1015556-en-cs,which of the following organs contains villi?,which of the folgenden organs contains villi?,verb_phrase,start,1,2,Not evidenced,No
+s1022762,cs_363b0732f112e276,development,s1022762-en,s1022762-en-cs,which vitamins are important,which Vitamine are important,content_word,start,1,2,Not evidenced,No
+s989042,cs_ea4a9b81c7b16e0d,development,s989042-en,s989042-en-cs,who is the author of song my december,who is der autor of song my december,noun_phrase,start,2,2,Not evidenced,No
+s654633,cs_19bd4ef74db1e858,exploration,s654633-en,s654633-en-cs,what does vaginal discharge mean,what does vaginaler discharge mean,content_word,start,1,2,Not evidenced,No
+s1055889,cs_2987874c95fbbd46,development,s1055889-en,s1055889-en-cs,what is endocrinology clinic,what is endokrinologische klinik,noun_phrase,start,2,2,Not evidenced,No
+s888911,cs_9cd9e2f773c4e1e4,exploration,s888911-en,s888911-en-cs,what product to use for dry hair,Welches product to use for dry hair,function_word,start,1,2,Not evidenced,No
+s539957,cs_7885eb727bea22f7,development,s539957-en,s539957-en-cs,was emily kinney in harry potter,war emily kinney in harry potter,function_word,start,1,2,Not evidenced,No
+s1087185,cs_caa5af507cc60b0d,confirmation,s1087185-en,s1087185-en-cs,what are the advantage of trash energy,what are die Vorteile of trash energy,noun_phrase,start,2,2,Not evidenced,No
+s1082779,cs_dca2f2ead66f6f0a,exploration,s1082779-en,s1082779-en-cs,what does the k stand for in silverado,what does das k stand for in silverado,function_word,start,1,2,Not evidenced,No
+s1101503,cs_1276fe235adc5c7e,development,s1101503-en,s1101503-en-cs,difference between flavour and taste,difference between flavour and Geschmack,verb_phrase,end,1,2,Not evidenced,No
+s852037,cs_01f8ced6ba957d19,confirmation,s852037-en,s852037-en-cs,what is the type of glycosidic in maltose,what is the Art of glycosidic in maltose,content_word,start,1,2,Not evidenced,No
+s952378,cs_9bf67eb347c2e342,exploration,s952378-en,s952378-en-cs,when is the best time to purchase tickets,when is die beste zeit to purchase tickets,noun_phrase,start,3,2,Not evidenced,No
+s226509,cs_8854de72515853ec,development,s226509-en,s226509-en-cs,how does humira work for ulcerative colitis,Wie does humira work for ulcerative colitis,function_word,start,1,2,Not evidenced,No
+s887392,cs_6c2cd793edce9187,confirmation,s887392-en,s887392-en-cs,what plants go well together,welche Pflanzen go well together,noun_phrase,start,2,2,Not evidenced,No
+s1095641,cs_df61afd618061bb5,development,s1095641-en,s1095641-en-cs,how much money is made by donations,wie viel geld is made by donations,noun_phrase,start,3,2,Not evidenced,No
+s1071198,cs_2634c189431f53da,development,s1071198-en,s1071198-en-cs,what is a lobster roll?,what ist a lobster roll?,function_word,start,1,2,Not evidenced,No
+s282397,cs_f768c3808aff2e0a,exploration,s282397-en,s282397-en-cs,how many digits are chinese zip codes,wie viele Stellen are chinese zip codes,noun_phrase,start,3,2,Not evidenced,No
+s968560,cs_2b59530ad6a7a3a1,confirmation,s968560-en,s968560-en-cs,where did derrick rose graduate from,wo did derrick rose graduate from,function_word,start,1,2,Not evidenced,No
+s611271,cs_165713354f394fda,exploration,s611271-en,s611271-en-cs,what county is piedmont in?,what ​​kreis is piedmont in?,content_word,start,1,2,Not evidenced,No
+s682365,cs_b7982874ad805097,confirmation,s682365-en,s682365-en-cs,what is a dvt?,what ist a dvt?,function_word,middle,1,2,Not evidenced,No
+s1096533,cs_940d26f5dc3bf9cf,exploration,s1096533-en,s1096533-en-cs,average oxygen level,durchschnittlicher oxygen level,content_word,start,1,2,Not evidenced,No
+s814699,cs_d761dadc16ba9e45,exploration,s814699-en,s814699-en-cs,what is the definition of an erection,what is die Definition of an erection,noun_phrase,start,2,2,Not evidenced,No
+s139090,cs_16612ed3f113601d,confirmation,s139090-en,s139090-en-cs,definition of tumor,definition von tumor,function_word,middle,1,2,Not evidenced,No
+s232703,cs_ca3aecebfa52f7ea,confirmation,s232703-en,s232703-en-cs,how far is williamson ga from atlanta ga,how weit is williamson ga from atlanta ga,content_word,start,1,2,Not evidenced,No
+s559507,cs_da272c3875287d57,exploration,s559507-en,s559507-en-cs,what are good leadership skills,what are gute Führungsqualitäten,noun_phrase,start,3,2,Not evidenced,No
+s635497,cs_9fc2d0d4b70e2e67,exploration,s635497-en,s635497-en-cs,what does d.o. mean after a doctors name,what does d.o. mean nach a doctors name,function_word,middle,1,2,Not evidenced,No
+s1086224,cs_b5b1dc0a4865200e,exploration,s1086224-en,s1086224-en-cs,what causes boiling point to increase,what verursacht boiling point to increase,content_word,start,1,2,Not evidenced,No
+s436091,cs_7ecf729fe7c57c1f,exploration,s436091-en,s436091-en-cs,largest cathedral in world,größte Kathedrale in world,noun_phrase,start,2,2,Not evidenced,No
+s133977,cs_11e6673ee328f131,exploration,s133977-en,s133977-en-cs,definition of dignity for kids,definition von dignity for kids,function_word,middle,1,2,Not evidenced,No
+s1086241,cs_a65505075273fd94,exploration,s1086241-en,s1086241-en-cs,what causes allergic reaction on lips?,what causes allergic reaction auf lips?,function_word,end,1,2,Not evidenced,No
+s931726,cs_1fd4a3209d6b1eb8,development,s931726-en,s931726-en-cs,what's the difference between jambalaya and paella,what's the Unterschied between jambalaya and paella,content_word,start,1,2,Not evidenced,No
+s680951,cs_93db119c933b99b1,development,s680951-en,s680951-en-cs,what is a descendant selector,what is ein Nachkommenselektor,noun_phrase,start,3,2,Not evidenced,No
+s1097093,cs_0f1f63b87da8b152,development,s1097093-en,s1097093-en-cs,average fulfillment cost per order,average fulfillment cost pro order,function_word,end,1,2,Not evidenced,No
+s281270,cs_3375509560f67907,exploration,s281270-en,s281270-en-cs,how many days for an echeck to process?,how viele days for an echeck to process?,content_word,start,1,2,Not evidenced,No
+s608323,cs_688f66c4be05034d,confirmation,s608323-en,s608323-en-cs,what county is laneview va located in,welchem ​​Landkreis is laneview va located in,noun_phrase,start,2,2,Not evidenced,No
+s1035719,cs_36690569a3c15af4,confirmation,s1035719-en,s1035719-en-cs,airplane definition of drag,airplane definition von drag,function_word,end,1,2,Not evidenced,No
+s820027,cs_f464f2382f2a9843,exploration,s820027-en,s820027-en-cs,what is the electron donor for lithotrophy,what is der Elektronendonor for lithotrophy,noun_phrase,start,3,2,Not evidenced,No
+s458064,cs_1541e566722d9048,confirmation,s458064-en,s458064-en-cs,most hit powerball numbers,meisten hit powerball numbers,content_word,start,1,2,Not evidenced,No
+s408419,cs_3a7f6085ec0ce5e9,exploration,s408419-en,s408419-en-cs,is disorderly conduct a violation,is ordnungswidriges conduct a violation,content_word,start,1,2,Not evidenced,No
+s14947,cs_f1e6b665ca4f9b72,exploration,s14947-en,s14947-en-cs,airport code mont tremblant,Flughafencode mont tremblant,noun_phrase,start,2,2,Not evidenced,No
+s1010048,cs_74227c6b26481222,confirmation,s1010048-en,s1010048-en-cs,what years did the zulu wars take place,what Jahren did the zulu wars take place,content_word,start,1,2,Not evidenced,No
+s913579,cs_b2298cd50538976d,exploration,s913579-en,s913579-en-cs,what type of music is stevie wonder,Welche Art of music is stevie wonder,noun_phrase,start,2,2,Not evidenced,No
+s825954,cs_ba1adfa83df3cc01,confirmation,s825954-en,s825954-en-cs,what is the indication for microalbumin creatinine ratio,what is the Indikation for microalbumin creatinine ratio,content_word,start,1,2,Not evidenced,No
+s178468,cs_1d152ce0cec0b26e,exploration,s178468-en,s178468-en-cs,effects hot stone has on the circulatory system,effects hot stone has on das Kreislaufsystem,noun_phrase,middle,3,2,Not evidenced,No
+s1092858,cs_79b091cafe0442cc,development,s1092858-en,s1092858-en-cs,medical meaning of pec,medizinische meaning of pec,content_word,start,1,2,Not evidenced,No
+s1024034,cs_977ebcc3bcc39d03,exploration,s1024034-en,s1024034-en-cs,who are the bantu,who are die bantu,noun_phrase,middle,2,2,Not evidenced,No
+s186727,cs_c777d69d096fb68f,development,s186727-en,s186727-en-cs,fifth season vikings,fifth Staffel vikings,content_word,start,1,2,Not evidenced,No
+s201366,cs_e4ed5f81bf15d995,development,s201366-en,s201366-en-cs,here comes the hotstepper song,here comes der Hotstepper-Song,noun_phrase,middle,3,2,Not evidenced,No
+s321363,cs_ad0971e3076f9b2c,exploration,s321363-en,s321363-en-cs,how much is a switch,how viel is a switch,content_word,start,1,2,Not evidenced,No
+s874914,cs_dc38bb3096c26a68,exploration,s874914-en,s874914-en-cs,what makes a drink a crush,what makes einen Drink a crush,noun_phrase,middle,2,2,Not evidenced,No
+s587674,cs_44f67cb7f9ef186f,exploration,s587674-en,s587674-en-cs,what causes extreme knee pain,what verursacht extreme knee pain,content_word,start,1,2,Not evidenced,No
+s405310,cs_eb70296d41bb6d38,exploration,s405310-en,s405310-en-cs,is cancer of the liver a primary cancer,is cancer of the liver ein primärer Krebs,noun_phrase,middle,3,2,Not evidenced,No
+s508104,cs_3f4d72fe19802171,confirmation,s508104-en,s508104-en-cs,symptoms of liver distress,symptoms of Leberbeschwerden,noun_phrase,middle,2,2,Not evidenced,No
+s212303,cs_63214395a93687c2,exploration,s212303-en,s212303-en-cs,how days is the safe periods,how tage is the safe periods,content_word,start,1,2,Not evidenced,No
+s1082384,cs_bd881eee1ca6cf01,confirmation,s1082384-en,s1082384-en-cs,what does white blood cells mean,what does weiße blood cells mean,content_word,start,1,2,Not evidenced,No
+s1062784,cs_21618339d9ec52e5,exploration,s1062784-en,s1062784-en-cs,what is an insta pot?,what is ein Insta-Pot?,noun_phrase,middle,3,2,Not evidenced,No
+s36965,cs_d43f31640ccaacae,exploration,s36965-en,s36965-en-cs,average heavy equipment mechanic salary,durchschnittliches heavy equipment mechanic salary,content_word,start,1,2,Not evidenced,No
+s73257,cs_adca37063924d59b,confirmation,s73257-en,s73257-en-cs,can seizure meds cause low sodium?,can seizure meds cause niedrigem Natriumgehalt?,noun_phrase,end,2,2,Not evidenced,No
+s186390,cs_77f8c452b834c026,exploration,s186390-en,s186390-en-cs,fenugreek supplement benefits,Bockshornklee supplement benefits,content_word,start,1,2,Not evidenced,No
+s81075,cs_ff727f21ba80415c,confirmation,s81075-en,s81075-en-cs,can you whitewash brick with a color,can you whitewash brick with einer farbe,noun_phrase,end,2,2,Not evidenced,No
+s1031502,cs_39c09fa21ea69cf6,exploration,s1031502-en,s1031502-en-cs,what is the temperature in flagstaff az?,what is the Temperatur in flagstaff az?,content_word,start,1,2,Not evidenced,No
+s156688,cs_f846c13008d28c84,exploration,s156688-en,s156688-en-cs,do hormones diffuse through the membrane,do hormones diffuse through die Membran,noun_phrase,end,2,2,Not evidenced,No
+s1070361,cs_75ae6f72d157079b,exploration,s1070361-en,s1070361-en-cs,why is government necessary quizlet,why is Regierung necessary quizlet,content_word,start,1,2,Not evidenced,No
+s26334,cs_fbd34c7d865ba21b,exploration,s26334-en,s26334-en-cs,are you overweight for your age,are you overweight for dein alter,noun_phrase,end,2,2,Not evidenced,No
+s588122,cs_192061b6034bf8df,confirmation,s588122-en,s588122-en-cs,"what causes frequent, pale urine?","what verursacht frequent, pale urine?",content_word,start,1,2,Not evidenced,No
+s329901,cs_4673720da2d65ca3,confirmation,s329901-en,s329901-en-cs,how much vitamin c does a lime have,how viel vitamin c does a lime have,content_word,start,1,2,Not evidenced,No
+s1094141,cs_c06178b5e295405f,exploration,s1094141-en,s1094141-en-cs,is glycogen stored in the liver,is glycogen stored in der Leber,noun_phrase,end,2,2,Not evidenced,No
+s1095085,cs_e98a25b6e3bdd44a,confirmation,s1095085-en,s1095085-en-cs,how productive is corn per acre,how ertragreich is corn per acre,content_word,start,1,2,Not evidenced,No
+s792977,cs_a48e34954bd956cf,development,s792977-en,s792977-en-cs,what is sacrococcygeal,was is sacrococcygeal,noun_phrase,start,1,2,Not evidenced,No
+s467274,cs_ef153fa28dfb6162,confirmation,s467274-en,s467274-en-cs,nurses elbow causes,nurses Ellenbogen causes,content_word,middle,1,2,Not evidenced,No
+s450681,cs_11813dfa0e9dda9f,exploration,s450681-en,s450681-en-cs,means disease of the chest is,means Krankheit of the chest is,noun_phrase,start,1,2,Not evidenced,No
+s1058141,cs_17290196443d01ed,development,s1058141-en,s1058141-en-cs,what is conjugated,what is konjugiert,content_word,middle,1,2,Not evidenced,No
+s22882,cs_d580d32758747871,exploration,s22882-en,s22882-en-cs,are herpes contagious,are herpes ansteckend,content_word,middle,1,2,Not evidenced,No
+s1091473,cs_d0c1d67ff2aeb8c0,development,s1091473-en,s1091473-en-cs,population of hillcrest co,Bevölkerung of hillcrest co,noun_phrase,start,1,2,Not evidenced,No
+s1002148,cs_c51834f15a020beb,confirmation,s1002148-en,s1002148-en-cs,when will foxconn begin manufacturing,when will foxconn beginnen manufacturing,content_word,middle,1,2,Not evidenced,No
+s680250,cs_e4087a29dee98b6a,confirmation,s680250-en,s680250-en-cs,what is a cwe,was is a cwe,noun_phrase,start,1,2,Not evidenced,No
+s1086354,cs_30a3a06fb00b1055,exploration,s1086354-en,s1086354-en-cs,what can help dogs sleep,Was can help dogs sleep,noun_phrase,start,1,2,Not evidenced,No
+s1050695,cs_13f7254bfb3a6c80,development,s1050695-en,s1050695-en-cs,what is motor dyspraxia,what is motorische dyspraxia,content_word,middle,1,2,Not evidenced,No
+s1084624,cs_5266c39ef1646452,confirmation,s1084624-en,s1084624-en-cs,what do whales in the coral reef eat,was do whales in the coral reef eat,noun_phrase,start,1,2,Not evidenced,No
+s615383,cs_79ba475c5740e836,exploration,s615383-en,s615383-en-cs,what credit agency was hacked,what credit Auskunftei was hacked,content_word,middle,1,2,Not evidenced,No
+s72613,cs_196da5127a99a74f,exploration,s72613-en,s72613-en-cs,can prednisone cause headaches,can Prednison cause headaches,noun_phrase,start,1,2,Not evidenced,No
+s448745,cs_dc5f94e7841ac922,confirmation,s448745-en,s448745-en-cs,meaning of name suri,meaning of Namens suri,content_word,middle,1,2,Not evidenced,No
+s1083401,cs_774e1da880a23e9a,confirmation,s1083401-en,s1083401-en-cs,what does mpid stand for military,was does mpid stand for military,noun_phrase,start,1,2,Not evidenced,No
+s448630,cs_27557109b5fa6359,development,s448630-en,s448630-en-cs,meaning of name nairi,meaning of Namens nairi,content_word,middle,1,2,Not evidenced,No
+s588627,cs_d78df8f25797f266,development,s588627-en,s588627-en-cs,what causes hepatomegaly,was causes hepatomegaly,noun_phrase,start,1,2,Not evidenced,No
+s1099855,cs_9ff7ff9a493968ad,exploration,s1099855-en,s1099855-en-cs,holgate ohio population,holgate ohio Bevölkerung,content_word,middle,1,2,Not evidenced,No
+s589777,cs_54e8512f1ae21428,confirmation,s589777-en,s589777-en-cs,what causes men to be infertile,was causes men to be infertile,noun_phrase,start,1,2,Not evidenced,No
+s994830,cs_057bf46abbca48d6,exploration,s994830-en,s994830-en-cs,which epithelia contain two or more cell layers,which epithelia enthalten two or more cell layers,content_word,middle,1,2,Not evidenced,No
+s244821,cs_3dee653e91eaa0ae,development,s244821-en,s244821-en-cs,how long do dogs and cats live,how long do hunde and cats live,noun_phrase,middle,1,2,Not evidenced,No
+s155041,cs_a639e5936f7f850e,exploration,s155041-en,s155041-en-cs,do artichokes contain niacin,do artichokes enthalten niacin,content_word,middle,1,2,Not evidenced,No
+s1000030,cs_8684f3984f24310a,development,s1000030-en,s1000030-en-cs,where does microtubule formation occur,where does microtubule Bildung occur,noun_phrase,middle,1,2,Not evidenced,No
+s313262,cs_cf94bdd2f93d63cf,development,s313262-en,s313262-en-cs,how much does braces cost ?,how much does eine zahnspange cost ?,noun_phrase,middle,1,2,Not evidenced,No
+s694560,cs_f612af44c7d134f2,development,s694560-en,s694560-en-cs,what is a phalanx in ancient greece?,what is a phalanx in antiken greece?,content_word,middle,1,2,Not evidenced,No
+s132639,cs_1e6f20334f2bbcf3,confirmation,s132639-en,s132639-en-cs,definition of attorney,definition of Anwalt,noun_phrase,middle,1,2,Not evidenced,No
+s1101661,cs_0ccea259325e865b,exploration,s1101661-en,s1101661-en-cs,dentist college average years,dentist college Durchschnittliche years,content_word,middle,1,2,Not evidenced,No
+s992363,cs_d2ebded554bad010,development,s992363-en,s992363-en-cs,who are quakers,who are Quäker,noun_phrase,middle,1,2,Not evidenced,No
+s917825,cs_9a21a1cb744133ff,exploration,s917825-en,s917825-en-cs,what was al capone's first crime,what was al capone's first Verbrechen,content_word,end,1,2,Not evidenced,No
+s171370,cs_f58e14d223512c6e,exploration,s171370-en,s171370-en-cs,does singing burn calories,does singing burn kalorien,noun_phrase,end,1,2,Not evidenced,No
+s420980,cs_ac6750b5d205fb3c,exploration,s420980-en,s420980-en-cs,is pigment dispersion syndrome hereditary,is pigment dispersion syndrome erblich,content_word,end,1,2,Not evidenced,No
+s868953,cs_8d1ae4e4881017e2,confirmation,s868953-en,s868953-en-cs,what kind of joint is your thumb,what kind of joint is your daumen,content_word,end,1,2,Not evidenced,No
+s490903,cs_433ca56792b75b5a,development,s490903-en,s490903-en-cs,ryan gosling how tall,ryan gosling how groß,content_word,end,1,2,Not evidenced,No
+s1090961,cs_bf0b1d08e55af800,exploration,s1090961-en,s1090961-en-cs,royal enfield stealth black price,royal enfield stealth black Preis,content_word,end,1,2,Not evidenced,No
+s1083341,cs_eca9cd3f48ed7be4,exploration,s1083341-en,s1083341-en-cs,what does ocr in hipaa mean,what does ocr in hipaa bedeutet,content_word,end,1,2,Not evidenced,No
+s746065,cs_0799586f21be8e90,confirmation,s746065-en,s746065-en-cs,what is facebook used for,what is facebook verwendet for,content_word,end,1,2,Not evidenced,No
+s1006459,cs_b53ddf63d032dfb5,exploration,s1006459-en,s1006459-en-cs,when did ms become a state,when did ms become a staat,content_word,end,1,2,Not evidenced,No
+s156251,cs_4c99695f66d2bcd7,confirmation,s156251-en,s156251-en-cs,do falcons have any yellow feathers?,do falcons have any yellow Federn?,content_word,end,1,2,Not evidenced,No
+s1096463,cs_a45c7bf5c065af23,exploration,s1096463-en,s1096463-en-cs,how many years to go to mars,how viele years to go to mars,content_word,start,1,2,Not evidenced,No
+s593792,cs_e9a53072e4f55c6e,exploration,s593792-en,s593792-en-cs,what causes your baby to be jaundice,what causes Ihrem Baby to be jaundice,noun_phrase,start,2,2,Not evidenced,No
+s1096493,cs_12c31e1894152f0a,confirmation,s1096493-en,s1096493-en-cs,how many years does a state senator elected,Wie many years does a state senator elected,function_word,start,1,2,Not evidenced,No
+s417404,cs_b5d78de0d4eebfcd,exploration,s417404-en,s417404-en-cs,is marlo thomas died,is marlo thomas gestorben,verb_phrase,start,3,2,Not evidenced,No
+s1101806,cs_50b0d797ffb8c95e,development,s1101806-en,s1101806-en-cs,wow essential oil,wow ätherisches oil,content_word,start,1,2,Not evidenced,No
+s91722,cs_941529ca76555905,exploration,s91722-en,s91722-en-cs,child support legal definition of,Kindesunterhalt legal definition of,noun_phrase,start,2,3,Not evidenced,No
+s1065494,cs_890de8938c62cb52,exploration,s1065494-en,s1065494-en-cs,what is a vhf system,what ist a vhf system,function_word,start,1,2,Not evidenced,No
+s323592,cs_8d2c045f6a9cb8a5,exploration,s323592-en,s323592-en-cs,how much is unemployment benefits massachusetts,how much is arbeitslosengeld massachusetts,verb_phrase,start,3,2,Not evidenced,No
+s547139,cs_ef4b41f9feda9ab7,exploration,s547139-en,s547139-en-cs,weekly unemployment claim vt,wöchentlicher unemployment claim vt,named_entity,start,1,2,Not evidenced,No
+s1046750,cs_95a212fc7cc252ba,development,s1046750-en,s1046750-en-cs,who played howard's mom,who gespielt howard's mom,content_word,start,1,2,Not evidenced,No
+s480932,cs_df96f6feb5950e14,development,s480932-en,s480932-en-cs,price of silver per ounce history,price von silver per ounce history,function_word,start,1,2,Not evidenced,No
+s872655,cs_ca614d16dbb1f93d,confirmation,s872655-en,s872655-en-cs,what language jamaica speak,what language Jamaika speak,named_entity,middle,1,2,Not evidenced,No
+s1095631,cs_b948dbd4a0735571,exploration,s1095631-en,s1095631-en-cs,how much money will americans spend for easter,how viel money will americans spend for easter,content_word,start,1,2,Not evidenced,No
+s994918,cs_6e057f8ea9a992ff,confirmation,s994918-en,s994918-en-cs,where is the caymen islands,where is die caymeninseln,noun_phrase,start,3,2,Not evidenced,No
+s70787,cs_ea22ed8d312d4517,development,s70787-en,s70787-en-cs,can lice be transmitted to pets,can Läuse be transmitted to pets,verb_phrase,start,1,2,Not evidenced,No
+s270520,cs_01e32a556482919a,development,s270520-en,s270520-en-cs,how long to fast before stress test,how lange to fast before stress test,content_word,start,1,2,Not evidenced,No
+s1051571,cs_9ee22e2ec9513732,exploration,s1051571-en,s1051571-en-cs,what is marilyn manson music called,what is Marilyn Manson Musik called,noun_phrase,start,3,2,Not evidenced,No
+s992340,cs_6014b561669c8148,exploration,s992340-en,s992340-en-cs,where is santa domingo,where ist santa domingo,function_word,start,1,2,Not evidenced,No
+s574051,cs_296d79f0817b6ef4,confirmation,s574051-en,s574051-en-cs,what are the subordinating conjunctions,what are the untergeordneten conjunctions,verb_phrase,start,1,2,Not evidenced,No
+s1003875,cs_edb3a647e091ca89,exploration,s1003875-en,s1003875-en-cs,where was the mediterranean gecko introduced,where was the mediterrane gecko introduced,content_word,start,1,2,Not evidenced,No
+s1019724,cs_471b2f788635ce89,development,s1019724-en,s1019724-en-cs,what stores are in the manchester nh mall,Welche Geschäfte are in the manchester nh mall,noun_phrase,start,2,2,Not evidenced,No
+s1096257,cs_ac87fb269459b324,development,s1096257-en,s1096257-en-cs,how much does a audit senior make,Wie much does a audit senior make,function_word,start,1,2,Not evidenced,No
+s976941,cs_63d3b47c9a69eecf,confirmation,s976941-en,s976941-en-cs,where is ansilvund burial chambers,where is ansilvund begräbniskammern,noun_phrase,start,3,2,Not evidenced,No
+s149221,cs_eae2afe4fcb0cddf,exploration,s149221-en,s149221-en-cs,difference between yellow jackets and wasps,difference zwischen yellow jackets and wasps,function_word,start,1,2,Not evidenced,No
+s1001454,cs_b2273330087c7eb9,confirmation,s1001454-en,s1001454-en-cs,where are synaptic vesicles produced,where are synaptische vesicles produced,content_word,start,1,2,Not evidenced,No
+s839528,cs_dbee4ce625f14f63,development,s839528-en,s839528-en-cs,what is the plural of titmouse,what is der Plural of titmouse,noun_phrase,start,2,2,Not evidenced,No
+s1042626,cs_9233913906f866a6,development,s1042626-en,s1042626-en-cs,what is the conflict about sleeping beauty,what ist the conflict about sleeping beauty,function_word,start,1,2,Not evidenced,No
+s329369,cs_8b63ca383150cbd0,exploration,s329369-en,s329369-en-cs,how much to recaulk a shower,how viel to recaulk a shower,content_word,start,1,2,Not evidenced,No
+s568526,cs_63b6d20d952de62c,exploration,s568526-en,s568526-en-cs,what are the core measures for hospitals?,what are die Kernmaßnahmen for hospitals?,noun_phrase,start,3,2,Not evidenced,No
+s1101674,cs_17888324968c7f68,confirmation,s1101674-en,s1101674-en-cs,amount of ram in tablet,amount an ram in tablet,function_word,start,1,2,Not evidenced,No
+s954711,cs_0284415694fe6d01,development,s954711-en,s954711-en-cs,when should sutures be removed,when should nähte be removed,verb_phrase,middle,1,2,Not evidenced,No
+s300246,cs_3e44bf858c007734,exploration,s300246-en,s300246-en-cs,how many words in a dictionary,how viele words in a dictionary,content_word,start,1,2,Not evidenced,No
+s729173,cs_11e6ac16837bd901,confirmation,s729173-en,s729173-en-cs,what is cerebral cavernoma,what is zerebrales kavernom,noun_phrase,start,2,2,Not evidenced,No
+s77323,cs_3e66234356c7428e,exploration,s77323-en,s77323-en-cs,can you faint with eyes fixed open,Kannst you faint with eyes fixed open,function_word,start,1,2,Not evidenced,No
+s896479,cs_cb6fd4d52e4435b1,development,s896479-en,s896479-en-cs,what song does notre dame use for kickoff,Welches song does notre dame use for kickoff,function_word,start,1,2,Not evidenced,No
+s1056482,cs_0fa1d7dc6ad22ddf,confirmation,s1056482-en,s1056482-en-cs,who was the last confederate soldier to surrender?,who was the letzte confederate soldier to surrender?,content_word,start,1,2,Not evidenced,No
+s985304,cs_0889bae78462ba8e,exploration,s985304-en,s985304-en-cs,whole foods plant ba,Vollwertkost plant ba,noun_phrase,start,2,2,Not evidenced,No
+s1056159,cs_e1a424731c4beea2,confirmation,s1056159-en,s1056159-en-cs,what is earth dreams technology,what ist earth dreams technology,function_word,start,1,2,Not evidenced,No
+s1094693,cs_6522f6507b9ddc30,exploration,s1094693-en,s1094693-en-cs,idaho definition of signed,idaho definition of signiert,verb_phrase,end,1,2,Not evidenced,No
+s389385,cs_5f511f31e149cf3b,confirmation,s389385-en,s389385-en-cs,human symptoms of bird flu,menschliche Symptome of bird flu,noun_phrase,start,2,2,Not evidenced,No
+s869035,cs_ca927248b06747fc,confirmation,s869035-en,s869035-en-cs,what kind of leg pain comes from sciatica,what Art of leg pain comes from sciatica,content_word,start,1,2,Not evidenced,No
+s741970,cs_15623f252df5222b,exploration,s741970-en,s741970-en-cs,what is dynamic resolution,what is dynamische Auflösung,noun_phrase,start,2,2,Not evidenced,No
+s399364,cs_9a3520e46f062b8b,exploration,s399364-en,s399364-en-cs,is US passport number SSN?,ist US passport number SSN?,function_word,start,1,2,Not evidenced,No
+s1020376,cs_18c2eecba625db39,confirmation,s1020376-en,s1020376-en-cs,what size should amplicons be,what Größe should amplicons be,content_word,start,1,2,Not evidenced,No
+s1005500,cs_8081047865c030a7,exploration,s1005500-en,s1005500-en-cs,which are the organs inside of our body,which are die Organe inside of our body,noun_phrase,start,2,2,Not evidenced,No
+s1049200,cs_3a3059ed843aad08,confirmation,s1049200-en,s1049200-en-cs,who recorded loving you,who aufgenommen loving you,content_word,start,1,2,Not evidenced,No
+s1095437,cs_cb5f1e0a6bd4497f,exploration,s1095437-en,s1095437-en-cs,how much time to submit hail claim,wie viel Zeit to submit hail claim,noun_phrase,start,3,2,Not evidenced,No
+s904727,cs_7981223f4a18c9f6,exploration,s904727-en,s904727-en-cs,what time does walmart pharmacy open?,Wann does walmart pharmacy open?,noun_phrase,start,2,2,Not evidenced,No
+s988742,cs_90b2cbb0f27deac6,exploration,s988742-en,s988742-en-cs,who is the oldest film director,who ist the oldest film director,function_word,start,1,2,Not evidenced,No
+s1047662,cs_09d9d6b6a5025c11,development,s1047662-en,s1047662-en-cs,what is psychic remote viewing,what is psychische remote viewing,content_word,start,1,2,Not evidenced,No
+s1028098,cs_61a26320354cfeb3,exploration,s1028098-en,s1028098-en-cs,what islands have pine tree,Welche Inseln have pine tree,noun_phrase,start,2,2,Not evidenced,No
+s344400,cs_ee04fd1b932afed7,development,s344400-en,s344400-en-cs,how to bake homemade pumpkin,wie to bake homemade pumpkin,function_word,start,1,2,Not evidenced,No
+s887395,cs_8a1249930901d8fa,confirmation,s887395-en,s887395-en-cs,what plants have edible vegetable leaves?,what Pflanzen have edible vegetable leaves?,content_word,start,1,2,Not evidenced,No
+s348994,cs_e66b9d2d3132d647,development,s348994-en,s348994-en-cs,how to change the color of facebook comments,how to change die Farbe of facebook comments,noun_phrase,start,2,2,Not evidenced,No
+s68095,cs_b11c4e84a050b408,exploration,s68095-en,s68095-en-cs,can hives be a sign of pregnancy,können hives be a sign of pregnancy,function_word,start,1,2,Not evidenced,No
+s540456,cs_47c96f28dd98dc0c,confirmation,s540456-en,s540456-en-cs,was mulan based on a true story,was mulan basierend on a true story,content_word,start,1,2,Not evidenced,No
+s997122,cs_25ad5f563ae349cf,confirmation,s997122-en,s997122-en-cs,where is the purple wall in magic kingdom,where is die lila wand in magic kingdom,noun_phrase,start,3,2,Not evidenced,No
+s660479,cs_cb567b0dd6a23c5e,exploration,s660479-en,s660479-en-cs,what food helps to produce collagen,Welche food helps to produce collagen,function_word,start,1,2,Not evidenced,No
+s691507,cs_3fa1913dcafd63d1,exploration,s691507-en,s691507-en-cs,what is a montadale sheep,what is ein Montadale-Schaf,noun_phrase,start,3,2,Not evidenced,No
+s172787,cs_24c1249b0b2ef0ff,confirmation,s172787-en,s172787-en-cs,does the p-shot really work,does der p-shot really work,function_word,start,1,2,Not evidenced,No
+s658667,cs_cd60b6b7ed7c8376,exploration,s658667-en,s658667-en-cs,what exercises to do to help bursitis pain,what Übungen to do to help bursitis pain,content_word,start,1,2,Not evidenced,No
+s995526,cs_3053ae640a1380c3,confirmation,s995526-en,s995526-en-cs,where is the federal penitentiary in ind,wo is the federal penitentiary in ind,function_word,start,1,2,Not evidenced,No
+s36025,cs_a226a1539325fa39,exploration,s36025-en,s36025-en-cs,average dimension of a shower stall,durchschnittliche dimension of a shower stall,content_word,start,1,2,Not evidenced,No
+s766238,cs_6626b607ddce142e,exploration,s766238-en,s766238-en-cs,what is lisa nationality,what is lisa nationalität,noun_phrase,start,2,2,Not evidenced,No
+s1087042,cs_f1b177e0bd82c6bf,exploration,s1087042-en,s1087042-en-cs,what are the food sources for astaxanthin,what sind the food sources for astaxanthin,function_word,start,1,2,Not evidenced,No
+s240584,cs_c4d1c54c9aa7bbc6,confirmation,s240584-en,s240584-en-cs,how long before insulin takes effect,how lange before insulin takes effect,content_word,start,1,2,Not evidenced,No
+s1054339,cs_58fafb019cad0710,development,s1054339-en,s1054339-en-cs,what is growth objective,what is Wachstumsziel,noun_phrase,start,2,2,Not evidenced,No
+s1051372,cs_0c63c5c78ec1905d,development,s1051372-en,s1051372-en-cs,cost for child cineplex,cost für child cineplex,function_word,start,1,2,Not evidenced,No
+s401287,cs_35eef0897a9008f7,exploration,s401287-en,s401287-en-cs,is a written prescription required for hydrocodone,is a written Rezept required for hydrocodone,content_word,start,1,2,Not evidenced,No
+s995787,cs_ae6dc124fc9037be,exploration,s995787-en,s995787-en-cs,which bbc radio station specializes in sports commentaries,which bbc radio station specializes auf sports commentaries,function_word,middle,1,2,Not evidenced,No
+s1009668,cs_ab25c930db6c5092,exploration,s1009668-en,s1009668-en-cs,which folate is known as mthfr,which Folat is known as mthfr,content_word,start,1,2,Not evidenced,No
+s574002,cs_78332301e9862e21,exploration,s574002-en,s574002-en-cs,what are the stress hormones in the body,what are die Stresshormone in the body,noun_phrase,start,3,2,Not evidenced,No
+s1051808,cs_0301de031a09fab4,development,s1051808-en,s1051808-en-cs,what is lmis,what ist lmis,function_word,middle,1,2,Not evidenced,No
+s596130,cs_6cbdbbf04e83b1f0,confirmation,s596130-en,s596130-en-cs,what city is roseanne,what Stadt is roseanne,content_word,start,1,2,Not evidenced,No
+s1062744,cs_bf507ddbfac38903,development,s1062744-en,s1062744-en-cs,what is an irr or hurdle rate,what is eine Irr- oder Hurdle-Rate,noun_phrase,start,5,2,Not evidenced,No
+s771694,cs_776a22a23d9e4660,development,s771694-en,s771694-en-cs,what is mhs?,what ist mhs?,function_word,middle,1,2,Not evidenced,No
+s394095,cs_99d51087a5b74f61,exploration,s394095-en,s394095-en-cs,in what environment do coral reefs form,in welcher Umgebung do coral reefs form,noun_phrase,start,2,2,Not evidenced,No
+s153981,cs_3c9014cb9f117550,confirmation,s153981-en,s153981-en-cs,distance phoenix to nogales,distance phoenix nach nogales,function_word,middle,1,2,Not evidenced,No
+s613852,cs_90057677eba6bae9,exploration,s613852-en,s613852-en-cs,what county is tualatin or in,what ​​Landkreis is tualatin or in,content_word,start,1,2,Not evidenced,No
+s1003319,cs_3657e0115daa0234,exploration,s1003319-en,s1003319-en-cs,define the natural radioactivity,define die natürliche Radioaktivität,noun_phrase,start,3,2,Not evidenced,No
+s1063607,cs_a9b05f994ffbb8cf,exploration,s1063607-en,s1063607-en-cs,columbine massacre killed how many people,columbine massacre killed wie many people,function_word,middle,1,2,Not evidenced,No
+s985461,cs_17e32604afc7fe01,confirmation,s985461-en,s985461-en-cs,who wrote on eagle's wings,who geschrieben on eagle's wings,content_word,start,1,2,Not evidenced,No
+s1073801,cs_4d6a06d3482bcd6b,development,s1073801-en,s1073801-en-cs,what is a example of the carbohydrate,what is ein Beispiel of the carbohydrate,noun_phrase,start,2,2,Not evidenced,No
+s1046952,cs_869fcd2f48601023,exploration,s1046952-en,s1046952-en-cs,who played luke on general hospital,who played luke im general hospital,function_word,middle,1,2,Not evidenced,No
+s202954,cs_3f15ea784846254f,exploration,s202954-en,s202954-en-cs,highest salary ronaldo,höchstes salary ronaldo,content_word,start,1,2,Not evidenced,No
+s580450,cs_faba191922c050fe,exploration,s580450-en,s580450-en-cs,what cable connects pcs to printers,Welches Kabel connects pcs to printers,noun_phrase,start,2,2,Not evidenced,No
+s735384,cs_109ac84466a3785e,confirmation,s735384-en,s735384-en-cs,what is county for mcclure ohio,what is county für mcclure ohio,function_word,middle,1,2,Not evidenced,No
+s576195,cs_8ff516cbd2b4dc0d,exploration,s576195-en,s576195-en-cs,what are trigonometric ratios,what are trigonometrische ratios,content_word,start,1,2,Not evidenced,No
+s449442,cs_941a8f6bda052b33,confirmation,s449442-en,s449442-en-cs,meaning of the indian name parth,meaning of des indischen Namens parth,noun_phrase,middle,4,2,Not evidenced,No
+s1092952,cs_61def8cb0290c25e,development,s1092952-en,s1092952-en-cs,meaning of stinge,meaning von stinge,function_word,middle,1,2,Not evidenced,No
+s260762,cs_4d12eb92c8b9df1d,exploration,s260762-en,s260762-en-cs,how long for an ach deposit to clear,how lange for an ach deposit to clear,content_word,start,1,2,Not evidenced,No
+s105709,cs_4d90e04f243d88bb,exploration,s105709-en,s105709-en-cs,cost of nbcot exam,cost of nbcot-Prüfung,noun_phrase,middle,2,2,Not evidenced,No
+s584569,cs_9a5d6d18f2eea623,confirmation,s584569-en,s584569-en-cs,what causes a fluid belly?,what verursacht a fluid belly?,content_word,start,1,2,Not evidenced,No
+s289812,cs_b418dcb8ecbed4d3,exploration,s289812-en,s289812-en-cs,how many mm is a nickel coin,how many mm is eine nickelmünze,noun_phrase,middle,3,2,Not evidenced,No
+s536654,cs_8da49e0e3b3639d3,confirmation,s536654-en,s536654-en-cs,vestibular hypofunction definition,vestibuläre hypofunction definition,content_word,start,1,2,Not evidenced,No
+s991064,cs_70dc675d8d56e9fc,development,s991064-en,s991064-en-cs,where is provo river,where is provo fluss,noun_phrase,middle,2,2,Not evidenced,No
+s1037341,cs_c682924b56e864ee,confirmation,s1037341-en,s1037341-en-cs,who is quinn of ny,who is quinn von ny,function_word,end,1,2,Not evidenced,No
+s202081,cs_19ee9a5ec0b599e1,exploration,s202081-en,s202081-en-cs,highest dose of glimepiride,höchste dose of glimepiride,content_word,start,1,2,Not evidenced,No
+s1059698,cs_9e12c0d6e44a423f,confirmation,s1059698-en,s1059698-en-cs,compare cost of dental implants,compare cost of Zahnimplantaten,noun_phrase,middle,2,2,Not evidenced,No
+s341736,cs_e203cb2fa2e8955e,exploration,s341736-en,s341736-en-cs,how tall was hulk hogan in his prime,how groß was hulk hogan in his prime,content_word,start,1,2,Not evidenced,No
+s555850,cs_465975f502b69d3a,exploration,s555850-en,s555850-en-cs,what are broker services,what are Maklerdienste,noun_phrase,middle,2,2,Not evidenced,No
+s1060881,cs_f95ebac6e4f35bd0,development,s1060881-en,s1060881-en-cs,what is average pay for a warrant officer?,what is durchschnittliche pay for a warrant officer?,content_word,start,1,2,Not evidenced,No
+s814282,cs_607db4f7d0cc2762,development,s814282-en,s814282-en-cs,what is the ddc,what is die ddc,noun_phrase,middle,2,2,Not evidenced,No
+s244092,cs_608d9fdc032d6bcf,exploration,s244092-en,s244092-en-cs,how long do allergic rashes last,how lange do allergic rashes last,content_word,start,1,2,Not evidenced,No
+s342450,cs_e94a3a0ebac53fd0,exploration,s342450-en,s342450-en-cs,how to account for incorporation costs,how to account for Gründungskosten,noun_phrase,middle,2,2,Not evidenced,No
+s116455,cs_6bedcc709e39fd5e,confirmation,s116455-en,s116455-en-cs,deep listening definition,deep Zuhören definition,content_word,start,1,2,Not evidenced,No
+s694063,cs_a8c1346dc19e99d8,exploration,s694063-en,s694063-en-cs,what is a pda device,what is ein PDA-Gerät,noun_phrase,middle,3,2,Not evidenced,No
+s1093556,cs_fce2e1ef970de2d9,exploration,s1093556-en,s1093556-en-cs,largest onion producers,größte onion producers,content_word,start,1,2,Not evidenced,No
+s1051279,cs_05c1cf741e0dc27a,development,s1051279-en,s1051279-en-cs,what is medjool dates,what is Medjool-Datteln,noun_phrase,middle,2,2,Not evidenced,No
+s985275,cs_d2df41f97c071743,confirmation,s985275-en,s985275-en-cs,why are bacterial infections common in diabetics,why are bakterielle infections common in diabetics,content_word,start,1,2,Not evidenced,No
+s117113,cs_88449b2de95ef7c3,confirmation,s117113-en,s117113-en-cs,define abraham lincoln during civil war,define abraham lincoln during Bürgerkriegs,noun_phrase,end,2,2,Not evidenced,No
+s212634,cs_6184dc931f2d49c5,exploration,s212634-en,s212634-en-cs,how deep to make a pool,how tief to make a pool,content_word,start,1,2,Not evidenced,No
+s164912,cs_02a242d66642a978,exploration,s164912-en,s164912-en-cs,does collagen affect hair color,does collagen affect Haarfarbe,noun_phrase,end,2,2,Not evidenced,No
+s616415,cs_fb30912d9f666b72,exploration,s616415-en,s616415-en-cs,what date was the revolutionary war,what ​​datum was the revolutionary war,content_word,start,1,2,Not evidenced,No
+s166625,cs_bc0bc99d20a9a7c9,exploration,s166625-en,s166625-en-cs,does gastritis cause leaky gut,does gastritis cause undichter Darm,noun_phrase,end,2,2,Not evidenced,No
+s1025270,cs_b0ddb0e621cd6fe6,development,s1025270-en,s1025270-en-cs,what mammals eat birds,what säugetiere eat birds,content_word,start,1,2,Not evidenced,No
+s171691,cs_182a13245595fb8f,confirmation,s171691-en,s171691-en-cs,does staphylococcus aureus have a capsule,does staphylococcus aureus have eine Kapsel,noun_phrase,end,2,2,Not evidenced,No
+s542431,cs_d9e8970b77161c4a,confirmation,s542431-en,s542431-en-cs,ways to stop diarrhea in my pupply,ways to stoppen diarrhea in my pupply,content_word,start,1,2,Not evidenced,No
+s590945,cs_0ea5ef0244a0fbd3,exploration,s590945-en,s590945-en-cs,what causes polyps in throat?,Was causes polyps in throat?,noun_phrase,start,1,2,Not evidenced,No
+s1094275,cs_b3daa71096da8d4d,confirmation,s1094275-en,s1094275-en-cs,is a boulder a rock?,is a Felsbrocken a rock?,content_word,start,1,2,Not evidenced,No
+s990938,cs_ffe774cb0ff29f3f,exploration,s990938-en,s990938-en-cs,who is dav pilkey,wer is dav pilkey,noun_phrase,start,1,2,Not evidenced,No
+s624143,cs_a7512f9aa77f9bb9,confirmation,s624143-en,s624143-en-cs,what do numbers in blood pressure reading mean,Was do numbers in blood pressure reading mean,noun_phrase,start,1,2,Not evidenced,No
+s648119,cs_3f43c443c5aa9d40,confirmation,s648119-en,s648119-en-cs,what does sni mean,was does sni mean,noun_phrase,start,1,2,Not evidenced,No
+s196963,cs_c94f913e9ccc80a7,development,s196963-en,s196963-en-cs,green card meaning,green card Bedeutung,content_word,middle,1,2,Not evidenced,No
+s556217,cs_2ce9269bf1ecd5a4,confirmation,s556217-en,s556217-en-cs,what are causes of dementia,what are Ursachen of dementia,noun_phrase,start,1,2,Not evidenced,No
+s822649,cs_da5950c9e4753f43,exploration,s822649-en,s822649-en-cs,what is the function of rotator cuff tendon,Welche is the function of rotator cuff tendon,noun_phrase,start,1,2,Not evidenced,No
+s1059646,cs_16150a7141b344da,confirmation,s1059646-en,s1059646-en-cs,who's voice come from?,who's voice kommt from?,content_word,middle,1,2,Not evidenced,No
+s636949,cs_bc07c6d0ebba3111,exploration,s636949-en,s636949-en-cs,what does eobr means,was does eobr means,noun_phrase,start,1,2,Not evidenced,No
+s365044,cs_dc050bae96578003,exploration,s365044-en,s365044-en-cs,how to insert a calculated item,how to insert a berechnetes item,content_word,middle,1,2,Not evidenced,No
+s591898,cs_a1bc19b2bdd25ef5,exploration,s591898-en,s591898-en-cs,what causes sores on my head,was causes sores on my head,noun_phrase,start,1,2,Not evidenced,No
+s1051339,cs_9274eb41ff08c19f,confirmation,s1051339-en,s1051339-en-cs,what is medical aki,what is medizinisches aki,content_word,middle,1,2,Not evidenced,No
+s698828,cs_154367746bcecfd7,exploration,s698828-en,s698828-en-cs,what is a sample in jmeter,was is a sample in jmeter,noun_phrase,start,1,2,Not evidenced,No
+s1057476,cs_9a5fc9b9259d0a97,exploration,s1057476-en,s1057476-en-cs,who were the hyksos people,Wer were the hyksos people,noun_phrase,start,1,2,Not evidenced,No
+s1051902,cs_54cda3438a5a49d0,development,s1051902-en,s1051902-en-cs,what is lips,what is lippen,noun_phrase,middle,1,2,Not evidenced,No
+s999791,cs_1f1f12249daded61,development,s999791-en,s999791-en-cs,where does tulips now grow,where does tulpen now grow,noun_phrase,middle,1,2,Not evidenced,No
+s1035278,cs_592c6d8ac47e2491,confirmation,s1035278-en,s1035278-en-cs,what is the new nintendo system,what is the neue nintendo system,content_word,middle,1,2,Not evidenced,No
+s772864,cs_7e4d92cc91f3759b,exploration,s772864-en,s772864-en-cs,what is mmt in orthopedics,what is mmt in orthopädie,noun_phrase,middle,1,2,Not evidenced,No
+s417902,cs_785b6e299dbb9fb3,exploration,s417902-en,s417902-en-cs,is merrimack county part of state of nh,is merrimack county Teil of state of nh,content_word,middle,1,2,Not evidenced,No
+s406718,cs_f5f4574dbe250b8a,confirmation,s406718-en,s406718-en-cs,is coconut oil safe for cats,is coconut oil safe for Katzen,noun_phrase,end,1,2,Not evidenced,No
+s1100106,cs_64a20c753982e712,development,s1100106-en,s1100106-en-cs,harry potter parents,harry potter Eltern,content_word,middle,1,2,Not evidenced,No
+s426504,cs_8783fe7a01d69e7b,confirmation,s426504-en,s426504-en-cs,is the hulk stronger than the thing,is the hulk stärker than the thing,content_word,middle,1,2,Not evidenced,No
+s1057334,cs_3a1fdded316bf9cb,development,s1057334-en,s1057334-en-cs,what is custom software,what is kundenspezifische software,content_word,middle,1,2,Not evidenced,No
+s225499,cs_93e759f383b1fa33,confirmation,s225499-en,s225499-en-cs,how does apa cite laws internally,how does apa cite laws intern,content_word,end,1,2,Not evidenced,No
+s1083293,cs_afbb0c1979d75057,development,s1083293-en,s1083293-en-cs,what does pagerduty do,what does pagerduty macht,content_word,end,1,2,Not evidenced,No
+s633375,cs_241b665cced37327,confirmation,s633375-en,s633375-en-cs,what does bogue mean?,what does bogue bedeutet?,content_word,end,1,2,Not evidenced,No
+s646179,cs_5471fffe26347a4f,exploration,s646179-en,s646179-en-cs,what does pro forma mean,what does pro forma bedeutet,content_word,end,1,2,Not evidenced,No
+s770233,cs_923bcfea8b096d6e,confirmation,s770233-en,s770233-en-cs,what is mechanical handling equipment,what is mechanische handling equipment,content_word,start,1,2,Not evidenced,No
+s1027812,cs_c162120b8a89a74d,exploration,s1027812-en,s1027812-en-cs,what kind of cancer does patrick have,Welche Art of cancer does patrick have,noun_phrase,start,2,2,Not evidenced,No
+s902855,cs_03d932102dd69c4b,exploration,s902855-en,s902855-en-cs,what test are relvant for heart screenings,welche test are relvant for heart screenings,function_word,start,1,2,Not evidenced,No
+s1034136,cs_c2525d9259b12383,exploration,s1034136-en,s1034136-en-cs,what is the priceline customer service number?,what is die Priceline-Kundendienstnummer?,noun_phrase,start,5,2,Not evidenced,No
+s1079340,cs_1ad7d87da26669e5,exploration,s1079340-en,s1079340-en-cs,what happens during a docket call in court,what happens bei a docket call in court,function_word,start,1,2,Not evidenced,No
+s592192,cs_1263d798c68db8f1,exploration,s592192-en,s592192-en-cs,what causes subchorionic hemorrhage,what verursacht subchorionic hemorrhage,content_word,start,1,2,Not evidenced,No
+s651187,cs_5f796043061c9809,exploration,s651187-en,s651187-en-cs,what does the name brunhilde mean,what does der name brunhilde mean,noun_phrase,start,3,2,Not evidenced,No
+s1035228,cs_e3aa65adb52db3ad,exploration,s1035228-en,s1035228-en-cs,who is legalshield,who ist legalshield,function_word,start,1,2,Not evidenced,No
+s573899,cs_a5a0957f1f9aece4,development,s573899-en,s573899-en-cs,what are the steelers worth,what are die Steelers worth,noun_phrase,start,2,2,Not evidenced,No
+s65038,cs_1922664fc45a1309,exploration,s65038-en,s65038-en-cs,can blueberries make your stool black,können blueberries make your stool black,function_word,start,1,2,Not evidenced,No
+s220151,cs_e72f79db7e7472a9,exploration,s220151-en,s220151-en-cs,how do river otters see underwater?,how do Flussotter see underwater?,noun_phrase,start,2,2,Not evidenced,No
+s1085586,cs_a99e9eceaceeaf16,exploration,s1085586-en,s1085586-en-cs,what county is delphos ohio,Welche county is delphos ohio,function_word,start,1,2,Not evidenced,No
+s1085197,cs_fbc0b39481add1f3,exploration,s1085197-en,s1085197-en-cs,what covers the sclera,what bedeckt the sclera,content_word,start,1,2,Not evidenced,No
+s38098,cs_d5e7cb97bdde272f,confirmation,s38098-en,s38098-en-cs,average kwh for tv,durchschnittliche kwh for tv,noun_phrase,start,2,2,Not evidenced,No
+s986791,cs_d7ca32701cd76c31,confirmation,s986791-en,s986791-en-cs,who was gracie allen married to,who war gracie allen married to,function_word,start,1,2,Not evidenced,No
+s108622,cs_bf9cfd2abf34efcf,confirmation,s108622-en,s108622-en-cs,cost root canal,Kosten root canal,content_word,start,1,2,Not evidenced,No
+s876924,cs_e1ce4cccb9bdab01,exploration,s876924-en,s876924-en-cs,what means tornado watch,what bedeutet tornado watch,content_word,start,1,2,Not evidenced,No
+s362845,cs_329b5f5260497b76,exploration,s362845-en,s362845-en-cs,how to get student loans without a cosigner,how to get Studiendarlehen without a cosigner,noun_phrase,start,2,2,Not evidenced,No
+s610425,cs_32ba9ce68d472e50,exploration,s610425-en,s610425-en-cs,what county is north fork in,welcher Grafschaft is north fork in,noun_phrase,start,2,2,Not evidenced,No
+s1019200,cs_9093e0c2bd1989f9,development,s1019200-en,s1019200-en-cs,what temperature damages tomato plants,welche temperature damages tomato plants,function_word,start,1,2,Not evidenced,No
+s1093875,cs_7f24b53e207f2f07,exploration,s1093875-en,s1093875-en-cs,is there a place to eat at monticello,is there einen Ort to eat at monticello,noun_phrase,start,2,2,Not evidenced,No
+s731736,cs_c9fd8017d22f5d6b,exploration,s731736-en,s731736-en-cs,what is coastal erosion,what ist coastal erosion,function_word,start,1,2,Not evidenced,No
+s564668,cs_b7bc66ac03d7414f,exploration,s564668-en,s564668-en-cs,what are sensitive periods for brain development,what sind sensitive periods for brain development,function_word,start,1,2,Not evidenced,No
+s597384,cs_9d92ddad9ba3681c,development,s597384-en,s597384-en-cs,what color backs the military,what farbe backs the military,content_word,start,1,2,Not evidenced,No
+s1081321,cs_831a26b16402de83,exploration,s1081321-en,s1081321-en-cs,yeast symptoms std,Hefesymptome std,noun_phrase,start,2,2,Not evidenced,No
+s1000000,cs_b6c1f147e004ac8e,exploration,s1000000-en,s1000000-en-cs,where does real insulin come from,wo does real insulin come from,function_word,start,1,2,Not evidenced,No
+s1046648,cs_aea2210d6872e0e7,development,s1046648-en,s1046648-en-cs,who played fiddle for boxcar willie,who spielte fiddle for boxcar willie,content_word,start,1,2,Not evidenced,No
+s844390,cs_c71af1ac3d04ef64,exploration,s844390-en,s844390-en-cs,what is the ring in the hobbit,what is der Ring in the hobbit,noun_phrase,start,2,2,Not evidenced,No
+s1017204,cs_b4ea91e7fac6ba8a,exploration,s1017204-en,s1017204-en-cs,what to do with beacon in minecraft,what to do mit beacon in minecraft,function_word,start,1,2,Not evidenced,No
+s1030271,cs_f86e20eb845e537f,exploration,s1030271-en,s1030271-en-cs,what is the weather like in dominican republic,what is the wetter like in dominican republic,content_word,start,1,2,Not evidenced,No
+s616447,cs_208610d5ad7ba0cb,confirmation,s616447-en,s616447-en-cs,what dates are ramadan,welche daten are ramadan,noun_phrase,start,2,2,Not evidenced,No
+s766804,cs_7a3671d050972196,development,s766804-en,s766804-en-cs,what is long term effect of sandostatin shot,what is Langzeitwirkung of sandostatin shot,noun_phrase,start,3,2,Not evidenced,No
+s987230,cs_b576ebb116aa62e1,exploration,s987230-en,s987230-en-cs,who sings unforgettable,who singt unforgettable,content_word,start,1,2,Not evidenced,No
+s745746,cs_9010fe4a85b2b9d7,exploration,s745746-en,s745746-en-cs,what is expected of an electrical engineer?,what wird expected of an electrical engineer?,function_word,start,1,2,Not evidenced,No
+s538340,cs_6e115904608f1a5b,exploration,s538340-en,s538340-en-cs,voluntary paternity establishment florida,freiwillige paternity establishment florida,content_word,start,1,2,Not evidenced,No
+s1011248,cs_1c6dc7f9a1fd868d,exploration,s1011248-en,s1011248-en-cs,what wheel do parking brake brakes use?,Welches Rad do parking brake brakes use?,noun_phrase,start,2,2,Not evidenced,No
+s24441,cs_9d7db7fa31b58867,development,s24441-en,s24441-en-cs,are premature roth ira distributions taxable,sind premature roth ira distributions taxable,function_word,start,1,2,Not evidenced,No
+s1099284,cs_852e3c2feb771f74,exploration,s1099284-en,s1099284-en-cs,how does a scientific inquiry begin,how does a wissenschaftliche inquiry begin,content_word,start,1,2,Not evidenced,No
+s1010700,cs_0b592e531616023e,exploration,s1010700-en,s1010700-en-cs,which hotel did jfk propose to jackie,welches hotel did jfk propose to jackie,noun_phrase,start,2,2,Not evidenced,No
+s403793,cs_b7d52cabbc1b5175,confirmation,s403793-en,s403793-en-cs,is badminton a sport,ist badminton a sport,function_word,start,1,2,Not evidenced,No
+s1099653,cs_d333ba0a144fbed9,exploration,s1099653-en,s1099653-en-cs,how big is slovakia,how groß is slovakia,content_word,start,1,2,Not evidenced,No
+s140367,cs_2bd8d41da9a1e12b,exploration,s140367-en,s140367-en-cs,degenerate matter is formed when,entartete Materie is formed when,noun_phrase,start,2,2,Not evidenced,No
+s277701,cs_ea37ae0a23b0ccdf,exploration,s277701-en,s277701-en-cs,how many calories in publix chicken tender subway,how viele calories in publix chicken tender subway,content_word,start,1,2,Not evidenced,No
+s1063758,cs_1675b860297353bd,exploration,s1063758-en,s1063758-en-cs,colors in code,colors im code,function_word,middle,1,2,Not evidenced,No
+s803599,cs_985a9c4a92f290af,confirmation,s803599-en,s803599-en-cs,what is the mascot of yale university,what is the Maskottchen of yale university,content_word,start,1,2,Not evidenced,No
+s693447,cs_971d41cc067486b0,exploration,s693447-en,s693447-en-cs,what is a ozone alert,what is ein ozonalarm,noun_phrase,middle,3,2,Not evidenced,No
+s134239,cs_6f608f591cbcee5e,confirmation,s134239-en,s134239-en-cs,definition of electric field,definition des electric field,function_word,middle,1,2,Not evidenced,No
+s627085,cs_d36753bc281b3732,exploration,s627085-en,s627085-en-cs,what do you use for oxygen facial machines,what do you use für oxygen facial machines,function_word,middle,1,2,Not evidenced,No
+s1097999,cs_03d29d29e0cb97ac,confirmation,s1097999-en,s1097999-en-cs,how long is a chinese visa valid,how lange is a chinese visa valid,content_word,start,1,2,Not evidenced,No
+s1008911,cs_6bb8ec4315b465eb,development,s1008911-en,s1008911-en-cs,what's the meaning of the name blackburn,what's the meaning of der Name Blackburn,noun_phrase,middle,3,2,Not evidenced,No
+s1078752,cs_9afc13eb55bbe51c,exploration,s1078752-en,s1078752-en-cs,withdrawal symptoms of amitriptyline,withdrawal symptoms von amitriptyline,function_word,middle,1,2,Not evidenced,No
+s678176,cs_4410249d4dbc2df9,development,s678176-en,s678176-en-cs,what is a colonel in the air force,what is a oberst in the air force,content_word,start,1,2,Not evidenced,No
+s995443,cs_e6ca02e4e86eae4a,exploration,s995443-en,s995443-en-cs,where is the enzyme lipase,where is das enzym lipase,noun_phrase,middle,3,2,Not evidenced,No
+s634412,cs_de8e0925f2ff4e41,exploration,s634412-en,s634412-en-cs,what does chop stand for in chemotherapy treatments,what does chop stand for bei chemotherapy treatments,function_word,middle,1,2,Not evidenced,No
+s687632,cs_8b60d6f984723db3,confirmation,s687632-en,s687632-en-cs,what is a inu,what ist a inu,function_word,middle,1,2,Not evidenced,No
+s800243,cs_14a79715c5ecc5d2,exploration,s800243-en,s800243-en-cs,what is streak,what ist streak,function_word,middle,1,2,Not evidenced,No
+s1070452,cs_5ca6361d01a86c0a,exploration,s1070452-en,s1070452-en-cs,what is a mimo receiver,what is ein Mimo-Empfänger,noun_phrase,middle,3,2,Not evidenced,No
+s148564,cs_8ba0e7e31bcbb98c,confirmation,s148564-en,s148564-en-cs,difference between router and firewall,difference between router und firewall,function_word,end,1,2,Not evidenced,No
+s1090841,cs_e1660ddde2dd0c96,exploration,s1090841-en,s1090841-en-cs,scriptural definition of idol,scriptural definition von idol,function_word,end,1,2,Not evidenced,No
+s909273,cs_1f5d5bf2fbc01998,confirmation,s909273-en,s909273-en-cs,what trees produce cotton,what Bäume produce cotton,content_word,start,1,2,Not evidenced,No
+s1089688,cs_96fb6b91acfcd508,development,s1089688-en,s1089688-en-cs,theory of transformational learning definition,theory of transformativen learning definition,content_word,start,1,2,Not evidenced,No
+s185299,cs_4b84234d312a7921,confirmation,s185299-en,s185299-en-cs,fastest cell phone processor,schnellster cell phone processor,content_word,start,1,2,Not evidenced,No
+s400692,cs_d71edec6a63d7f59,exploration,s400692-en,s400692-en-cs,is a presynaptic neuron is stimulated,is a präsynaptisches neuron is stimulated,content_word,start,1,2,Not evidenced,No
+s1081086,cs_d1da0dbd5e12eac3,development,s1081086-en,s1081086-en-cs,what food is good for low carb diet,what Essen is good for low carb diet,content_word,start,1,2,Not evidenced,No
+s473935,cs_2b2c6281331e614f,development,s473935-en,s473935-en-cs,personal involvement definition,persönlichem involvement definition,content_word,start,1,2,Not evidenced,No
+s884722,cs_4d705f3c60f0bf09,confirmation,s884722-en,s884722-en-cs,what part of georgia is international convention center,what Teil of georgia is international convention center,content_word,start,1,2,Not evidenced,No
+s715588,cs_4bddd1a273bbbc3e,exploration,s715588-en,s715588-en-cs,what is an interlude,what is an zwischenspiel,content_word,middle,1,2,Not evidenced,No
+s1101531,cs_613bfbe29b85c1e1,confirmation,s1101531-en,s1101531-en-cs,difference between a goal and an expected outcome,difference between a Ziel and an expected outcome,content_word,middle,1,2,Not evidenced,No
+s73853,cs_a52b3642413f3320,exploration,s73853-en,s73853-en-cs,can stdev be higher than the mean,kann stdev be higher than the mean,verb_phrase,start,2,2,Not evidenced,No
+s39360,cs_2ccd23831759b09a,exploration,s39360-en,s39360-en-cs,average new rn salary in mass.,durchschnittliches new rn salary in mass.,content_word,start,1,2,Not evidenced,No
+s522953,cs_bdb535ae1f7d37ae,exploration,s522953-en,s522953-en-cs,total number killed in civil war,total number im Bürgerkrieg getöteten,verb_phrase,middle,4,2,Not evidenced,No
+s527769,cs_466caa029b317b70,exploration,s527769-en,s527769-en-cs,types of flowering cactus,types of blühenden cactus,verb_phrase,middle,1,2,Not evidenced,No
+s272815,cs_492699f1291df64c,confirmation,s272815-en,s272815-en-cs,how long until boiled eggs are done,how long until gekochte eggs are done,verb_phrase,middle,1,2,Not evidenced,No
+s1046463,cs_445e192cd2196ae5,exploration,s1046463-en,s1046463-en-cs,what is sealaska corporation,what ist sealaska corporation,function_word,start,1,2,Not evidenced,No
+s47741,cs_ea02a84e31c9c29a,exploration,s47741-en,s47741-en-cs,avg cost comercial grade carpet,avg Kosten comercial grade carpet,content_word,start,1,2,Not evidenced,No
+s669800,cs_8047ac1c21508b0d,exploration,s669800-en,s669800-en-cs,what hours are considered brunch,what Stunden are considered brunch,content_word,start,1,2,Not evidenced,No
+s576601,cs_cf0790742ae2c5ed,exploration,s576601-en,s576601-en-cs,what are upright pertrified trees,what are aufrechte pertrified trees,content_word,start,1,2,Not evidenced,No
+s1045203,cs_a9ddc6e2a7c7cd32,development,s1045203-en,s1045203-en-cs,who owns cnn cable news network,who owns cnn-kabelnachrichtennetzwerk,noun_phrase,start,4,2,Not evidenced,No
+s754166,cs_5860a7d3ba9f7e0c,exploration,s754166-en,s754166-en-cs,what is health leads,what ist health leads,function_word,start,1,2,Not evidenced,No
+s1064808,cs_1cb44732a0988062,development,s1064808-en,s1064808-en-cs,what is acantholysis,what ist acantholysis,function_word,start,1,2,Not evidenced,No
+s696918,cs_08faf61d5fb26d63,exploration,s696918-en,s696918-en-cs,what is a qph file,what ist a qph file,function_word,start,1,2,Not evidenced,No
+s708438,cs_eba1ab48a0f158b6,confirmation,s708438-en,s708438-en-cs,what is ads usaid,what ist ads usaid,function_word,start,1,2,Not evidenced,No
+s873886,cs_1ffd367d96f225a4,exploration,s873886-en,s873886-en-cs,what level does zubat evolves to,welchem ​​niveau does zubat evolves to,noun_phrase,start,2,2,Not evidenced,No
+s276329,cs_a0ecad2f7b48604f,confirmation,s276329-en,s276329-en-cs,how many calories do strawberry jello have,how viele calories do strawberry jello have,content_word,start,1,2,Not evidenced,No
+s79698,cs_3683701ad65c9ebe,exploration,s79698-en,s79698-en-cs,can you smell the alcohol in hard seltzer,can you smell den alkohol in hard seltzer,noun_phrase,middle,2,2,Not evidenced,No
+s1004167,cs_723ea1febce0e2d9,exploration,s1004167-en,s1004167-en-cs,when is dula birthday,when is dula geburtstag,noun_phrase,middle,2,2,Not evidenced,No
+s1059077,cs_37f5e8bce59adadd,exploration,s1059077-en,s1059077-en-cs,composite object definition,zusammengesetzte object definition,content_word,start,1,2,Not evidenced,No
+s222954,cs_0e10064a0f1acf16,exploration,s222954-en,s222954-en-cs,how do you lower hardness in pool water?,how do you lower hardness in Poolwasser?,noun_phrase,end,2,2,Not evidenced,No
+s1086628,cs_5a70fa6a8cf36442,confirmation,s1086628-en,s1086628-en-cs,what are tor,was are tor,noun_phrase,start,1,2,Not evidenced,No
+s1042676,cs_866583a72dfa4280,confirmation,s1042676-en,s1042676-en-cs,who is venus de milo,wer is venus de milo,noun_phrase,start,1,2,Not evidenced,No
+s1097508,cs_faad168d163c1696,exploration,s1097508-en,s1097508-en-cs,how many calories are in one egg liquid,how viele calories are in one egg liquid,content_word,start,1,2,Not evidenced,No
+s658498,cs_b39ef60ad7d26763,exploration,s658498-en,s658498-en-cs,what ex nfl player just died,welcher ex nfl player just died,noun_phrase,start,1,2,Not evidenced,No
+s1045229,cs_100d314079496efb,exploration,s1045229-en,s1045229-en-cs,what is terminal f,was is terminal f,noun_phrase,start,1,2,Not evidenced,No
+s1060040,cs_022e480942182c93,exploration,s1060040-en,s1060040-en-cs,what is betts,was is betts,noun_phrase,start,1,2,Not evidenced,No
+s275534,cs_7b199fb1abb4fbb9,exploration,s275534-en,s275534-en-cs,how many books did montag steal,how viele books did montag steal,content_word,start,1,2,Not evidenced,No
+s825147,cs_83d85b901f446c64,confirmation,s825147-en,s825147-en-cs,what is the hormone that makes you fat,Welches is the hormone that makes you fat,noun_phrase,start,1,2,Not evidenced,No
+s1088138,cs_e4f008a78ba34125,confirmation,s1088138-en,s1088138-en-cs,"weather in woodstock, ga","wetter in woodstock, ga",noun_phrase,start,1,2,Not evidenced,No
+s755275,cs_d6c87ff9b54f0e58,development,s755275-en,s755275-en-cs,what is hobbs act,Was is hobbs act,noun_phrase,start,1,2,Not evidenced,No
+s989831,cs_85936df678a36c11,development,s989831-en,s989831-en-cs,who is michael dukakis,wer is michael dukakis,noun_phrase,start,1,2,Not evidenced,No
+s295406,cs_b9e86d09ec4cbd00,confirmation,s295406-en,s295406-en-cs,how many seats kia sorento,how viele seats kia sorento,content_word,start,1,2,Not evidenced,No
+s1049791,cs_4fda0a4422848196,confirmation,s1049791-en,s1049791-en-cs,what is njstart,was is njstart,noun_phrase,start,1,2,Not evidenced,No
+s1101761,cs_164c6b774b759c43,development,s1101761-en,s1101761-en-cs,zarxio what is this medication use,zarxio what is this Medikament use,content_word,middle,1,2,Not evidenced,No
+s990763,cs_95db48f17eac6f41,confirmation,s990763-en,s990763-en-cs,who is ernest bailes,wer is ernest bailes,noun_phrase,start,1,2,Not evidenced,No
+s229325,cs_0195bc69404dc673,exploration,s229325-en,s229325-en-cs,how employers view amu,how Arbeitgeber view amu,noun_phrase,start,1,2,Not evidenced,No
+s833268,cs_4a18fe94920259c8,exploration,s833268-en,s833268-en-cs,what is the monthly cost of hulu,what is the monthly kosten of hulu,content_word,middle,1,2,Not evidenced,No
+s86094,cs_e53428c180839974,exploration,s86094-en,s86094-en-cs,causes of drugs and alcohol,causes of Drogen and alcohol,noun_phrase,middle,1,2,Not evidenced,No
+s1089121,cs_f208ea5482d0d86f,development,s1089121-en,s1089121-en-cs,us estate tax for canadians,us estate tax for Kanadier,noun_phrase,middle,1,2,Not evidenced,No
+s243416,cs_a9c96076f2a23cfb,confirmation,s243416-en,s243416-en-cs,how long can you lock rates in for,how long can Sie lock rates in for,noun_phrase,middle,1,2,Not evidenced,No
+s181144,cs_5dbc31200f1872d6,exploration,s181144-en,s181144-en-cs,epoxy countertops price per square foot,epoxy countertops Preis per square foot,content_word,middle,1,2,Not evidenced,No
+s575492,cs_2634790df70648f4,confirmation,s575492-en,s575492-en-cs,what are the uses of flexseed oil,what are the Verwendungen of flexseed oil,content_word,middle,1,2,Not evidenced,No
+s1027919,cs_5e2a404b4ec6bd6f,confirmation,s1027919-en,s1027919-en-cs,what kind idea had wovoka,what kind idee had wovoka,content_word,middle,1,2,Not evidenced,No
+s1092263,cs_eb0d0a444f5b47d5,confirmation,s1092263-en,s1092263-en-cs,nebl coin price,nebl coin preis,content_word,middle,1,2,Not evidenced,No
+s1086565,cs_0e6f859f1d882ae3,development,s1086565-en,s1086565-en-cs,what are yellow roses mean,what are gelbe roses mean,content_word,middle,1,2,Not evidenced,No
+s1051285,cs_c05ba960165a16ba,exploration,s1051285-en,s1051285-en-cs,what is medicine acyclovir used for,what is medicine acyclovir angewendet for,content_word,end,1,2,Not evidenced,No
+s224626,cs_0e70b9ce1cfee05c,development,s224626-en,s224626-en-cs,how does Electroconvulsive therapy treat ocd,how does Electroconvulsive therapy behandelt ocd,content_word,end,1,2,Not evidenced,No
+s717845,cs_1c90b150e7119a2d,confirmation,s717845-en,s717845-en-cs,what is andrea tantaros doing,what is andrea tantaros macht,content_word,end,1,2,Not evidenced,No
+s524116,cs_7670bb1c1074de0a,confirmation,s524116-en,s524116-en-cs,transmission fluid service how often,transmission fluid service how oft,content_word,end,1,2,Not evidenced,No

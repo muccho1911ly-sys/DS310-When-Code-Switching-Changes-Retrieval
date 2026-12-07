@@ -1,0 +1,11 @@
+﻿batch,count,percent
+llm_manual_round02,70,6.67
+llm_manual_round03,75,7.15
+llm_manual_round04,80,7.63
+llm_manual_round05,97,9.25
+llm_manual_round06,114,10.87
+llm_manual_round07,146,13.92
+llm_manual_round08,68,6.48
+llm_manual_round08_reserve,49,4.67
+previous_300_provisional,300,28.6
+round01_stratified_llm_review,50,4.77

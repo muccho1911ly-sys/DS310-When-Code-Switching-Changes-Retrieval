@@ -1,0 +1,10 @@
+﻿model,split,n_queries,mean_ndcg@10,MRR@10,Hit@10,n_top10_misses,n_no_qrel_positives
+jina,exploration,518,0.98734296,0.98342986,1.0,0,0
+jina,development,210,0.9794742,0.97480159,0.9952381,1,0
+jina,confirmation,313,0.99038718,0.98722045,1.0,0,0
+colbertx,exploration,518,0.98071752,0.97545045,0.9980695,1,0
+colbertx,development,210,0.96843094,0.95993953,0.9952381,1,0
+colbertx,confirmation,313,0.97282809,0.96451899,1.0,0,0
+colbertv2,exploration,518,0.98469734,0.97981017,0.9980695,1,0
+colbertv2,development,210,0.97369246,0.96944444,0.99047619,2,0
+colbertv2,confirmation,313,0.97240556,0.96698616,0.99041534,3,0

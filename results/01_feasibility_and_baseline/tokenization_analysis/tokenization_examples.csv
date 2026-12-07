@@ -1,0 +1,111 @@
+﻿tokenizer,model_key,example_id,qid,context,lang,text,query_text,char_start,char_end,n_words,n_subword,tokens,token_ids,first_token_idx,scoring_vector_idx,within_query_len,aligned
+jinaai/jina-colbert-v2,jina-colbert-v2,ex01,524332,en_query,en,tension headaches,treating tension headaches without medication,9,26,2,4,▁tension|▁head|ach|es,63672 10336 934 90,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex01,524332,de_query,de,Spannungskopfschmerzen,Spannungskopfschmerzen ohne Medikamente behandeln,0,22,1,5,▁Spannung|sko|pf|schmerz|en,218061 1579 39557 161300 33,0,"2,3,4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex01,524332,switched_query,mixed,Spannungskopfschmerzen,treating Spannungskopfschmerzen without medication,9,31,1,5,▁Spannung|sko|pf|schmerz|en,218061 1579 39557 161300 33,2,"4,5,6,7,8",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex01,524332,isolated_en,en,tension headaches,tension headaches,0,17,2,4,▁tension|▁head|ach|es,63672 10336 934 90,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex01,524332,isolated_de,de,Spannungskopfschmerzen,Spannungskopfschmerzen,0,22,1,5,▁Spannung|sko|pf|schmerz|en,218061 1579 39557 161300 33,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex02,786918,en_query,en,process control equipment,what is process control equipment,8,33,3,3,▁process|▁control|▁equipment,9433 6226 98154,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex02,786918,de_query,de,Prozessleittechnik,Was ist Prozessleittechnik?,8,26,1,3,▁Prozess|leit|technik,78767 115688 47509,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex02,786918,switched_query,mixed,Prozessleittechnik,what is Prozessleittechnik,8,26,1,3,▁Prozess|leit|technik,78767 115688 47509,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex02,786918,isolated_en,en,process control equipment,process control equipment,0,25,3,3,▁process|▁control|▁equipment,9433 6226 98154,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex02,786918,isolated_de,de,Prozessleittechnik,Prozessleittechnik,0,18,1,3,▁Prozess|leit|technik,78767 115688 47509,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex03,524722,en_query,en,tricuspid atresia,tricuspid atresia definition,0,17,2,6,▁tri|cus|pid|▁at|re|sia,1927 11680 45226 99 107 3478,0,"2,3,4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex03,524722,de_query,de,Trikuspidalatresie,Definition der Trikuspidalatresie,15,33,1,6,▁Tri|kus|pida|lat|re|sie,4699 6769 44498 2335 107 3629,2,"4,5,6,7,8,9",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex03,524722,switched_query,mixed,Trikuspidalatresie,Trikuspidalatresie definition,0,18,1,6,▁Tri|kus|pida|lat|re|sie,4699 6769 44498 2335 107 3629,0,"2,3,4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex03,524722,isolated_en,en,tricuspid atresia,tricuspid atresia,0,17,2,6,▁tri|cus|pid|▁at|re|sia,1927 11680 45226 99 107 3478,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex03,524722,isolated_de,de,Trikuspidalatresie,Trikuspidalatresie,0,18,1,6,▁Tri|kus|pida|lat|re|sie,4699 6769 44498 2335 107 3629,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex04,789332,en_query,en,radiofrequency ablation,what is radiofrequency ablation?,8,31,2,6,▁radio|fre|que|ncy|▁ab|lation,5977 12176 944 27771 1563 57860,2,"4,5,6,7,8,9",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex04,789332,de_query,de,Radiofrequenzablation,Was ist Radiofrequenzablation?,8,29,1,4,▁Radio|frequenz|ab|lation,6436 184696 2055 57860,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex04,789332,switched_query,mixed,Radiofrequenzablation,what is Radiofrequenzablation?,8,29,1,4,▁Radio|frequenz|ab|lation,6436 184696 2055 57860,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex04,789332,isolated_en,en,radiofrequency ablation,radiofrequency ablation,0,23,2,6,▁radio|fre|que|ncy|▁ab|lation,5977 12176 944 27771 1563 57860,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex04,789332,isolated_de,de,Radiofrequenzablation,Radiofrequenzablation,0,21,1,4,▁Radio|frequenz|ab|lation,6436 184696 2055 57860,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex05,1055940,en_query,en,employee churn,what is employee churn,8,22,2,3,▁employee|▁chur|n,188183 15003 19,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex05,1055940,de_query,de,Mitarbeiterfluktuation,Was ist Mitarbeiterfluktuation?,8,30,1,4,▁Mitarbeiter|flu|ktu|ation,28735 18026 38999 2320,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex05,1055940,switched_query,mixed,Mitarbeiterfluktuation,what is Mitarbeiterfluktuation,8,30,1,4,▁Mitarbeiter|flu|ktu|ation,28735 18026 38999 2320,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex05,1055940,isolated_en,en,employee churn,employee churn,0,14,2,3,▁employee|▁chur|n,188183 15003 19,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex05,1055940,isolated_de,de,Mitarbeiterfluktuation,Mitarbeiterfluktuation,0,22,1,4,▁Mitarbeiter|flu|ktu|ation,28735 18026 38999 2320,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex06,1056057,en_query,en,electric baseboard heating,what is electric baseboard heating,8,34,3,5,▁electric|▁base|board|▁heat|ing,39108 3647 24351 80097 214,2,"4,5,6,7,8",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex06,1056057,de_query,de,elektrische Fußleistenheizung,Was ist eine elektrische Fußleistenheizung?,13,42,2,6,▁elektrische|▁Fuß|le|isten|hei|zung,159194 96707 133 6892 48585 46038,3,"5,6,7,8,9,10",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex06,1056057,switched_query,mixed,elektrische Fußleistenheizung,what is elektrische Fußleistenheizung,8,37,2,6,▁elektrische|▁Fuß|le|isten|hei|zung,159194 96707 133 6892 48585 46038,2,"4,5,6,7,8,9",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex06,1056057,isolated_en,en,electric baseboard heating,electric baseboard heating,0,26,3,5,▁electric|▁base|board|▁heat|ing,39108 3647 24351 80097 214,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex06,1056057,isolated_de,de,elektrische Fußleistenheizung,elektrische Fußleistenheizung,0,29,2,6,▁elektrische|▁Fuß|le|isten|hei|zung,159194 96707 133 6892 48585 46038,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex07,1057139,en_query,en,database software,what is database software? quizlet,8,25,2,2,▁database|▁software,63399 10975,2,"4,5",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex07,1057139,de_query,de,Datenbanksoftware,Was ist Datenbanksoftware? Quizlet,8,25,1,2,▁Datenbank|software,215729 155247,2,"4,5",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex07,1057139,switched_query,mixed,Datenbanksoftware,what is Datenbanksoftware? quizlet,8,25,1,2,▁Datenbank|software,215729 155247,2,"4,5",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex07,1057139,isolated_en,en,database software,database software,0,17,2,2,▁database|▁software,63399 10975,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex07,1057139,isolated_de,de,Datenbanksoftware,Datenbanksoftware,0,17,1,2,▁Datenbank|software,215729 155247,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex08,787255,en_query,en,project charter,what is project charter in project management,8,23,2,2,▁project|▁charter,13452 178727,2,"4,5",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex08,787255,de_query,de,Projektcharter,Was ist Projektcharter im Projektmanagement?,8,22,1,3,▁Projekt|char|ter,8505 9254 720,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex08,787255,switched_query,mixed,Projektcharter,what is Projektcharter in project management,8,22,1,3,▁Projekt|char|ter,8505 9254 720,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex08,787255,isolated_en,en,project charter,project charter,0,15,2,2,▁project|▁charter,13452 178727,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex08,787255,isolated_de,de,Projektcharter,Projektcharter,0,14,1,3,▁Projekt|char|ter,8505 9254 720,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex09,786937,en_query,en,process improvement,what is process improvement (lean six sigma),8,27,2,2,▁process|▁improvement,9433 136912,2,"4,5",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex09,786937,de_query,de,Prozessverbesserung,Was ist Prozessverbesserung (Lean Six Sigma),8,27,1,4,▁Prozess|verb|esse|rung,78767 81465 15650 18988,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex09,786937,switched_query,mixed,Prozessverbesserung,what is Prozessverbesserung (lean six sigma),8,27,1,4,▁Prozess|verb|esse|rung,78767 81465 15650 18988,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex09,786937,isolated_en,en,process improvement,process improvement,0,19,2,2,▁process|▁improvement,9433 136912,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex09,786937,isolated_de,de,Prozessverbesserung,Prozessverbesserung,0,19,1,4,▁Prozess|verb|esse|rung,78767 81465 15650 18988,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex10,1100134,en_query,en,life insurance policies,are life insurance policies protected information?,4,27,3,3,▁life|▁insurance|▁policies,6897 42169 102880,1,"3,4,5",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex10,1100134,de_query,de,Lebensversicherungspolicen,Sind Lebensversicherungspolicen geschützte Informationen?,5,31,1,5,▁Lebens|versicherung|s|poli|cen,25938 104598 7 22232 13844,1,"3,4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex10,1100134,switched_query,mixed,Lebensversicherungspolicen,are Lebensversicherungspolicen protected information?,4,30,1,5,▁Lebens|versicherung|s|poli|cen,25938 104598 7 22232 13844,1,"3,4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex10,1100134,isolated_en,en,life insurance policies,life insurance policies,0,23,3,3,▁life|▁insurance|▁policies,6897 42169 102880,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex10,1100134,isolated_de,de,Lebensversicherungspolicen,Lebensversicherungspolicen,0,26,1,5,▁Lebens|versicherung|s|poli|cen,25938 104598 7 22232 13844,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex11,264410,en_query,en,hemorrhoid banding,how long is recovery from hemorrhoid banding,26,44,2,7,▁hem|or|r|ho|id|▁|banding,2360 748 42 497 532 6 125042,5,"7,8,9,10,11,12,13",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex11,264410,de_query,de,Hämorrhoiden-Bändern,Wie lange dauert die Erholung von Hämorrhoiden-Bändern?,34,54,1,9,▁Hä|mor|r|ho|iden|-|B|änder|n,28863 4514 42 497 6382 9 571 46371 19,6,"8,9,10,11,12,13,14,15,16",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex11,264410,switched_query,mixed,Hämorrhoiden-Bändern,how long is recovery from Hämorrhoiden-Bändern,26,46,1,9,▁Hä|mor|r|ho|iden|-|B|änder|n,28863 4514 42 497 6382 9 571 46371 19,5,"7,8,9,10,11,12,13,14,15",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex11,264410,isolated_en,en,hemorrhoid banding,hemorrhoid banding,0,18,2,7,▁hem|or|r|ho|id|▁|banding,2360 748 42 497 532 6 125042,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex11,264410,isolated_de,de,Hämorrhoiden-Bändern,Hämorrhoiden-Bändern,0,20,1,9,▁Hä|mor|r|ho|iden|-|B|änder|n,28863 4514 42 497 6382 9 571 46371 19,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex12,528760,en_query,en,metal plating,types of metal plating,9,22,2,3,▁metal|▁plat|ing,12924 7007 214,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex12,528760,de_query,de,Metallbeschichtungen,Arten von Metallbeschichtungen,10,30,1,4,▁Metall|be|schicht|ungen,94492 372 135010 7462,3,"5,6,7,8",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex12,528760,switched_query,mixed,Metallbeschichtungen,types of Metallbeschichtungen,9,29,1,4,▁Metall|be|schicht|ungen,94492 372 135010 7462,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex12,528760,isolated_en,en,metal plating,metal plating,0,13,2,3,▁metal|▁plat|ing,12924 7007 214,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex12,528760,isolated_de,de,Metallbeschichtungen,Metallbeschichtungen,0,20,1,4,▁Metall|be|schicht|ungen,94492 372 135010 7462,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex13,1054451,en_query,en,green information technology,what is green information technology,8,36,3,3,▁green|▁information|▁technology,50997 4677 55556,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex13,1054451,de_query,de,grüne Informationstechnologie,Was ist grüne Informationstechnologie?,8,37,2,3,▁grüne|▁Informations|technologie,188143 89097 166364,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex13,1054451,switched_query,mixed,grüne Informationstechnologie,what is grüne Informationstechnologie,8,37,2,3,▁grüne|▁Informations|technologie,188143 89097 166364,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex13,1054451,isolated_en,en,green information technology,green information technology,0,28,3,3,▁green|▁information|▁technology,50997 4677 55556,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex13,1054451,isolated_de,de,grüne Informationstechnologie,grüne Informationstechnologie,0,29,2,3,▁grüne|▁Informations|technologie,188143 89097 166364,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex14,9454,en_query,en,bias,a simple definition for the word bias.,33,37,1,2,▁bi|as,333 162,6,"8,9",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex14,9454,de_query,de,Voreingenommenheit,eine einfache Definition für das Wort Voreingenommenheit.,38,56,1,4,▁Vor|ein|genommen|heit,4855 12651 61531 16587,7,"9,10,11,12",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex14,9454,switched_query,mixed,Voreingenommenheit,a simple definition for the word Voreingenommenheit.,33,51,1,4,▁Vor|ein|genommen|heit,4855 12651 61531 16587,6,"8,9,10,11",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex14,9454,isolated_en,en,bias,bias,0,4,1,2,▁bi|as,333 162,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex14,9454,isolated_de,de,Voreingenommenheit,Voreingenommenheit,0,18,1,4,▁Vor|ein|genommen|heit,4855 12651 61531 16587,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex15,524699,en_query,en,tricare service number,tricare service number,0,22,3,4,▁tri|care|▁service|▁number,1927 8804 4516 14012,0,"2,3,4,5",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex15,524699,de_query,de,Tricare-Servicenummer,Tricare-Servicenummer,0,21,1,5,▁Tri|care|-|Service|nummer,4699 8804 9 121979 22389,0,"2,3,4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex15,524699,switched_query,mixed,Tricare-Servicenummer,Tricare-Servicenummer,0,21,1,5,▁Tri|care|-|Service|nummer,4699 8804 9 121979 22389,0,"2,3,4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex15,524699,isolated_en,en,tricare service number,tricare service number,0,22,3,4,▁tri|care|▁service|▁number,1927 8804 4516 14012,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex15,524699,isolated_de,de,Tricare-Servicenummer,Tricare-Servicenummer,0,21,1,5,▁Tri|care|-|Service|nummer,4699 8804 9 121979 22389,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex16,1056580,en_query,en,disease models,what is disease models,8,22,2,2,▁disease|▁models,70997 115774,2,"4,5",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex16,1056580,de_query,de,Krankheitsmodelle,Was sind Krankheitsmodelle?,9,26,1,4,▁Krankheit|s|modell|e,109851 7 74770 13,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex16,1056580,switched_query,mixed,Krankheitsmodelle,what is Krankheitsmodelle,8,25,1,4,▁Krankheit|s|modell|e,109851 7 74770 13,2,"4,5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex16,1056580,isolated_en,en,disease models,disease models,0,14,2,2,▁disease|▁models,70997 115774,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex16,1056580,isolated_de,de,Krankheitsmodelle,Krankheitsmodelle,0,17,1,4,▁Krankheit|s|modell|e,109851 7 74770 13,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex17,526671,en_query,en,business entities,types of business entities,9,26,2,3,▁business|▁enti|ties,8063 77630 2449,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex17,526671,de_query,de,Wirtschaftseinheiten,Arten von Wirtschaftseinheiten,10,30,1,3,▁Wirtschafts|einheit|en,88630 165039 33,3,"5,6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex17,526671,switched_query,mixed,Wirtschaftseinheiten,types of Wirtschaftseinheiten,9,29,1,3,▁Wirtschafts|einheit|en,88630 165039 33,2,"4,5,6",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex17,526671,isolated_en,en,business entities,business entities,0,17,2,3,▁business|▁enti|ties,8063 77630 2449,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex17,526671,isolated_de,de,Wirtschaftseinheiten,Wirtschaftseinheiten,0,20,1,3,▁Wirtschafts|einheit|en,88630 165039 33,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex18,534305,en_query,en,phone number,usaa home insurance phone number,20,32,2,2,▁phone|▁number,24089 14012,4,"6,7",True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex18,534305,de_query,de,Telefonnummer,Telefonnummer der Hausratversicherung in den USA,0,13,1,1,▁Telefonnummer,191918,0,2,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex18,534305,switched_query,mixed,Telefonnummer,usaa home insurance Telefonnummer,20,33,1,1,▁Telefonnummer,191918,4,6,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex18,534305,isolated_en,en,phone number,phone number,0,12,2,2,▁phone|▁number,24089 14012,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex18,534305,isolated_de,de,Telefonnummer,Telefonnummer,0,13,1,1,▁Telefonnummer,191918,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex19,524332,en_query,en,medication,treating tension headaches without medication,35,45,1,1,▁medication,200112,7,9,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex19,524332,de_query,de,Medikamente,Spannungskopfschmerzen ohne Medikamente behandeln,28,39,1,1,▁Medikamente,217514,6,8,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex19,524332,switched_query,mixed,Medikamente,treating tension headaches without Medikamente,35,46,1,1,▁Medikamente,217514,7,9,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex19,524332,isolated_en,en,medication,medication,0,10,1,1,▁medication,200112,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex19,524332,isolated_de,de,Medikamente,Medikamente,0,11,1,1,▁Medikamente,217514,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex20,524722,en_query,en,definition,tricuspid atresia definition,18,28,1,1,▁definition,80934,6,8,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex20,524722,de_query,de,Definition,Definition der Trikuspidalatresie,0,10,1,1,▁Definition,155455,0,2,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex20,524722,switched_query,mixed,Definition,tricuspid atresia Definition,18,28,1,1,▁Definition,155455,6,8,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex20,524722,isolated_en,en,definition,definition,0,10,1,1,▁definition,80934,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex20,524722,isolated_de,de,Definition,Definition,0,10,1,1,▁Definition,155455,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex21,1100134,en_query,en,information,are life insurance policies protected information?,38,49,1,1,▁information,4677,5,7,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex21,1100134,de_query,de,Informationen,Sind Lebensversicherungspolicen geschützte Informationen?,43,56,1,1,▁Informationen,15474,8,10,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex21,1100134,switched_query,mixed,Informationen,are life insurance policies protected Informationen?,38,51,1,1,▁Informationen,15474,5,7,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex21,1100134,isolated_en,en,information,information,0,11,1,1,▁information,4677,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex21,1100134,isolated_de,de,Informationen,Informationen,0,13,1,1,▁Informationen,15474,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex22,264410,en_query,en,recovery,how long is recovery from hemorrhoid banding,12,20,1,1,▁recovery,145951,3,5,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex22,264410,de_query,de,Erholung,Wie lange dauert die Erholung von Hämorrhoiden-Bändern?,21,29,1,1,▁Erholung,237213,4,6,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex22,264410,switched_query,mixed,Erholung,how long is Erholung from hemorrhoid banding,12,20,1,1,▁Erholung,237213,3,5,True,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex22,264410,isolated_en,en,recovery,recovery,0,8,1,1,▁recovery,145951,0,,,True
+jinaai/jina-colbert-v2,jina-colbert-v2,ex22,264410,isolated_de,de,Erholung,Erholung,0,8,1,1,▁Erholung,237213,0,,,True

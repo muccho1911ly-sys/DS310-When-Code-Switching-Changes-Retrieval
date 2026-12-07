@@ -1,0 +1,8 @@
+﻿review_group,review_id,seed_id,pair_id,doc_id,ai_relevance,ai_same_information_need,inherited_positive,ai_rationale_vi,annotation_source,human_consensus
+G3_relevance_pilot,P3_QREL_073,s1060040,cs_022e480942182c93,7168976,U,yes,1,Từ 'Betts' không có ngữ cảnh; đoạn chỉ nói riêng về nghệ sĩ Dickey Betts.,single_ai_semantic_review,not_available
+G3_relevance_pilot,P3_QREL_075,s1066966,cs_3be259e520524df8,180622,0,yes,1,"Giới thiệu ngành assisted living, không mô tả phòng studio trong cơ sở đó.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_007,s321363,cs_ad0971e3076f9b2c,1967245,U,yes,1,Từ 'switch' không xác định công tắc ô tô hay máy Nintendo; giá công tắc khóa điện chỉ đúng một cách hiểu.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_013,s1085197,cs_fbc0b39481add1f3,2951704,0,yes,1,Định nghĩa sclera nhưng không cho biết màng phủ lên sclera.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_033,s1094943,cs_90f22802ce3f475c,2982576,0,yes,1,"Bình luận chuyện đi vệ sinh, không cho biết thời gian trung bình.",single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_048,s766238,cs_6626b607ddce142e,7829824,0,yes,1,Đưa tiểu sử Lisa Ling nhưng không nêu quốc tịch cụ thể.,single_ai_semantic_review,not_available
+RQ2_targeted,RQ2REV_062,s601128,cs_802d2254e078edae,7660127,0,yes,1,"Mô tả nhân viên thuyết phục khách hàng chuyển hợp đồng, không trả lời nhu cầu nhân viên.",single_ai_semantic_review,not_available

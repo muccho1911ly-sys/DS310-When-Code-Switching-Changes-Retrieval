@@ -1,0 +1,10 @@
+﻿metric,value
+n_seeds,200
+n_queries,400
+n_word_tokens,2033
+n_phrase_candidates,2488
+n_named_entity_spans,152
+n_alignment_candidates_unverified,0
+n_non_NFC_queries,0
+n_queries_repeated_whitespace,0
+n_negative_or_invalid_offsets,0

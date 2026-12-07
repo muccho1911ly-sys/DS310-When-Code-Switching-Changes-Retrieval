@@ -1,0 +1,25 @@
+﻿corpus,model,split,n_proxy_pairs,mean_proxy_gap_delta,median_proxy_gap_delta,rate_proxy_gap_narrowed,ci95_low,ci95_high,warning
+A,jina,ALL,1024,-0.444343731,-0.199615478,0.740234375,-0.493082396,-0.399974899,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,jina,exploration,510,-0.413617998,-0.209946632,0.749019608,-0.477996795,-0.354253388,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,jina,development,204,-0.527203794,-0.234182357,0.769607843,-0.648495391,-0.416500083,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,jina,confirmation,310,-0.44036525,-0.166623115,0.706451613,-0.534325934,-0.351287939,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,colbertx,ALL,1032,0.054495534,0.028195381,0.410852713,0.028538106,0.080794487,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,colbertx,exploration,513,0.067717721,0.034355164,0.382066277,0.032259982,0.103156736,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,colbertx,development,208,0.044216688,0.030957223,0.427884615,-0.028584102,0.116580765,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,colbertx,confirmation,311,0.039559901,0.017702103,0.446945338,-0.004772998,0.082256276,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,colbertv2,ALL,927,-2.580064204,-2.039588928,0.875943905,-2.760637392,-2.395116881,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,colbertv2,exploration,465,-2.634527593,-2.100018501,0.877419355,-2.909936312,-2.377039955,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,colbertv2,development,178,-2.443221103,-1.889875411,0.904494382,-2.851688572,-2.037174939,UNJUDGED competitor and unverified inherited positive - not final RQ2
+A,colbertv2,confirmation,284,-2.576657853,-1.892013549,0.855633803,-2.917093085,-2.237179799,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,jina,ALL,1021,-0.287889716,-0.099538803,0.659157689,-0.328330041,-0.246520955,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,jina,exploration,508,-0.213239234,-0.071160317,0.635826772,-0.259751041,-0.166629573,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,jina,development,207,-0.345765616,-0.146974564,0.671497585,-0.460906932,-0.239310901,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,jina,confirmation,306,-0.37266793,-0.140366555,0.689542484,-0.45784309,-0.292646426,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,colbertx,ALL,1025,0.025482503,0.020614624,0.427317073,0.004449513,0.046706614,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,colbertx,exploration,510,0.045289702,0.026073456,0.4,0.019032218,0.073068767,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,colbertx,development,205,0.007331113,0.003910065,0.473170732,-0.049637374,0.067189939,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,colbertx,confirmation,310,0.004899806,0.018707275,0.441935484,-0.035658267,0.041791412,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,colbertv2,ALL,922,-1.496151498,-1.015682221,0.778741866,-1.650673488,-1.344061614,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,colbertv2,exploration,459,-1.285590074,-0.887739182,0.753812636,-1.490721161,-1.080434088,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,colbertv2,development,186,-1.313019337,-0.837835312,0.741935484,-1.660355752,-0.97577345,UNJUDGED competitor and unverified inherited positive - not final RQ2
+B,colbertv2,confirmation,277,-1.968029749,-1.50688839,0.844765343,-2.266291421,-1.681748353,UNJUDGED competitor and unverified inherited positive - not final RQ2

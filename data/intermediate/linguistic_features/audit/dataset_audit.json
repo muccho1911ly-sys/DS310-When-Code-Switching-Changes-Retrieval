@@ -1,0 +1,25 @@
+{
+  "stage": "Phase 2 / Stage 1 / Step 1.1",
+  "status": "PASS",
+  "scope": "linguistic_feature_extraction_only; not a code-switch dataset",
+  "input_n_pairs": 5283,
+  "input_n_queries": 10566,
+  "analyzed_n_pairs": 5283,
+  "analyzed_n_queries": 10566,
+  "n_token_rows": 57152,
+  "n_phrase_candidates": 66178,
+  "n_queries_without_phrase_candidate": 0,
+  "n_queries_without_named_entity_candidate": 7077,
+  "queries_without_phrase_examples": [],
+  "unique_phrase_ids": 66178,
+  "languages": {
+    "de": 5283,
+    "en": 5283
+  },
+  "offset_checks": "PASS",
+  "id_checks": "PASS",
+  "alignment_performed": false,
+  "human_annotations_performed": false,
+  "input_sha256": "971ce9a310e80b6f855715644a275a030b47e33bc9d3a44057d9391717ba5e41",
+  "note": "POS/NER/phrases are automatically inferred, not gold labels. Translation alignment and semantic validity are not assessed in this stage."
+}

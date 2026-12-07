@@ -1,0 +1,20 @@
+{
+  "status": "PASS_INPUTS",
+  "counts": {
+    "verified_individual_source_files": 49,
+    "prepared/pairs.csv": 1041,
+    "prepared/documents_A.csv": 6637,
+    "prepared/documents_B.csv": 30000,
+    "prepared/qrels_inherited_positive.csv": 1115,
+    "controls/paraphrase_control_100_AI_proposed.csv": 100,
+    "reviews/g3_relevance_80_AI_semantic_labels.csv": 80,
+    "reviews/rq2_relevance_72_AI_semantic_labels.csv": 72,
+    "rq2/rq2_gpu_inputs.csv": 36,
+    "A_fingerprint": "6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0",
+    "B_fingerprint": "d2e026a848c40fe84462eba41c0e59059dd8b08406e916798623c39cdbba3387",
+    "reference_ranking_size_bytes": 171132980
+  },
+  "versions": "G3 validation pipeline; semantic labels are AI proposals, not human gold",
+  "reference_ranking_sha256": "d1e11abf0f6d38d8ebb563e5553f43b46cdb18a7690a7c9b7a9e8f38ca233fee",
+  "review_policy": "never infer negatives from missing qrels"
+}

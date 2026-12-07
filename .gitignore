@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large raw retrieval artifacts & binary caches (uncomment if tracking only lightweight files in Git)
+# results/02_paired_retrieval/raw_rankings/paired_retrieval.csv
+# results/02_paired_retrieval/raw_rankings/chunks/
+# results/05_validation_and_reproducibility/reproducibility_audit/gpu_cache/
+# results/04_rq2_maxsim_traces/case_embeddings/

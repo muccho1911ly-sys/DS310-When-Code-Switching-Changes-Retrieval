@@ -1,0 +1,242 @@
+{
+  "description": "Consolidated original-query T03 pilot for 3 models. The baseline_run.csv is extended with model, lang, and run_id fields.",
+  "source_zip": "T03_T04_results.zip",
+  "source_scope": "outputs/T03 (primary 300-doc runs; excludes colbertx_en_debug 40-doc run)",
+  "status": "T03 passed for all three; no independent T04 benchmark output in source archive",
+  "shared_comparison_conditions": {
+    "language": "en",
+    "n_docs": 300,
+    "n_queries": 12,
+    "top_k": 10,
+    "seed": 2026,
+    "same_query_ids": true,
+    "same_seed_ids": true,
+    "same_corpus_fingerprint": true,
+    "corpus_fingerprint": "c74b79846187f633cc4bb91efdbb1678abe975c67b7a2491dbe87afd56103285",
+    "pilot_corpus_rule": "Positive-enriched deterministic H02 subcorpus, not all mMARCO",
+    "retrieval_method": "exact multivector MaxSim, dot product, sum of per-query-token maxima",
+    "retrieval_score_comparability": "Do not compare raw scores directly across different models; scales differ",
+    "single_run_only": true
+  },
+  "by_model": {
+    "jina": {
+      "run_id": "t03_jina_en_seed2026_d300_q12",
+      "checkpoint": "jinaai/jina-colbert-v2",
+      "backend": "sentence-transformers.MultiVectorEncoder",
+      "model_scoring": {
+        "similarity": "dot",
+        "mask_query_padding": "preserve T02 encoder scoring vectors including expansion",
+        "special_tokens_in_score": "according to checkpoint encode methods",
+        "aggregation": "sum_over_query_tokens_of_max_over_doc_tokens",
+        "document_padding": "excluded"
+      },
+      "index_config": {
+        "type": "precomputed_doc_multivectors_exact_maxsim",
+        "approximate": false,
+        "storage_dtype": "float32",
+        "n_docs": 300,
+        "n_doc_vectors": 22722,
+        "disk_bytes": 11658520,
+        "disk_mib": 11.118,
+        "doc_batch_size": 8,
+        "query_batch_size": 4,
+        "score_batch_size": 32,
+        "corpus_fingerprint": "c74b79846187f633cc4bb91efdbb1678abe975c67b7a2491dbe87afd56103285",
+        "reused": false
+      },
+      "hardware_environment": {
+        "time_utc": "2026-11-15T14:23:43.667813+00:00",
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "torch": "2.14.1+cu130",
+        "numpy": "2.4.6",
+        "psutil": "5.9.5",
+        "device": "cuda",
+        "gpu_name": "Tesla T4",
+        "gpu_total_mib": 14912.69,
+        "available_host_ram_mib": 8310.62,
+        "host_ram_total_mib": 12975.51,
+        "seed": 2026
+      },
+      "reproducibility_check": {
+        "status": "PASS",
+        "repro_queries_checked": 2,
+        "score_max_absolute_difference": 0.0,
+        "score_tolerance": 1e-05,
+        "topk_docids_equal": true,
+        "all_queries_have_topk": true,
+        "score_finite": true,
+        "rank_start": 1,
+        "rank_no_gaps": true,
+        "n_rows": 120
+      },
+      "input_sha256": {
+        "queries": "971ce9a310e80b6f855715644a275a030b47e33bc9d3a44057d9391717ba5e41",
+        "documents": "5518f9b13630ad59f1afd6c15e8aa0086f959a8a5321217cd6841491ffe5753c",
+        "qrels": "29c9e8ec83f20d5d3c4c869fd0991b452dd9b65a6b1a9725d8f9c3fc2eb644bd"
+      },
+      "qrels_source": "H02 qrels.csv (inherited MS MARCO relevance)",
+      "selected_seed_ids": [
+        "s284072",
+        "s345453",
+        "s609104",
+        "s826518",
+        "s1004199",
+        "s1066161",
+        "s1075348",
+        "s1086575",
+        "s1087959",
+        "s1090624",
+        "s1094996",
+        "s1098809"
+      ],
+      "source_directory": "outputs/T03/jina_en/"
+    },
+    "colbertv2": {
+      "run_id": "t03_colbertv2_en_seed2026_d300_q12",
+      "checkpoint": "colbert-ir/colbertv2.0",
+      "backend": "sentence-transformers.MultiVectorEncoder",
+      "model_scoring": {
+        "similarity": "dot",
+        "mask_query_padding": "preserve T02 encoder scoring vectors including expansion",
+        "special_tokens_in_score": "according to checkpoint encode methods",
+        "aggregation": "sum_over_query_tokens_of_max_over_doc_tokens",
+        "document_padding": "excluded"
+      },
+      "index_config": {
+        "type": "precomputed_doc_multivectors_exact_maxsim",
+        "approximate": false,
+        "storage_dtype": "float32",
+        "n_docs": 300,
+        "n_doc_vectors": 19845,
+        "disk_bytes": 10185466,
+        "disk_mib": 9.714,
+        "doc_batch_size": 8,
+        "query_batch_size": 4,
+        "score_batch_size": 32,
+        "corpus_fingerprint": "c74b79846187f633cc4bb91efdbb1678abe975c67b7a2491dbe87afd56103285",
+        "reused": false
+      },
+      "hardware_environment": {
+        "time_utc": "2026-11-15T14:24:17.431515+00:00",
+        "python": "3.13.16",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "torch": "2.14.1+cu130",
+        "numpy": "2.4.6",
+        "psutil": "5.9.5",
+        "device": "cuda",
+        "gpu_name": "Tesla T4",
+        "gpu_total_mib": 14912.69,
+        "available_host_ram_mib": 9046.15,
+        "host_ram_total_mib": 12975.51,
+        "seed": 2026
+      },
+      "reproducibility_check": {
+        "status": "PASS",
+        "repro_queries_checked": 2,
+        "score_max_absolute_difference": 0.0,
+        "score_tolerance": 1e-05,
+        "topk_docids_equal": true,
+        "all_queries_have_topk": true,
+        "score_finite": true,
+        "rank_start": 1,
+        "rank_no_gaps": true,
+        "n_rows": 120
+      },
+      "input_sha256": {
+        "queries": "971ce9a310e80b6f855715644a275a030b47e33bc9d3a44057d9391717ba5e41",
+        "documents": "5518f9b13630ad59f1afd6c15e8aa0086f959a8a5321217cd6841491ffe5753c",
+        "qrels": "29c9e8ec83f20d5d3c4c869fd0991b452dd9b65a6b1a9725d8f9c3fc2eb644bd"
+      },
+      "qrels_source": "H02 qrels.csv (inherited MS MARCO relevance)",
+      "selected_seed_ids": [
+        "s284072",
+        "s345453",
+        "s609104",
+        "s826518",
+        "s1004199",
+        "s1066161",
+        "s1075348",
+        "s1086575",
+        "s1087959",
+        "s1090624",
+        "s1094996",
+        "s1098809"
+      ],
+      "source_directory": "outputs/T03/colbertv2_en/"
+    },
+    "colbertx": {
+      "run_id": "t03_colbertx_en_seed2026_d300_q12",
+      "checkpoint": "hltcoe/plaidx-large-neuclir-mtd-mix-entries-mt5xxl-engeng",
+      "backend": "PLAID-X Checkpoint",
+      "model_scoring": {
+        "similarity": "dot",
+        "mask_query_padding": "preserve T02 encoder scoring vectors including expansion",
+        "special_tokens_in_score": "according to checkpoint encode methods",
+        "aggregation": "sum_over_query_tokens_of_max_over_doc_tokens",
+        "document_padding": "excluded"
+      },
+      "index_config": {
+        "type": "precomputed_doc_multivectors_exact_maxsim",
+        "approximate": false,
+        "storage_dtype": "float32",
+        "n_docs": 300,
+        "n_doc_vectors": 25030,
+        "disk_bytes": 12840283,
+        "disk_mib": 12.245,
+        "doc_batch_size": 1,
+        "query_batch_size": 1,
+        "score_batch_size": 8,
+        "corpus_fingerprint": "c74b79846187f633cc4bb91efdbb1678abe975c67b7a2491dbe87afd56103285",
+        "reused": false
+      },
+      "hardware_environment": {
+        "time_utc": "2026-11-15T14:24:42.450114+00:00",
+        "python": "3.11.18",
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "torch": "2.5.1+cu121",
+        "numpy": "1.26.4",
+        "psutil": "7.2.2",
+        "device": "cuda",
+        "gpu_name": "Tesla T4",
+        "gpu_total_mib": 14912.69,
+        "available_host_ram_mib": 8579.12,
+        "host_ram_total_mib": 12975.51,
+        "seed": 2026
+      },
+      "reproducibility_check": {
+        "status": "PASS",
+        "repro_queries_checked": 2,
+        "score_max_absolute_difference": 0.0,
+        "score_tolerance": 1e-05,
+        "topk_docids_equal": true,
+        "all_queries_have_topk": true,
+        "score_finite": true,
+        "rank_start": 1,
+        "rank_no_gaps": true,
+        "n_rows": 120
+      },
+      "input_sha256": {
+        "queries": "971ce9a310e80b6f855715644a275a030b47e33bc9d3a44057d9391717ba5e41",
+        "documents": "5518f9b13630ad59f1afd6c15e8aa0086f959a8a5321217cd6841491ffe5753c",
+        "qrels": "29c9e8ec83f20d5d3c4c869fd0991b452dd9b65a6b1a9725d8f9c3fc2eb644bd"
+      },
+      "qrels_source": "H02 qrels.csv (inherited MS MARCO relevance)",
+      "selected_seed_ids": [
+        "s284072",
+        "s345453",
+        "s609104",
+        "s826518",
+        "s1004199",
+        "s1066161",
+        "s1075348",
+        "s1086575",
+        "s1087959",
+        "s1090624",
+        "s1094996",
+        "s1098809"
+      ],
+      "source_directory": "outputs/T03/colbertx_en/"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "frozen_source_archives": [
+    {
+      "filename": "Stage3_Paired_Analysis_Only.zip",
+      "size_bytes": 9840414,
+      "sha256": "0e0905eaea28d7fa0226c21e1801b157a39608b14278981da07e8b6a906716f2",
+      "source_status": "USER_PROVIDED_PRIOR_COMPLETED_RUN"
+    },
+    {
+      "filename": "Stage3_Paired_Rankings_And_Data.zip",
+      "size_bytes": 42347336,
+      "sha256": "63e95ecc1f5b876bbb36692bdfd805af7b7ee7b6a61560ea6ca2c17e807227f6",
+      "source_status": "USER_PROVIDED_PRIOR_COMPLETED_RUN"
+    },
+    {
+      "filename": "Phase2_RQ1_RQ2_Stages4_5_6_Combined_Drive.zip",
+      "size_bytes": 63964849,
+      "sha256": "c4510572c9abd5dd4dfe6772d0d90b209f9291d13fa027939012bd819b9916e7",
+      "source_status": "USER_PROVIDED_PRIOR_COMPLETED_RUN"
+    },
+    {
+      "filename": "Phase3_G3_01_Qrel_Sensitivity_Starter.zip",
+      "size_bytes": 511204,
+      "sha256": "c4b7ccfd19bf3fa8f3adfcb215338ad43c047f06bd7b571677406f3cd6824d4e",
+      "source_status": "USER_PROVIDED_PRIOR_COMPLETED_RUN"
+    },
+    {
+      "filename": "Stage5_RQ2_Actual_Output.zip",
+      "size_bytes": 3816306,
+      "sha256": "09793e8aef4c9eed2eba04587891af76a972c050942ce18092680ad7d0184049",
+      "source_status": "USER_PROVIDED_PRIOR_COMPLETED_RUN"
+    }
+  ],
+  "phase3_processing": "RETROSPECTIVE_NO_RELEVANCE_AUTOLABEL",
+  "native_lexical_alignment_gate": "FAIL",
+  "human_relevance_adjudication": "PENDING",
+  "python": "3.13.5"
+}

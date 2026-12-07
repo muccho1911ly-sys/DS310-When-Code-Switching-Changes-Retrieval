@@ -1,0 +1,51 @@
+﻿query_id,seed_id,qid_source,lang,query_text,span_text,char_start,char_end,span_type,entity_label,pos_pattern,head_pos,n_words,rel_pos,pos_quality,validation_status,phrase_id,position_bin,span_word_length_bin
+s1000097-en,s1000097,1000097,en,where is whiteville tennessee,whiteville tennessee,9,29,named_entity,PERSON,PROPN PROPN,PROPN,2,0.310345,auto_spacy,unreviewed,s1000097-en-p0004,start,2
+s100013-en,s100013,100013,en,cortana what is the apocalypse,cortana,0,7,named_entity,PERSON,INTJ,INTJ,1,0.0,auto_spacy,unreviewed,s100013-en-p0001,start,1
+s100020-en,s100020,100020,en,cortana what is the date of the eclipse,cortana,0,7,named_entity,PERSON,INTJ,INTJ,1,0.0,auto_spacy,unreviewed,s100020-en-p0001,start,1
+s100046-en,s100046,100046,en,cortana what is the weather in whitefish montana,cortana,0,7,named_entity,PERSON,INTJ,INTJ,1,0.0,auto_spacy,unreviewed,s100046-en-p0001,start,1
+s100046-en,s100046,100046,en,cortana what is the weather in whitefish montana,montana,41,48,named_entity,GPE,PROPN,PROPN,1,0.854167,auto_spacy,unreviewed,s100046-en-p0010,end,1
+s1000000-en,s1000000,1000000,en,where does real insulin come from,real insulin,11,23,noun_phrase,,ADJ NOUN,NOUN,2,0.333333,auto_spacy,unreviewed,s1000000-en-p0004,start,2
+s1000004-en,s1000004,1000004,en,where does name nora come from,name nora,11,20,noun_phrase,,VERB PROPN,PROPN,2,0.366667,auto_spacy,unreviewed,s1000004-en-p0004,middle,2
+s1000017-en,s1000017,1000017,en,where does misery take place,misery,11,17,noun_phrase,,NOUN,NOUN,1,0.392857,auto_spacy,unreviewed,s1000017-en-p0004,middle,1
+s1000017-en,s1000017,1000017,en,where does misery take place,place,23,28,noun_phrase,,NOUN,NOUN,1,0.821429,auto_spacy,unreviewed,s1000017-en-p0006,end,1
+s1000030-en,s1000030,1000030,en,where does microtubule formation occur,formation,23,32,noun_phrase,,NOUN,NOUN,1,0.605263,auto_spacy,unreviewed,s1000030-en-p0006,middle,1
+s1000004-en,s1000004,1000004,en,where does name nora come from,name,11,15,verb_phrase,,VERB,VERB,1,0.366667,auto_spacy,unreviewed,s1000004-en-p0003,middle,1
+s1000017-en,s1000017,1000017,en,where does misery take place,where does misery take place,0,28,verb_phrase,,SCONJ AUX NOUN VERB NOUN,VERB,5,0.0,auto_spacy,unreviewed,s1000017-en-p0002,start,5+
+s1000030-en,s1000030,1000030,en,where does microtubule formation occur,where does microtubule formation,0,32,verb_phrase,,SCONJ AUX VERB NOUN,VERB,4,0.0,auto_spacy,unreviewed,s1000030-en-p0002,start,4
+s1000030-en,s1000030,1000030,en,where does microtubule formation occur,where does microtubule formation occur,0,38,verb_phrase,,SCONJ AUX VERB NOUN VERB,VERB,5,0.0,auto_spacy,unreviewed,s1000030-en-p0003,start,5+
+s1000083-en,s1000083,1000083,en,define: precipitous delivery,define: precipitous delivery,0,28,verb_phrase,,VERB ADJ NOUN,VERB,3,0.0,auto_spacy,unreviewed,s1000083-en-p0002,start,3
+s1000000-en,s1000000,1000000,en,where does real insulin come from,real,11,15,content_word,,ADJ,ADJ,1,0.333333,auto_spacy,unreviewed,s1000000-en-p0003,start,1
+s1000000-en,s1000000,1000000,en,where does real insulin come from,insulin,16,23,content_word,,NOUN,NOUN,1,0.484848,auto_spacy,unreviewed,s1000000-en-p0005,middle,1
+s1000000-en,s1000000,1000000,en,where does real insulin come from,come,24,28,content_word,,VERB,VERB,1,0.727273,auto_spacy,unreviewed,s1000000-en-p0006,end,1
+s1000004-en,s1000004,1000004,en,where does name nora come from,nora,16,20,content_word,,PROPN,PROPN,1,0.533333,auto_spacy,unreviewed,s1000004-en-p0005,middle,1
+s1000004-en,s1000004,1000004,en,where does name nora come from,come,21,25,content_word,,VERB,VERB,1,0.7,auto_spacy,unreviewed,s1000004-en-p0006,end,1
+s1000000-en,s1000000,1000000,en,where does real insulin come from,where,0,5,function_word,,SCONJ,SCONJ,1,0.0,auto_spacy,unreviewed,s1000000-en-p0001,start,1
+s1000000-en,s1000000,1000000,en,where does real insulin come from,does,6,10,function_word,,AUX,AUX,1,0.181818,auto_spacy,unreviewed,s1000000-en-p0002,start,1
+s1000000-en,s1000000,1000000,en,where does real insulin come from,from,29,33,function_word,,ADP,ADP,1,0.878788,auto_spacy,unreviewed,s1000000-en-p0007,end,1
+s1000004-en,s1000004,1000004,en,where does name nora come from,where,0,5,function_word,,SCONJ,SCONJ,1,0.0,auto_spacy,unreviewed,s1000004-en-p0001,start,1
+s1000004-en,s1000004,1000004,en,where does name nora come from,does,6,10,function_word,,AUX,AUX,1,0.2,auto_spacy,unreviewed,s1000004-en-p0002,start,1
+s1000004-de,s1000004,1000004,de,woher kommt der name nora,nora,21,25,named_entity,LOC,PROPN,PROPN,1,0.84,auto_spacy,unreviewed,s1000004-de-p0007,end,1
+s1000030-de,s1000030,1000030,de,Wo kommt es zur Bildung von Mikrotubuli?,Mikrotubuli,28,39,named_entity,LOC,PROPN,PROPN,1,0.7,auto_spacy,unreviewed,s1000030-de-p0007,end,1
+s1000097-de,s1000097,1000097,de,Wo ist Whiteville Tennessee?,Whiteville Tennessee,7,27,named_entity,LOC,PROPN PROPN,PROPN,2,0.25,auto_spacy,unreviewed,s1000097-de-p0004,start,2
+s100013-de,s100013,100013,de,cortana was ist die apokalypse,cortana,0,7,named_entity,MISC,PROPN,PROPN,1,0.0,auto_spacy,unreviewed,s100013-de-p0001,start,1
+s1000272-de,s1000272,1000272,de,wo leben die lumbee,lumbee,13,19,named_entity,LOC,NOUN,NOUN,1,0.684211,auto_spacy,unreviewed,s1000272-de-p0006,end,1
+s1000000-de,s1000000,1000000,de,wo kommt echtes insulin her,echtes insulin,9,23,noun_phrase,,ADJ NOUN,NOUN,2,0.333333,auto_spacy,unreviewed,s1000000-de-p0005,start,2
+s1000004-de,s1000004,1000004,de,woher kommt der name nora,der name nora,12,25,noun_phrase,,DET ADJ PROPN,PROPN,3,0.48,auto_spacy,unreviewed,s1000004-de-p0005,middle,3
+s1000030-de,s1000030,1000030,de,Wo kommt es zur Bildung von Mikrotubuli?,Bildung,16,23,noun_phrase,,NOUN,NOUN,1,0.4,auto_spacy,unreviewed,s1000030-de-p0005,middle,1
+s1000083-de,s1000083,1000083,de,definiere: überstürzte Lieferung,überstürzte Lieferung,11,32,noun_phrase,,ADJ NOUN,NOUN,2,0.34375,auto_spacy,unreviewed,s1000083-de-p0004,middle,2
+s1000097-de,s1000097,1000097,de,Wo ist Whiteville Tennessee?,Whiteville,7,17,noun_phrase,,PROPN,PROPN,1,0.25,auto_spacy,unreviewed,s1000097-de-p0003,start,1
+s1000000-de,s1000000,1000000,de,wo kommt echtes insulin her,wo kommt echtes insulin her,0,27,verb_phrase,,SCONJ VERB ADJ NOUN ADV,VERB,5,0.0,auto_spacy,unreviewed,s1000000-de-p0002,start,5+
+s1000004-de,s1000004,1000004,de,woher kommt der name nora,woher kommt der name nora,0,25,verb_phrase,,ADV VERB DET ADJ PROPN,VERB,5,0.0,auto_spacy,unreviewed,s1000004-de-p0002,start,5+
+s1000017-de,s1000017,1000017,de,wo findet elend statt,wo findet elend statt,0,21,verb_phrase,,ADV VERB ADV ADV,VERB,4,0.0,auto_spacy,unreviewed,s1000017-de-p0002,start,4
+s1000083-de,s1000083,1000083,de,definiere: überstürzte Lieferung,definiere: überstürzte Lieferung,0,32,verb_phrase,,VERB ADJ NOUN,VERB,3,0.0,auto_spacy,unreviewed,s1000083-de-p0002,start,3
+s1000272-de,s1000272,1000272,de,wo leben die lumbee,wo leben die lumbee,0,19,verb_phrase,,ADV VERB DET NOUN,VERB,4,0.0,auto_spacy,unreviewed,s1000272-de-p0002,start,4
+s1000000-de,s1000000,1000000,de,wo kommt echtes insulin her,kommt,3,8,content_word,,VERB,VERB,1,0.111111,auto_spacy,unreviewed,s1000000-de-p0003,start,1
+s1000000-de,s1000000,1000000,de,wo kommt echtes insulin her,echtes,9,15,content_word,,ADJ,ADJ,1,0.333333,auto_spacy,unreviewed,s1000000-de-p0004,start,1
+s1000000-de,s1000000,1000000,de,wo kommt echtes insulin her,insulin,16,23,content_word,,NOUN,NOUN,1,0.592593,auto_spacy,unreviewed,s1000000-de-p0006,middle,1
+s1000000-de,s1000000,1000000,de,wo kommt echtes insulin her,her,24,27,content_word,,ADV,ADV,1,0.888889,auto_spacy,unreviewed,s1000000-de-p0007,end,1
+s1000004-de,s1000004,1000004,de,woher kommt der name nora,woher,0,5,content_word,,ADV,ADV,1,0.0,auto_spacy,unreviewed,s1000004-de-p0001,start,1
+s1000000-de,s1000000,1000000,de,wo kommt echtes insulin her,wo,0,2,function_word,,SCONJ,SCONJ,1,0.0,auto_spacy,unreviewed,s1000000-de-p0001,start,1
+s1000004-de,s1000004,1000004,de,woher kommt der name nora,der,12,15,function_word,,DET,DET,1,0.48,auto_spacy,unreviewed,s1000004-de-p0004,middle,1
+s1000030-de,s1000030,1000030,de,Wo kommt es zur Bildung von Mikrotubuli?,es,9,11,function_word,,PRON,PRON,1,0.225,auto_spacy,unreviewed,s1000030-de-p0003,start,1
+s1000030-de,s1000030,1000030,de,Wo kommt es zur Bildung von Mikrotubuli?,zur,12,15,function_word,,ADP,ADP,1,0.3,auto_spacy,unreviewed,s1000030-de-p0004,start,1
+s1000030-de,s1000030,1000030,de,Wo kommt es zur Bildung von Mikrotubuli?,von,24,27,function_word,,ADP,ADP,1,0.6,auto_spacy,unreviewed,s1000030-de-p0006,middle,1

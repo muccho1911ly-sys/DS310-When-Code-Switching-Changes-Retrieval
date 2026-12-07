@@ -1,0 +1,3 @@
+﻿test,dataset,statistic,p_value,df,notes
+Cochran_Q,human_all_500,203.58441558441558,6.197347590456826e-45,2,Tests difference in binary acceptance rates across three human raters; not correctness
+McNemar_exact,T4_vs_strict_consensus_112,22,4.76837158203125e-07,,Gold accept/T4 reject=22; gold reject/T4 accept=0; tests asymmetric binary decisions

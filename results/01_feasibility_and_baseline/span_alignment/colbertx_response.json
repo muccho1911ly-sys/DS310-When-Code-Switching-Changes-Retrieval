@@ -1,0 +1,355 @@
+{
+  "summary": {
+    "model": "ColBERT-X",
+    "checkpoint": "hltcoe/plaidx-large-neuclir-mtd-mix-entries-mt5xxl-engeng",
+    "status": "PASS",
+    "query": "what are the symptoms of a Herzinfarkt",
+    "span": "Herzinfarkt",
+    "document": "Typische Symptome eines Herzinfarkts sind Brustschmerzen und Atemnot.",
+    "char_start": 27,
+    "char_end": 38,
+    "span_tokens": [
+      "▁Herz",
+      "infarkt"
+    ],
+    "encoder_token_positions": [
+      9,
+      10
+    ],
+    "scoring_vector_indices": [
+      9,
+      10
+    ],
+    "span_vector_count": 2,
+    "total_scoring_vectors": 32,
+    "span_contribution": 1.850902020931244,
+    "rest_contribution": 28.812748908996582,
+    "maxsim_manual": 30.663650512695312,
+    "maxsim_native": 30.663650512695312,
+    "maxsim_abs_error": 0.0,
+    "mode": "maxsim",
+    "note": "PASS trên mẫu; exact input IDs + projection/mask + official scorer"
+  },
+  "records": [
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 0,
+      "encoder_token_idx": 0,
+      "token": "<s>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9853642582893372
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 1,
+      "encoder_token_idx": 1,
+      "token": "[unused0]",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9931171536445618
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 2,
+      "encoder_token_idx": 2,
+      "token": ".",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9917978048324585
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 3,
+      "encoder_token_idx": 3,
+      "token": "▁what",
+      "char_start": 0,
+      "char_end": 4,
+      "is_span": false,
+      "maxsim_contribution": 0.9563546180725098
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 4,
+      "encoder_token_idx": 4,
+      "token": "▁are",
+      "char_start": 5,
+      "char_end": 8,
+      "is_span": false,
+      "maxsim_contribution": 0.9730033874511719
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 5,
+      "encoder_token_idx": 5,
+      "token": "▁the",
+      "char_start": 9,
+      "char_end": 12,
+      "is_span": false,
+      "maxsim_contribution": 0.964322566986084
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 6,
+      "encoder_token_idx": 6,
+      "token": "▁symptoms",
+      "char_start": 13,
+      "char_end": 21,
+      "is_span": false,
+      "maxsim_contribution": 0.9517156481742859
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 7,
+      "encoder_token_idx": 7,
+      "token": "▁of",
+      "char_start": 22,
+      "char_end": 24,
+      "is_span": false,
+      "maxsim_contribution": 0.9095192551612854
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 8,
+      "encoder_token_idx": 8,
+      "token": "▁a",
+      "char_start": 25,
+      "char_end": 26,
+      "is_span": false,
+      "maxsim_contribution": 0.9343737959861755
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 9,
+      "encoder_token_idx": 9,
+      "token": "▁Herz",
+      "char_start": 27,
+      "char_end": 31,
+      "is_span": true,
+      "maxsim_contribution": 0.9176449775695801
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 10,
+      "encoder_token_idx": 10,
+      "token": "infarkt",
+      "char_start": 31,
+      "char_end": 38,
+      "is_span": true,
+      "maxsim_contribution": 0.9332570433616638
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 11,
+      "encoder_token_idx": 11,
+      "token": "</s>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9161484241485596
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 12,
+      "encoder_token_idx": 12,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9610698223114014
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 13,
+      "encoder_token_idx": 13,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9775897264480591
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 14,
+      "encoder_token_idx": 14,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9873830676078796
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 15,
+      "encoder_token_idx": 15,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9845051765441895
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 16,
+      "encoder_token_idx": 16,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9659121036529541
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 17,
+      "encoder_token_idx": 17,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9810129404067993
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 18,
+      "encoder_token_idx": 18,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9760862588882446
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 19,
+      "encoder_token_idx": 19,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9635782241821289
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 20,
+      "encoder_token_idx": 20,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9136999845504761
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 21,
+      "encoder_token_idx": 21,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.879381000995636
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 22,
+      "encoder_token_idx": 22,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.8786244988441467
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 23,
+      "encoder_token_idx": 23,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9093775153160095
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 24,
+      "encoder_token_idx": 24,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.911063551902771
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 25,
+      "encoder_token_idx": 25,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9946580529212952
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 26,
+      "encoder_token_idx": 26,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9942846298217773
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 27,
+      "encoder_token_idx": 27,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9940877556800842
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 28,
+      "encoder_token_idx": 28,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9940415620803833
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 29,
+      "encoder_token_idx": 29,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9937775731086731
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 30,
+      "encoder_token_idx": 30,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9923549890518188
+    },
+    {
+      "model": "ColBERT-X",
+      "scoring_idx": 31,
+      "encoder_token_idx": 31,
+      "token": "<mask>",
+      "char_start": -1,
+      "char_end": -1,
+      "is_span": false,
+      "maxsim_contribution": 0.9845435619354248
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_version": "cs_user_reviewed_v1.0.0",
+  "n_pairs": 1041,
+  "splits": {
+    "exploration": 518,
+    "confirmation": 313,
+    "development": 210
+  },
+  "n_corpus_A": 6637,
+  "n_inherited_positive_qrels": 1115,
+  "A_fingerprint": "6e489531b9f1defa6f2dc48131613dd7f6454df5b3db8baa80e6874ba6b064c0",
+  "sha256_original_inputs": {
+    "cs_gold_main_local_1041.csv": "af7442f94967938e86577a56c452ec2aabfd39f1f9e52dbcd462222970f7ee47",
+    "documents.csv": "5518f9b13630ad59f1afd6c15e8aa0086f959a8a5321217cd6841491ffe5753c",
+    "qrels.csv": "29c9e8ec83f20d5d3c4c869fd0991b452dd9b65a6b1a9725d8f9c3fc2eb644bd"
+  },
+  "query_labels": "user_reviewed_accept; not all 3-human adjudicated",
+  "qrels": "inherited MS MARCO positives; semantic relevance NOT independently verified",
+  "negative_labels": "NONE; missing qrel is UNJUDGED (not verified negative)",
+  "policy": "one shared EN corpus per benchmark/model/query variant; no per-query corpus"
+}

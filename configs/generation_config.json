@@ -1,0 +1,19 @@
+{
+  "source_h03_csv_sha256": {
+    "analyzed_queries.csv": "0a31fa009c9cebe6f73b97f2157b622ef6b15a571cbf053b291a94ba87f480d4",
+    "phrase_candidates_full.csv": "4f7903d6f31501a23ec5523f4dbdcc5e9271f6bb85057b6149e8a681339fef53",
+    "token_annotations.csv": "154dae294a705769cc5024bcfaf68abe55c878fb556051ee54693e0eb4b48935"
+  },
+  "n_seeds": 0,
+  "max_per_seed": 3,
+  "max_target_words": 6,
+  "min_src_coverage": 0.6,
+  "seed": 2026,
+  "alignment_model": "bert",
+  "direction": "en_to_de",
+  "alignment_methods": [
+    "inter",
+    "itermax"
+  ],
+  "signature": "2b6fa89c1368e7031c92068f303178f85d23e2f59e1eeb18dc38531e2003bb6b"
+}

@@ -1,0 +1,13 @@
+﻿model,split,n,mean_effect_B_minus_A,ci95_low,ci95_high,bootstrap_scheme,interpretation,qrel_status
+jina,ALL,1041,-0.011836202,-0.018672964,-0.00518534,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+jina,exploration,518,-0.008857724,-0.01987564,0.001611024,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+jina,development,210,-0.023728398,-0.041433638,-0.006800921,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+jina,confirmation,313,-0.00878665,-0.016582631,-0.00146477,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+colbertx,ALL,1041,-0.011990682,-0.018535897,-0.005611157,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+colbertx,exploration,518,-0.005628379,-0.015226253,0.004248976,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+colbertx,development,210,-0.023944579,-0.041632546,-0.006489606,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+colbertx,confirmation,313,-0.014499802,-0.02452817,-0.004972542,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+colbertv2,ALL,1041,-0.047797342,-0.058578063,-0.037548815,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+colbertv2,exploration,518,-0.050509589,-0.066781586,-0.034669373,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+colbertv2,development,210,-0.057079282,-0.083028647,-0.031809898,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified
+colbertv2,confirmation,313,-0.037081205,-0.05189396,-0.023090607,paired_seed_resampling_5000,corpus_sensitivity_not_causal,inherited_unverified

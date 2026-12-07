@@ -1,0 +1,10 @@
+{
+  "model": "jina",
+  "cases_processed": 12,
+  "tokenizer_source": "model_native_fast",
+  "native_candidate_rows": 1536,
+  "fully_verified_vector_to_token_cases": 0,
+  "warning": "Do not claim lexical attribution. This dataset is a native-ID/offset candidate for manual or model-architecture verification.",
+  "gpu_model": "Tesla T4",
+  "pytorch": "2.11.0+cu130"
+}

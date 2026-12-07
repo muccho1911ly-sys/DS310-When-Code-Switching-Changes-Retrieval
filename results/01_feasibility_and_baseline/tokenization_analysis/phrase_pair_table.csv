@@ -1,0 +1,23 @@
+﻿tokenizer,example_id,qid,en_phrase,de_phrase,n_words_en,n_words_de,n_sub_en,n_sub_de,n_sub_de_in_switched,delta_n_sub,frag_en,frag_de,delta_frag,n_sub_en_isolated,n_sub_de_isolated,in_context_equals_isolated,aligned_all,fragmentation_group,group_delta_n_sub
+jinaai/jina-colbert-v2,ex11,264410,hemorrhoid banding,Hämorrhoiden-Bändern,2,1,7,9,9,2,3.5,9.0,5.5,7,9,True,True,cao,≥+2
+jinaai/jina-colbert-v2,ex10,1100134,life insurance policies,Lebensversicherungspolicen,3,1,3,5,5,2,1.0,5.0,4.0,3,5,True,True,cao,≥+2
+jinaai/jina-colbert-v2,ex09,786937,process improvement,Prozessverbesserung,2,1,2,4,4,2,1.0,4.0,3.0,2,4,True,True,cao,≥+2
+jinaai/jina-colbert-v2,ex16,1056580,disease models,Krankheitsmodelle,2,1,2,4,4,2,1.0,4.0,3.0,2,4,True,True,cao,≥+2
+jinaai/jina-colbert-v2,ex14,9454,bias,Voreingenommenheit,1,1,2,4,4,2,2.0,4.0,2.0,2,4,True,True,vừa,≥+2
+jinaai/jina-colbert-v2,ex15,524699,tricare service number,Tricare-Servicenummer,3,1,4,5,5,1,1.3333333333333333,5.0,3.666666666666667,4,5,True,True,cao,+1
+jinaai/jina-colbert-v2,ex01,524332,tension headaches,Spannungskopfschmerzen,2,1,4,5,5,1,2.0,5.0,3.0,4,5,True,True,cao,+1
+jinaai/jina-colbert-v2,ex05,1055940,employee churn,Mitarbeiterfluktuation,2,1,3,4,4,1,1.5,4.0,2.5,3,4,True,True,vừa,+1
+jinaai/jina-colbert-v2,ex12,528760,metal plating,Metallbeschichtungen,2,1,3,4,4,1,1.5,4.0,2.5,3,4,True,True,cao,+1
+jinaai/jina-colbert-v2,ex08,787255,project charter,Projektcharter,2,1,2,3,3,1,1.0,3.0,2.0,2,3,True,True,vừa,+1
+jinaai/jina-colbert-v2,ex06,1056057,electric baseboard heating,elektrische Fußleistenheizung,3,2,5,6,6,1,1.6666666666666667,3.0,1.3333333333333333,5,6,True,True,vừa,+1
+jinaai/jina-colbert-v2,ex03,524722,tricuspid atresia,Trikuspidalatresie,2,1,6,6,6,0,3.0,6.0,3.0,6,6,True,True,cao,≤0
+jinaai/jina-colbert-v2,ex02,786918,process control equipment,Prozessleittechnik,3,1,3,3,3,0,1.0,3.0,2.0,3,3,True,True,vừa,≤0
+jinaai/jina-colbert-v2,ex17,526671,business entities,Wirtschaftseinheiten,2,1,3,3,3,0,1.5,3.0,1.5,3,3,True,True,vừa,≤0
+jinaai/jina-colbert-v2,ex07,1057139,database software,Datenbanksoftware,2,1,2,2,2,0,1.0,2.0,1.0,2,2,True,True,vừa,≤0
+jinaai/jina-colbert-v2,ex13,1054451,green information technology,grüne Informationstechnologie,3,2,3,3,3,0,1.0,1.5,0.5,3,3,True,True,thấp,≤0
+jinaai/jina-colbert-v2,ex19,524332,medication,Medikamente,1,1,1,1,1,0,1.0,1.0,0.0,1,1,True,True,thấp,≤0
+jinaai/jina-colbert-v2,ex20,524722,definition,Definition,1,1,1,1,1,0,1.0,1.0,0.0,1,1,True,True,thấp,≤0
+jinaai/jina-colbert-v2,ex21,1100134,information,Informationen,1,1,1,1,1,0,1.0,1.0,0.0,1,1,True,True,thấp,≤0
+jinaai/jina-colbert-v2,ex22,264410,recovery,Erholung,1,1,1,1,1,0,1.0,1.0,0.0,1,1,True,True,thấp,≤0
+jinaai/jina-colbert-v2,ex18,534305,phone number,Telefonnummer,2,1,2,1,1,-1,1.0,1.0,0.0,2,1,True,True,thấp,≤0
+jinaai/jina-colbert-v2,ex04,789332,radiofrequency ablation,Radiofrequenzablation,2,1,6,4,4,-2,3.0,4.0,1.0,6,4,True,True,thấp,≤0
