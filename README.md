@@ -70,21 +70,6 @@ For a detailed directory-by-directory reference, see [`STRUCTURE.md`](STRUCTURE.
   - Native scoring-vector-to-token alignment diagnostic (`results/05_validation_and_reproducibility/rq2_token_alignment/`)
   - Fresh-process Top-10 ranking reproducibility audit (`results/05_validation_and_reproducibility/reproducibility_audit/`)
 
----
-
-## Paper-to-Artifact Mapping
-
-| Paper Section / Element | Supporting Data & Results | Source Code |
-| :--- | :--- | :--- |
-| **Sec. II — Dataset Construction (1,041 local pairs, splits)** | `data/gold/cs_gold_main_local_1041.csv`, `data/gold/statistics/`, `data/intermediate/annotation_agreement/` | `src/dataset/EN_DE_CodeSwitch_Generation.py`, `Candidate_Quality_Audit.py`, `Consensus_LLM_Evaluation.py` |
-| **Sec. IV — Corpora A (6,637) & B (30,000)** | `data/corpora/documents_A.csv`, `documents_B.csv`, `B_additions_provenance.csv`, `configs/experiment_configs/corpus_B_manifest.json` | `src/dataset/data_preprocessing.py`, `src/core/model_loader.py`, `src/core/retrieval.py` |
-| **Sec. V-A / Table I — Main Retrieval Effectiveness** | `results/02_paired_retrieval/tables/paper_table1_main_effectiveness.csv`, `rq1_ceiling_vs_ranking_churn.csv` | `src/core/retrieval.py`, `src/core/evaluation.py` |
-| **Sec. V-B / Span Type & Subword Sensitivity** | `results/03_rq1_linguistic_and_subword/tables/rq1_subword_adjusted_associations_FDR.csv`, `rq1_adjusted_OLS_HC3_confirmation.csv`, `results/03_rq1_linguistic_and_subword/figures/` | `src/analysis/rq1_linguistic_regression.py`, `rq1_tokenizer_subword_pass.py`, `recompute_rq1_subword.py` |
-| **Sec. V-B / Table II & MaxSim Margin Analysis (36 cases)** | `results/04_rq2_maxsim_traces/tables/rq2_trace_fixed_document_margins_36.csv`, `rq2_trace_score_reproduction_144.csv`, `maxsim_trace.csv`, `results/04_rq2_maxsim_traces/case_embeddings/` | `src/analysis/rq2_prepare_trace_cases.py`, `rq2_maxsim_gpu_trace.py`, `rq2_plot_maxsim_figures.py`, `audit_retrieval_and_traces.py` |
-| **Sec. V-C / Table III — Qrel Scenarios & Paraphrase Controls** | `results/05_validation_and_reproducibility/qrel_sensitivity/`, `rq1_robustness_and_paraphrase/paraphrase_retrieval/paraphrase_effect_summary.csv` | `src/validation/recompute_qrel_scenarios_from_raw.py`, `gpu_paraphrase_controls_and_repro.py`, `review_sensitivity.py` |
-| **Sec. V-C — Token Alignment & Repeatability Audit** | `results/05_validation_and_reproducibility/rq2_token_alignment/`, `reproducibility_audit/` | `src/validation/gpu_native_alignment.py`, `verify_token_alignment_gate.py` |
-
----
 
 ## Environment Setup
 
