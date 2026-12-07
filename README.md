@@ -1,6 +1,6 @@
 # When Code-Switching Changes Retrieval: An Empirical Analysis of Linguistic Factors and Late Interaction
 
-**Authors:** Minh Tuan Pham, Trinh Dang Nguyen Tu  
+**Authors:** Minh Tuan Pham, Trinh Dang Nguyen Tu , Minh Hien Pham Nguyen
 **Affiliation:** University of Information Technology, Vietnam National University Ho Chi Minh City
 
 This repository organizes all notebooks, Python modules, datasets, configurations, and experimental outputs for our empirical study of local English–German code-switching in late-interaction neural information retrieval (**Jina-ColBERT-v2**, **ColBERT-X/PLAID-X**, and **ColBERTv2.0**) across two English passage collections (**Corpus A**: 6,637 passages; **Corpus B**: 30,000 passages).
